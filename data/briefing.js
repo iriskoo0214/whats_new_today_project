@@ -1,9 +1,9 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-11-29 09:28:55 KST",
+  "generated_at": "2026-11-30 02:41:38 KST",
   "refreshed": [],
   "slots_refreshed": [
-    "kr"
+    "us"
   ],
   "default": "us",
   "markets": {
@@ -52,7 +52,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-11-27",
               "title": "장중 완만한 상승",
-              "text": "특별한 재료 없이 완만한 오름세를 보이며 상승 흐름을 이어가는 모습이 이어짐"
+              "text": "AI 언어 모델 통합과 유통업체 협업 소식이 전해지며 완만한 오름세를 이어감"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 243.47000122070312,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "상승폭 확대 마감",
-              "text": "장 후반으로 갈수록 매수세가 더 붙으며 하루 중 가장 높은 수준에서 마감을 맞음"
+              "title": "오름폭 확대 마감",
+              "text": "장 후반 들어 상승폭을 키우며 하루 중 가장 높은 수준에서 거래를 마무리함"
             }
           ],
           "slot_total": 2,
@@ -101,8 +101,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 489.92999267578125,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "장중 강세 흐름",
-              "text": "오피스 사업 경쟁력 우려와 직원 평가 강화 소식이 함께 나온 가운데서도 꾸준한 오름세를 유지함"
+              "title": "상승세 유지",
+              "text": "나델라 발언과 클라우드 경쟁 관련 보도가 이어진 가운데 완만한 상승 흐름을 지속함"
             },
             {
               "time": "마감",
@@ -111,8 +111,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 489.92999267578125,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "상승폭 다소 축소",
-              "text": "장 후반 들어 상승분을 일부 반납하며 오전 대비 오름폭이 눈에 띄게 줄어든 채 마감함"
+              "title": "오름폭 다소 축소",
+              "text": "장 막판 들어 상승분을 일부 반납하며 장중 고점 대비 낮은 수준에서 마감함"
             }
           ],
           "slot_total": 2,
@@ -158,8 +158,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 23.540000915527344,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "반등세 뚜렷",
-              "text": "양자보안 시장 확장과 암호 보안 사업 강화 소식이 이어지며 장중 반등 흐름이 이어지는 중"
+              "title": "실적 기대에 급등",
+              "text": "매출 급증 소식과 용량 완판 보도가 겹치며 하루 내내 강한 상승세를 이어감"
             },
             {
               "time": "마감",
@@ -168,8 +168,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 23.540000915527344,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "상승폭 더 키워 마감",
-              "text": "장 후반으로 갈수록 매수세가 강해지며 하루 중 가장 높은 상승률로 마감을 기록함"
+              "title": "상승폭 더 확대",
+              "text": "장 후반으로 갈수록 매수세가 몰리며 하루 중 가장 큰 상승폭으로 거래를 마감함"
             }
           ],
           "slot_total": 2,
@@ -215,8 +215,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 149.3000030517578,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "상승세 유지",
-              "text": "공급계약 부담과 리더십 불확실성 관련 보도가 나온 가운데서도 오름세를 꾸준히 이어가는 중"
+              "title": "엇갈린 소식 속 강세",
+              "text": "매수 추천과 이사회 관련 잡음이 동시에 나온 가운데서도 꾸준한 상승흐름을 유지함"
             },
             {
               "time": "마감",
@@ -225,8 +225,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 149.3000030517578,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "상승폭 줄어 마감",
-              "text": "장 후반 들어 오름폭이 다소 줄어들며 장중 고점보다 낮은 수준에서 하루를 마무리함"
+              "title": "오름폭 다소 줄어",
+              "text": "장 후반 들어 상승세가 둔화되며 장중 고점보다 낮은 수준에서 거래를 마무리함"
             }
           ],
           "slot_total": 2,
@@ -272,8 +272,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.069999694824219,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "강한 반등세",
-              "text": "실적 발표 이후 급락했던 흐름에서 벗어나 장중 뚜렷한 반등세를 이어가는 모습이 나타남"
+              "title": "꾸준한 상승 흐름",
+              "text": "특별한 소식 없이도 매수세가 이어지며 장중 내내 견조한 오름세를 유지함"
             },
             {
               "time": "마감",
@@ -282,8 +282,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.069999694824219,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "상승폭 일부 축소",
-              "text": "장 후반 들어 오름폭이 다소 줄어들며 장중 고점보다 낮은 수준에서 거래를 마감함"
+              "title": "상승폭 소폭 축소",
+              "text": "장 막판 들어 상승폭이 다소 줄었지만 여전히 뚜렷한 플러스권에서 거래를 마감함"
             }
           ],
           "slot_total": 2,
@@ -314,7 +314,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-28-us.md",
       "refreshed_at": "2026-11-28 07:01:02 KST",
-      "slots_refreshed_at": "2026-11-29 03:51:16 KST"
+      "slots_refreshed_at": "2026-11-30 02:41:38 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
