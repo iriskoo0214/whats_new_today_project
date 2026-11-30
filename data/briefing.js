@@ -1,11 +1,11 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-11-30 15:40:52 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-11-30 18:01:00 KST",
+  "refreshed": [
     "kr"
   ],
-  "default": "us",
+  "slots_refreshed": [],
+  "default": "kr",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
@@ -318,7 +318,7 @@ window.NOTEFOLIO_BRIEFING = {
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 11. 27. 6:01PM",
+      "label": "한국 증시 요약 2026. 11. 30. 6:01PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -332,27 +332,27 @@ window.NOTEFOLIO_BRIEFING = {
         "다시 찾아올게요."
       ],
       "next": "us",
-      "headline": "국내 5종목 중 5종목 상승 — SK하이닉스가 +7.45%로 가장 많이 올랐고 삼성전자가 +4.55%로 상승폭이 가장 작았습니다.",
-      "market_headline": "외국인 1.1조 순매수에 코스피 4900선 회복",
+      "headline": "국내 5종목 중 5종목 상승 — SK하이닉스가 +11.44%로 가장 많이 올랐고 한화에어로스페이스가 +2.41%로 상승폭이 가장 작았습니다.",
+      "market_headline": "증안펀드 확대·외국인 2.8조 매수에 코스피 6% 급등",
       "market_card": {
-        "title": "코스피 4.34% 급등 마감...4,900선 회복하며 코스닥도 8.13% 폭등",
+        "title": "코스피 6.21% 급등 마감...5221선 회복하며 4거래일 만에 5000선 탈환",
         "bullets": [
-          "외인·기관 쌍끌이 매수에 급반등",
-          "증안펀드 기대감에 코스닥 8% 폭등",
-          "원·달러 환율 4.8원 하락한 1337.9원"
+          "외국인 2조8791억원 순매수 유입",
+          "삼성전자 7%·SK하이닉스 11% 급등 견인",
+          "뉴욕증시 훈풍 속 닛케이 6만 회복"
         ]
       },
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - 장기투자 후보 부각, 급등",
-          "body": "SK하이닉스는 AI·이익·주주환원이 주목받는 장기투자 후보로 꼽히며 +7.45% 오른 <b>1,110,000원</b> 마감. 외국인 자금이 돌아오며 코스피가 4.34% 급등한 가운데 반도체 대형주로 매수세가 몰린 모습이다.",
-          "pct": 7.45,
-          "price": 1110000.0,
-          "prev_close": 1033000.0,
+          "title": "SK하이닉스 - 반도체 랠리에 급등",
+          "body": "SK하이닉스는 특별한 악재 없이 반도체 업황 기대감 속에 +11.44% 오른 <b>1,237,000원</b> 마감.",
+          "pct": 11.44,
+          "price": 1237000.0,
+          "prev_close": 1110000.0,
           "currency": "KRW",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -361,8 +361,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1110000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "장 초반 강한 상승",
-              "text": "개장 직후부터 큰 폭의 오름세로 출발하며 투자자 관심이 집중되는 분위기"
+              "title": "장 초반 강세 출발",
+              "text": "개장과 동시에 큰 폭으로 뛰어오르며 하루를 힘차게 시작한 모습"
             },
             {
               "time": "10:30AM",
@@ -371,8 +371,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1110000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오전 내내 상승 폭 확대",
-              "text": "오전 중반 들어 상승세가 한층 가팔라지며 장중 고점권에 근접하는 흐름"
+              "title": "상승폭 확대",
+              "text": "장 초반 오름세가 꺾이지 않고 오전 내내 상승폭을 더 키워가는 흐름"
             },
             {
               "time": "1:00PM",
@@ -381,55 +381,33 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1110000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오후 들어 상승 탄력 더해져",
-              "text": "점심 무렵 추가 상승하며 이날 가장 높은 수준까지 올라선 채 거래 지속"
+              "title": "오후 들어 상승 가속",
+              "text": "점심 무렵에도 매수세가 이어지며 오전보다 상승폭이 한층 더 벌어짐"
             },
             {
               "time": "마감",
-              "price": 1201000.0,
-              "pct": 8.2,
+              "price": 1237000.0,
+              "pct": 11.44,
               "prev_close": 1110000.0,
               "is_close": true,
               "date": "2026-11-30",
-              "title": "상승세 유지하며 거래 마감",
-              "text": "오후 고점 대비 소폭 조정됐으나 큰 폭 오름세를 끝까지 유지하며 장을 마침"
+              "title": "상승폭 최대로 마감",
+              "text": "장 마감까지 오름세가 꺾이지 않고 이어지며 하루 중 가장 큰 상승폭으로 마무리"
             }
           ],
           "slot_total": 4,
-          "news": [
-            {
-              "title": "\"삼성전자ㆍSK하이닉스 장기투자 후보로⋯AIㆍ이익ㆍ주주환원 주목\"",
-              "original": "\"삼성전자ㆍSK하이닉스 장기투자 후보로⋯AIㆍ이익ㆍ주주환원 주목\"",
-              "source": "이투데이",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VMlAzUU53ZzB1WUZQOGdSajBETlpjVVVKVTFnaTQ0dTF3RG5uNE1fb3paOXZiQ2pfalZ6Wjc2djJ6RlE4Q3Y2OEc2VC1rUUhCTEg4Zg?oc=5",
-              "published": "2026-11-27T17:46:00+09:00"
-            },
-            {
-              "title": "돌아온 외국인에 코스피 4.34%↑…코스닥은 8% 급등",
-              "original": "돌아온 외국인에 코스피 4.34%↑…코스닥은 8% 급등",
-              "source": "뉴시안",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RTB4TnUtMDh5OGhhd0pZZjREMGJxTlVIRG9pOHhWS0hYZ1p1S2kwenZ1NHFFQ1VZVWc1Y0RGNFA4V3pERGp4ZnllVTNEZDlBM0JDMUxEaExNQnV6X3pyejZtWmlQZGk2dVJTaQ?oc=5",
-              "published": "2026-11-27T17:29:26+09:00"
-            },
-            {
-              "title": "[재무분석] 시장 불안에 주목받는 삼성전자·SK하이닉스 LTA…'정보 비대칭'이 키운 불확실성",
-              "original": "[재무분석] 시장 불안에 주목받는 삼성전자·SK하이닉스 LTA…'정보 비대칭'이 키운 불확실성",
-              "source": "이코노미트리뷴",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ISkNvX3dGcUY4bTBUUWF6VGtHWmU0VTZ2bTJWU09kVmZYRlFpdUlST1ZFemdWcm13Vm1HZzc1Z1huZXo1cUZUclFucUloT3IzZ2pIOU1CQTh2dDFSV3NhVFJYbDBOeWxQdkJFdWtoR0MtZEJLeGE4?oc=5",
-              "published": "2026-11-27T17:22:46+09:00"
-            }
-          ]
+          "news": []
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 역대 최대 30조 배당 발표",
-          "body": "삼성전자는 역대 최대 규모인 30조원 배당을 발표하며 이재용 회장이 4488억원을 수령한다는 소식 속에 +4.55% 오른 <b>179,100원</b> 마감. AI·이익·주주환원이 부각되며 장기투자 후보로 재조명받는 분위기다.",
-          "pct": 4.55,
-          "price": 179100.0,
-          "prev_close": 171300.0,
+          "title": "삼성전자 - 증권가 매수 추천에 급등",
+          "body": "삼성전자는 증권사들이 다시 담으라고 추천한 영향 속에 +7.04% 오른 <b>191,700원</b> 마감했다. 한편 기술 유출 의혹과 관련해 로펌 대표에 대한 구속영장이 청구되는 등 보안 이슈도 함께 불거진 모습이다.",
+          "pct": 7.04,
+          "price": 191700.0,
+          "prev_close": 179100.0,
           "currency": "KRW",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -438,8 +416,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 179100.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "장 초반부터 상승 출발",
-              "text": "개장 직후 완만한 오름세로 시작하며 하루를 상승 흐름으로 열어감"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후부터 상승세로 출발하며 하루를 긍정적으로 시작한 흐름"
             },
             {
               "time": "10:30AM",
@@ -448,8 +426,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 179100.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오전 중 상승 폭 확대",
-              "text": "오전 중반 들어 오름폭이 더 커지며 전일 대비 눈에 띄는 강세 이어감"
+              "title": "오전 내내 상승폭 확대",
+              "text": "오전 중반까지 오름세가 꾸준히 이어지며 장 초반보다 상승폭이 커짐"
             },
             {
               "time": "1:00PM",
@@ -458,55 +436,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 179100.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오후 들어 상승 가속",
-              "text": "점심 시간대 상승 탄력이 붙으며 이날 가장 높은 수준까지 올라섬"
+              "title": "점심 무렵 추가 상승",
+              "text": "오전 상승세를 유지한 채 정오 지나서도 상승폭이 한층 더 늘어난 모습"
             },
             {
               "time": "마감",
-              "price": 187800.0,
-              "pct": 4.86,
+              "price": 191700.0,
+              "pct": 7.04,
               "prev_close": 179100.0,
               "is_close": true,
               "date": "2026-11-30",
-              "title": "강세 지키며 장 마감",
-              "text": "오후 고점에서 소폭 내려왔지만 큰 폭의 상승세를 유지한 채 거래를 마침"
+              "title": "증권사 매수 의견 속 급등 마감",
+              "text": "증권사들의 긍정적 평가가 전해진 가운데 장중 상승폭을 오후 늦게까지 키우며 하루를 마감"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "삼성전자 취약계층에 185억 기부…연말 나눔 온기 더한다 - 머니투데이",
-              "original": "삼성전자 취약계층에 185억 기부…연말 나눔 온기 더한다 - 머니투데이",
-              "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQXUzNDB3ZmN3YzNWSlllcWRMYnNFQzNQampnd2VMVm1TWnN2NnhPWEdkTjhodHJhVXdmYlNDU21fbnktVWRXdVZpd1lIdm83SEdGVGlYS0hrYkJiZE1aQkFfZVh4WUJwbmxWN9IBckFVX3lxTFAxQmkzWEVLNTQwcDNwWWY1SDJsTE8yYUd0c1hDaEVXMXg5Nk4xRmNSSlRZN2dQVkVGbXJDVnk0X0NhYm1zREJxUS1nZ3JTMTRVUWdpalNtMzlWd3REV1RlN2R1TzcySHVGX1pkSm5EQXlUUQ?oc=5",
-              "published": "2026-11-27T17:56:17+09:00"
+              "title": "\"삼성 기술 빼내려 변호사까지…\" 로펌 대표 구속영장 청구",
+              "original": "\"삼성 기술 빼내려 변호사까지…\" 로펌 대표 구속영장 청구",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNk9CYUctWWpSTlRFTTdiZzZsNkZLUlhsYVlUWVplcjFzTVhtU1F0ZnJZdGRIeDdwZ0JESHF5aVZ4a3hwRDdpXzR5TVRFTUZad240ZWpva1VlZw?oc=5",
+              "published": "2026-11-30T17:56:21+09:00"
             },
             {
-              "title": "삼성전자, 역대 최대 30조 배당…이재용 4488억 수령",
-              "original": "삼성전자, 역대 최대 30조 배당…이재용 4488억 수령",
-              "source": "글로벌이코노믹",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT2RyRUNwaE02QTJWM0ZkcFRST3hKTGRxcF9ab2FZblJqODEwTkZiRjJ2b0kwdUFmb3lZVWNWbVB5aXBqSHVIZG1PN3dodldmR1RZOUJKcmlKbjQtelJ2NjNBeE01amZYeThhTkFybHZLVl9fYmlzX2VoaXBqZFM4UFdMNVppZw?oc=5",
-              "published": "2026-11-27T17:49:04+09:00"
+              "title": "증권사들 \"삼성전자 다시 담아라\" [한경 프리미엄9 TODAY]",
+              "original": "증권사들 \"삼성전자 다시 담아라\" [한경 프리미엄9 TODAY]",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SNkZPV0cta2J5SkxUTjRXUnI0S3hwWF9xSnJOaUktTXp6NnBJTmxvcGozZENhSVR2UGg2SHBhSVVWOUJFNnU1akJuTllwaXlXYUdlM19YRzVvUQ?oc=5",
+              "published": "2026-11-30T17:45:22+09:00"
             },
             {
-              "title": "\"삼성전자ㆍSK하이닉스 장기투자 후보로⋯AIㆍ이익ㆍ주주환원 주목\"",
-              "original": "\"삼성전자ㆍSK하이닉스 장기투자 후보로⋯AIㆍ이익ㆍ주주환원 주목\"",
-              "source": "이투데이",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VMlAzUU53ZzB1WUZQOGdSajBETlpjVVVKVTFnaTQ0dTF3RG5uNE1fb3paOXZiQ2pfalZ6Wjc2djJ6RlE4Q3Y2OEc2VC1rUUhCTEg4Zg?oc=5",
-              "published": "2026-11-27T17:46:00+09:00"
+              "title": "삼성전자, 평택 사회복지시설 가스 안전 개선 위해 기금 1억원 전달",
+              "original": "삼성전자, 평택 사회복지시설 가스 안전 개선 위해 기금 1억원 전달",
+              "source": "매일일보",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdW1PN3lJVThGZTZidHA4a0toNFNvSzdOcExWcjdQb1BSdXhOV1pTUWx2M0hsOTZVZXNFMDdudDVKbkFZRlhBS2pucW1hMHhRbzBoazlscGh3Nm5pMGIzSDA0Tm8?oc=5",
+              "published": "2026-11-30T17:41:21+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 재료 없이 강세",
-          "body": "한화에어로스페이스는 특별한 재료 없이 +5.74% 오른 <b>663,000원</b> 마감.",
-          "pct": 5.74,
-          "price": 663000.0,
-          "prev_close": 627000.0,
+          "title": "한화에어로스페이스 - 재료 없이 상승",
+          "body": "한화에어로스페이스는 특별한 재료 없이 +2.41% 오른 <b>679,000원</b> 마감.",
+          "pct": 2.41,
+          "price": 679000.0,
+          "prev_close": 663000.0,
           "currency": "KRW",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -515,8 +493,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 663000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "보합권에서 출발",
-              "text": "장 초반 큰 변동 없이 보합 수준에서 거래가 시작되며 관망세가 이어짐"
+              "title": "보합권 출발",
+              "text": "개장 초반에는 큰 변동 없이 전일 수준에서 거의 움직이지 않는 흐름"
             },
             {
               "time": "10:30AM",
@@ -526,7 +504,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-11-30",
               "title": "오전 중 상승 전환",
-              "text": "오전 중반 들어 상승폭이 뚜렷해지며 자주포 관련 개발 소식이 투자심리 자극"
+              "text": "보합권에 머물던 흐름에서 벗어나 오전 중반 들어 뚜렷한 상승세로 돌아섬"
             },
             {
               "time": "1:00PM",
@@ -535,18 +513,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 663000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "실적 발표 속 상승 지속",
-              "text": "3분기 영업이익 공개와 함께 탄도수정신관 개발 소식까지 겹치며 오름세 이어짐"
+              "title": "상승폭 소폭 확대",
+              "text": "오전의 상승 전환 흐름이 점심 무렵까지 이어지며 상승폭이 조금 더 커짐"
             },
             {
               "time": "마감",
-              "price": 678000.0,
-              "pct": 2.26,
+              "price": 679000.0,
+              "pct": 2.41,
               "prev_close": 663000.0,
               "is_close": true,
               "date": "2026-11-30",
-              "title": "오름폭 다소 줄며 마감",
-              "text": "오후 고점 대비 상승폭이 소폭 줄었으나 하루 내내 강세 기조를 유지하며 마감"
+              "title": "상승폭 일부 반납 마감",
+              "text": "점심 무렵 고점 대비 오후 들어 상승폭을 다소 줄이며 하루 거래를 마무리"
             }
           ],
           "slot_total": 4,
@@ -555,13 +533,13 @@ window.NOTEFOLIO_BRIEFING = {
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - 인도서 가전·공조 호조",
-          "body": "LG전자는 인도 시장에서 가전·공조 부문이 호조를 보이며 +7.10% 오른 <b>144,800원</b> 마감.",
-          "pct": 7.1,
-          "price": 144800.0,
-          "prev_close": 135200.0,
+          "title": "LG전자 - 재료 없이 급등",
+          "body": "LG전자는 뚜렷한 재료 없이 +6.70% 오른 <b>154,500원</b> 마감.",
+          "pct": 6.7,
+          "price": 154500.0,
+          "prev_close": 144800.0,
           "currency": "KRW",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -571,7 +549,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-11-30",
               "title": "장 초반 강세 출발",
-              "text": "개장 직후부터 뚜렷한 상승세로 시작하며 하루 거래를 긍정적으로 열어감"
+              "text": "개장과 동시에 상승 흐름을 타며 하루를 긍정적인 분위기로 시작한 모습"
             },
             {
               "time": "10:30AM",
@@ -580,8 +558,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 144800.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오전 중 상승 유지",
-              "text": "오전 내내 비슷한 수준의 오름세가 이어지며 큰 변화 없이 강세 지속"
+              "title": "상승폭 보합 수준 유지",
+              "text": "오전 중반까지 큰 변화 없이 장 초반의 상승폭을 거의 그대로 이어감"
             },
             {
               "time": "1:00PM",
@@ -590,55 +568,33 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 144800.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오후 들어 상승 폭 확대",
-              "text": "점심 이후 상승 탄력이 더해지며 이날 가장 높은 구간으로 올라서는 흐름"
+              "title": "오후 들어 상승 재개",
+              "text": "점심 무렵 들어서며 상승폭이 다시 확대되는 흐름으로 전환되는 모습"
             },
             {
               "time": "마감",
-              "price": 154400.0,
-              "pct": 6.63,
+              "price": 154500.0,
+              "pct": 6.7,
               "prev_close": 144800.0,
               "is_close": true,
               "date": "2026-11-30",
-              "title": "상승 폭 더 키우며 마감",
-              "text": "장 후반 들어 오름세가 한층 강해지며 하루 중 최고 수준에서 거래를 마침"
+              "title": "상승폭 확대 마감",
+              "text": "오후 들어 커진 오름세가 장 마감까지 이어지며 하루 중 가장 큰 상승폭 기록"
             }
           ],
           "slot_total": 4,
-          "news": [
-            {
-              "title": "인도서 몸집 키우는 삼성·LG ‘희비’ … 삼성, 스마트폰 정체 vs LG, 가전·공조 호조",
-              "original": "인도서 몸집 키우는 삼성·LG ‘희비’ … 삼성, 스마트폰 정체 vs LG, 가전·공조 호조",
-              "source": "CEO스코어데일리",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MWElzTlBBOGY0SzhBTS10bFBFZ2tHYVkzRURsTDZMV0tNR2QtVEJWVlc4SnNkZlhnd1VTSE05dVJkNWxGMm5lNU0xeW9wVUxsWm1qdjBab2tLelJDTmZxZE92c3pNb3Fy?oc=5",
-              "published": "2026-11-27T17:24:12+09:00"
-            },
-            {
-              "title": "조주완 전 LG전자 사장, 부산대 AX융합연구원장 맡는다",
-              "original": "조주완 전 LG전자 사장, 부산대 AX융합연구원장 맡는다",
-              "source": "이데일리",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObjZnVHNKb2cwY2NKdFJxWjFpZ3NRMTBldGJ6aGRhV1Q5R3ExdXdmLXE4bTB4YUNkWlMzRnNiYS00amxEbEN6NXZjTUdLX1FObmwwUFRQYjNndUlDdS1Bd1dTdmV0aUUxdEhIZGFEMzlkMDhualN1LVF3WWtpWncxNA?oc=5",
-              "published": "2026-11-27T17:18:43+09:00"
-            },
-            {
-              "title": "AI 시대 통신망 경쟁, 다운로드 넘어 업로드로…6G 기술 선점 경쟁",
-              "original": "AI 시대 통신망 경쟁, 다운로드 넘어 업로드로…6G 기술 선점 경쟁",
-              "source": "이지경제",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94VDdMcUJ3R3RrazZvNms3RkM5cWEyV2ZhcVZHS2YxRXFOTUJqUjE4WGxSLUZYVkFFV2FsOE1ZWnNlRFkzVWRGMHFWaG5XZ0dpZWRFR0FEa19acW1iTERFMkJZUlk3ODhNY0duWk53?oc=5",
-              "published": "2026-11-27T16:57:05+09:00"
-            }
-          ]
+          "news": []
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - 中 통한 극복 기대 속 상승",
-          "body": "현대차는 매출 감소와 유럽 판매 부진으로 3분기 성장 엔진이 냉각됐다는 평가에도 +4.87% 오른 <b>269,000원</b> 마감. 장재훈 부회장이 중국 현지화 성과로 위기를 극복하겠다고 밝히고 내년 중국에 아이오닉 M을 출시한다는 소식이 투자심리를 끌어올린 모습이다.",
-          "pct": 4.87,
-          "price": 269000.0,
-          "prev_close": 256500.0,
+          "title": "현대차 - 자율주행 등 신사업 기대감",
+          "body": "현대차는 광주에서 자율주행 '아트리아 AI' 기술 개발에 총력을 기울이는 가운데 +4.83% 오른 <b>282,000원</b> 마감했다. 기아와 함께 모바일 로봇 '모베드' 양산 1호를 한국원자력환경공단에 인도하는 등 신사업 확장 소식도 이어졌다.",
+          "pct": 4.83,
+          "price": 282000.0,
+          "prev_close": 269000.0,
           "currency": "KRW",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -647,8 +603,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 269000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "장 초반 상승 출발",
-              "text": "개장 직후 완만한 오름세로 시작하며 상승 흐름 속에 거래가 이어짐"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후부터 상승세로 출발하며 하루 거래를 긍정적으로 시작한 흐름"
             },
             {
               "time": "10:30AM",
@@ -657,8 +613,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 269000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오전 중 상승 폭 확대",
-              "text": "오전 중반 들어 오름폭이 커지며 경영진 교체 소식 속 거래량 늘어남"
+              "title": "오전 중 상승폭 확대",
+              "text": "장 초반 오름세가 오전 내내 꾸준히 이어지며 상승폭이 한층 더 커짐"
             },
             {
               "time": "1:00PM",
@@ -667,49 +623,48 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 269000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "점심 무렵 상승세 유지",
-              "text": "오전 고점 수준을 유지한 채 보합 흐름 지속되며 추가 상승 동력은 제한적"
+              "title": "상승폭 제자리 유지",
+              "text": "오전 고점 수준에서 큰 변화 없이 점심 무렵까지 비슷한 상승폭이 지속됨"
             },
             {
               "time": "마감",
-              "price": 279500.0,
-              "pct": 3.9,
+              "price": 282000.0,
+              "pct": 4.83,
               "prev_close": 269000.0,
               "is_close": true,
               "date": "2026-11-30",
-              "title": "소폭 조정 속 마감",
-              "text": "오후 들어 상승폭이 다소 줄었으나 하루 전체로는 견조한 오름세를 유지하며 마감"
+              "title": "소폭 추가 상승 마감",
+              "text": "로봇 양산 인도 등 소식이 전해진 가운데 오후 들어 상승폭이 조금 더 확대되며 마감"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "매출 줄고 유럽 판매 뒷걸음···현대차, 3분기 성장 엔진 냉각",
-              "original": "매출 줄고 유럽 판매 뒷걸음···현대차, 3분기 성장 엔진 냉각",
-              "source": "공유경제신문",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83aFo5THRNcE5wMW00a3RpeGVFSl9ZNFNIaU1mQkFYUm9HVW9SNzIwRTRJdDlYclZqNmVsSzFXNFZiUGIyWEZyYi1FSWUtWENvMG1sUDViTm96VENMeDN3aEVwZzJ0NndMT0E?oc=5",
-              "published": "2026-11-27T17:53:07+09:00"
+              "title": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 한국원자력환경공단에 인도",
+              "original": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 한국원자력환경공단에 인도",
+              "source": "코리아리포트",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZk04d3ZUM0lDT2RyT3lFbmNOU0tqcXpOR09rVHVHQWJpWTAtdG5wX0VqbnFBSlZOUGJQcEFmX3d6YWNmWDZucFJTR1dQaGxLWDZCNXJubUtielhzR19JMFhzbV9BWGpTVXJMOWxRa1M?oc=5",
+              "published": "2026-11-30T17:45:23+09:00"
             },
             {
-              "title": "장재훈 현대차그룹 부회장 \"중국 통해 극복…3년 넘게 쌓은 현지화 결실\"",
-              "original": "장재훈 현대차그룹 부회장 \"중국 통해 극복…3년 넘게 쌓은 현지화 결실\"",
-              "source": "파이낸셜포스트",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwSjlKMFJLbnVLSjd5Sll5MFZFblBIc3RsdFJXTThxTi1qY3BRZ0xYVG52VmFFWXRjNXVENG1fVXhMT3NYSzlkOF8wU09iX0VGQ0lQd1BPUHQ0ZERPekRENy1CelpvVjVtbC1DSWpOQ1ZZQXMw?oc=5",
-              "published": "2026-11-27T17:32:25+09:00"
+              "title": "안동시, 현대차 등과 대마 기반 자동차 부품 소재 공동연구",
+              "original": "안동시, 현대차 등과 대마 기반 자동차 부품 소재 공동연구",
+              "source": "경북일보",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBac0sxWE4xM3JqZTZUS3czWlluVjVhSHJjZXNtZHFLejBwWmxpWTZWdjJWeEhkSGxIcEk2cmJwcHJQdXcyUmJzSzhFOGhTU29pb3QyNTZOYUtVUF9EcWFjTkFvUm12U1Etd05ncE1aMA?oc=5",
+              "published": "2026-11-30T17:43:30+09:00"
             },
             {
-              "title": "현대차, 소형 전기 SUV '아이오닉 M' 내년 中 출격",
-              "original": "현대차, 소형 전기 SUV '아이오닉 M' 내년 中 출격",
-              "source": "한국경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TnQ1ajg5TWdTallIOTFwRE5vS3BYUjY0WWNTWUY1SFowWGVHQU02b3YtNTBWWW1fQ1dwRElFZ3B2MWJ5NFdwZ1phNk84NEpWOXRiMzkyZTd1UQ?oc=5",
-              "published": "2026-11-27T17:26:19+09:00"
+              "title": "현대차, 자율주행 총력…광주서 '아트리아 AI' 담금질",
+              "original": "현대차, 자율주행 총력…광주서 '아트리아 AI' 담금질",
+              "source": "ER 이코노믹리뷰",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2NndveWUxc3hJRkplRmVsZUhZdEZsRXdxNENHTzhPcC1XbGg2ZnZnYWkzNDc1WGxmWXF1LXEtZy1zNWVyYVFtMzBuS3U2eWp1RXNaeFo2Q2tUZlZjS1lyOXJEWnFuZkhqajVTOA?oc=5",
+              "published": "2026-11-30T17:43:01+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-11-27-kr.md",
-      "refreshed_at": "2026-11-27 18:01:01 KST",
-      "slots_refreshed_at": "2026-11-30 15:40:52 KST"
+      "markdown": "briefings/2026-11-30-kr.md",
+      "refreshed_at": "2026-11-30 18:01:00 KST"
     }
   }
 };
