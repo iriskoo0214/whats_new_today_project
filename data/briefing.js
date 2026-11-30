@@ -1,15 +1,15 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-01 06:15:26 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-01 07:01:00 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 11. 28. 7:01AM",
+      "label": "미국 증시 요약 2026. 12. 1. 7:01AM",
       "chips": [
         "전체",
         "IBM",
@@ -22,27 +22,20 @@ window.NOTEFOLIO_BRIEFING = {
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 5종목 상승 — 아이온큐가 +6.07%로 가장 많이 올랐고 마이크로소프트가 +0.60%로 상승폭이 가장 작았습니다.",
-      "market_headline": "AI·반도체주 저가 매수 반등에 나스닥 2.3%↑",
-      "market_card": {
-        "title": "3대 지수 동반 상승 마감...다우 592포인트↑ 나스닥 2.3%↑",
-        "bullets": [
-          "반도체주 저가매수 마이크론·마벨 7%대 급등",
-          "10년물 금리 8.8bp 상승 금리·달러 동반 강세",
-          "나스닥 주간 6%↑ 블랙프라이데이 훈풍 지속"
-        ]
-      },
+      "headline": "해외 5종목 중 3종목 상승, 2종목 하락 — 아이온큐가 +5.17%로 가장 많이 올랐고 마이크로소프트가 -1.15%로 가장 부진했습니다.",
+      "market_headline": "",
+      "market_card": null,
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - 데이터센터 핵심 공급업체 부상",
-          "body": "IBM은 스마트 병원과 데이터센터의 핵심 공급업체로 부상했다는 평가 속에 +1.89% 오른 <b>248.08달러</b> 마감.",
-          "pct": 1.89,
-          "price": 248.0800018310547,
-          "prev_close": 243.47000122070312,
+          "title": "IBM - IBM(International Business Machin…",
+          "body": "-1.14% 내린 <b>245.24달러</b> 마감. IBM(International Business Machines), 개인 정보 보호, 블록체인 및 AI 분야에서 역할 강화 · Granite Vision 5.0 4B: IBM…",
+          "pct": -1.14,
+          "price": 245.24000549316406,
+          "prev_close": 248.0800018310547,
           "currency": "USD",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "11:30PM",
@@ -68,31 +61,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "웨스턴디지털 vs. IBM: 어느 데이터 스토리지 종목이 더 현명한 베팅인가?",
-              "original": "Western Digital vs. IBM: Which Data Storage Stock is the Smarter Bet?",
-              "source": "Zacks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-vs-ibm-data-121200982.html",
-              "published": "2026-11-27T21:12:00+09:00"
+              "title": "IBM(International Business Machines), 개인 정보 보호, 블록체인 및 AI 분야에서 역할 강화",
+              "original": "International Business Machines (IBM) Deepens Its Role In Privacy, Blockchain And AI",
+              "source": "Simply Wall St.",
+              "url": "https://finance.yahoo.com/technology/ai/articles/international-business-machines-ibm-deepens-171643195.html",
+              "published": "2026-12-01T02:16:43+09:00"
             },
             {
-              "title": "IBM, 스마트 병원과 데이터센터의 핵심 공급업체로 부상",
-              "original": "IBM (IBM) Is A Key Supplier In Smart Hospitals And Data Centres",
-              "source": "Simply Wall St.",
-              "url": "https://finance.yahoo.com/technology/articles/ibm-ibm-key-supplier-smart-021259557.html",
-              "published": "2026-11-27T11:12:59+09:00"
+              "title": "Granite Vision 5.0 4B: IBM의 4B 문서 추출 VLM",
+              "original": "Granite Vision 5.0 4B: IBM의 4B 문서 추출 VLM",
+              "source": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91OFFxWW4xQ1pLX2FCUEhwRllJUlZqMXU1andXTnB2d0h4SW5NTlBzSXFhMlJncUpYSXAzMjVYNktjWloyazRjRl9yNmFraUNPX2hWMjByZS05Ulo0aHNKNjViM0otVS10MHBCUi14aFZCRlE?oc=5",
+              "published": "2026-12-01T00:45:02+09:00"
+            },
+            {
+              "title": "IBM, 구조화된 문서 변환을 위한 Granite Docling V2 출시",
+              "original": "IBM, 구조화된 문서 변환을 위한 Granite Docling V2 출시",
+              "source": "Unite.AI",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjBRSnVHUkZrRzdXZERHSFhlUGFyVm9sMDVqT243cHNkNDNIRFlsSEtSclExYjVGVDZUVVM1X1AxVFpyQk5LTFg2TTIxUVlkZVdhVlRDOUc0elRBbTJsZ1ZnelZDSF90M1pXUkc5WldlX2Rkcmw1eUxCS2RDUkVBbEdMekZTcU5hT3EwdVZaUHR3eXk0c3c?oc=5",
+              "published": "2026-12-01T00:34:03+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 장애 복구 코드 레드 가동",
-          "body": "마이크로소프트는 1시간 내 장애 복구를 목표로 한 '코드 레드' 가동 소식에 +0.60% 오른 <b>492.85달러</b> 마감. 코파일럿 개편으로 PC 메모리 중요성이 커질 것이라는 전망도 나오며 관심이 이어진 모습이다.",
-          "pct": 0.6,
-          "price": 492.8500061035156,
-          "prev_close": 489.92999267578125,
+          "title": "마이크로소프트 - NICE(TASE:NICE), 저평가된…",
+          "body": "-1.15% 내린 <b>487.20달러</b> 마감. NICE(TASE:NICE), 저평가된 관점이 계속 주목받음에 따라 Microsoft AI 제휴 확대 · 마이크로소프트는 OLED 화면이 내장된 새로운…",
+          "pct": -1.15,
+          "price": 487.20001220703125,
+          "prev_close": 492.8500061035156,
           "currency": "USD",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "11:30PM",
@@ -118,38 +118,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "마이크로소프트 주가, 1시간 내 장애 복구 목표로 한 '코드 레드'에 0.26% 상승",
-              "original": "Microsoft Stocks Rise 0.26% as Code Red Targets One-Hour Outage Recovery",
-              "source": "GuruFocus.com",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-rise-0-26-182320294.html",
-              "published": "2026-11-28T03:23:20+09:00"
+              "title": "NICE(TASE:NICE), 저평가된 관점이 계속 주목받음에 따라 Microsoft AI 제휴 확대",
+              "original": "NICE (TASE:NICE) Expands Microsoft AI Tie Up As Undervalued View Stays In Focus",
+              "source": "Simply Wall St.",
+              "url": "https://finance.yahoo.com/technology/ai/articles/nice-tase-nice-expands-microsoft-201502072.html",
+              "published": "2026-12-01T05:15:02+09:00"
             },
             {
-              "title": "마이크로소프트, 코파일럿 개편…PC 메모리 중요성 커질 전망",
-              "original": "마이크로소프트, 코파일럿 개편…PC 메모리 중요성 커질 전망",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyN2E3dXhFOXJLYUk2QnVxMXYzby1ya0RsWlVyRnRrX0lsLUZRNzYwMXRERWl0Z0J1c3lqNk1rOC02OWFHRWthT3FpZDh4MWlpNGVZRGxB0gFWQVVfeXFMUDI3YTd1eEU5ckthSTZCdXExdjNvLXJrRGxaVXJGdGtfSWwtRlE3NjAxdERFaXRnQnVzeWo2TWs4LTY5YUdFa2FPcWlkOHgxaWk0ZVlEbEE?oc=5",
-              "published": "2026-11-27T23:22:16+09:00"
+              "title": "마이크로소프트는 OLED 화면이 내장된 새로운 Xbox Elite Series 3 컨트롤러를 준비하고 있습니다.",
+              "original": "마이크로소프트는 OLED 화면이 내장된 새로운 Xbox Elite Series 3 컨트롤러를 준비하고 있습니다.",
+              "source": "GameGPU",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeEtBU2tVSktla1l4cl9mYnRuUEdRUnFacTJZWHUwWlRVLUEyV0w1Z1JPbU1kNzB2NWhPRzI1YzQ2WW9IMTNQb1BfOHYyd0JTZFBPYmZLaGk0Rkl0Q0gwMlNpbEc3NjkwOXhHR0xPd0xYWHAxSnJGWGt3UG9URExjSGo5NTVGYV9sXzlXalVGWngya2dzTGd2dDEtYzh3dWcyam5ldmtJUUo?oc=5",
+              "published": "2026-12-01T03:16:17+09:00"
             },
             {
-              "title": "메타의 신용부도스와프 비용, JP모간 데이터 기준 마이크로소프트·알파벳의 약 2배...자본지출에 부담",
-              "original": "Meta’s Credit Swaps Cost About Twice Microsoft’s and Alphabet’s, per JPMorgan Data. That’s a Problem for Its Capex",
-              "source": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0RBcXJjTTJEa09QR3lxdDV5dEVrU3oyaHJHZTZDQ09UYjQ4bW9jQ09aa0FXOU9zc2hYXzdmRi1tYVpQOXVtZWZfWUZ1c1hiaHhuX0F1RzZHM2Y1VEg5RWl2dFItLWhQSTNrSkxWQkRReDFKRFk0T2QyQzhJcXo4a2swdlE3bXZmUlpiWTFKZm05T2dIYlNEVGVlQlVzTjVuTmNBNVAxVFZTX0IzQkRUVXJFcF9iWWM1WWttWnlDcHJZLURMN3VGMnZWbGVMVmNuQlhzcg?oc=5",
-              "published": "2026-11-27T23:16:24+09:00"
+              "title": "소식통에 따르면 아마존과 마이크로소프트의 클라우드 사업부가 새로운 엄격한 ‘빅테크 게이트키퍼’ 규제의 적용을 받게 될 전망이다.",
+              "original": "소식통에 따르면 아마존과 마이크로소프트의 클라우드 사업부가 새로운 엄격한 ‘빅테크 게이트키퍼’ 규제의 적용을 받게 될 전망이다.",
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZkdBU3J4cGtEVHV3UnE0cVlWak5kM1Y1U25hSlBlRE5FckRadWZiZFliT2IzcGlQQ1Fhby1RRWlYcXI1SDRNRzNpM0hRbjU0ODUzelJ0dFdxdlZodjNGRmNDRFRFMzZCSHNvaWx5NTVDX3NzMUN4Zw?oc=5",
+              "published": "2026-12-01T01:43:14+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - QKD 시스템 검증 통과",
-          "body": "아이온큐는 QKD 시스템이 핵심 통신용 아이데미아 검증을 통과했다는 소식에 +6.07% 오른 <b>24.97달러</b> 마감. 양자컴퓨팅 경쟁주 대비 상승 여력을 둘러싼 비교 분석도 나오며 투자자 관심이 커진 모습이다.",
-          "pct": 6.07,
-          "price": 24.969999313354492,
-          "prev_close": 23.540000915527344,
+          "title": "아이온큐 - 오늘 IonQ 주식을 구매하면 평생을…",
+          "body": "+5.17% 오른 <b>26.26달러</b> 마감. 오늘 IonQ 주식을 구매하면 평생을 보낼 수 있을까요? · IonQ vs. Nebius: 2027년에는 양자 컴퓨팅 또는 인공 지능 주식이 더 나은…",
+          "pct": 5.17,
+          "price": 26.260000228881836,
+          "prev_close": 24.969999313354492,
           "currency": "USD",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "11:30PM",
@@ -175,43 +175,43 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "시장이 꺾이면 아이온큐 주식은 얼마나 위험할까?",
-              "original": "How Risky Is IonQ Stock If The Market Turns?",
-              "source": "Trefis",
-              "url": "https://www.trefis.com/stock/ionq/articles/629325/how-risky-is-ionq-stock-if-the-market-turns/2026-11-27",
-              "published": "2026-11-28T05:09:18+09:00"
+              "title": "오늘 IonQ 주식을 구매하면 평생을 보낼 수 있을까요?",
+              "original": "Could Buying IonQ Stock Today Set You Up for Life?",
+              "source": "Motley Fool",
+              "url": "https://www.fool.com/investing/2026/11/30/could-buying-ionq-stock-today-set-you-up-for-life/",
+              "published": "2026-12-01T05:05:01+09:00"
             },
             {
-              "title": "RGTI vs IONQ: 어느 양자컴퓨팅 종목이 상승 여력이 더 큰가?",
-              "original": "RGTI vs IONQ: Which Quantum Computing Stock Has More Upside Potential?",
-              "source": "Zacks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/rgti-vs-ionq-quantum-computing-160600573.html",
-              "published": "2026-11-28T01:06:00+09:00"
+              "title": "IonQ vs. Nebius: 2027년에는 양자 컴퓨팅 또는 인공 지능 주식이 더 나은 매수입니까?",
+              "original": "IonQ vs. Nebius: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+              "source": "Motley Fool",
+              "url": "https://www.fool.com/coverage/better-buy/2026/11/30/ionq-vs-nebius-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/",
+              "published": "2026-12-01T04:33:14+09:00"
             },
             {
-              "title": "아이온큐의 QKD 시스템, 핵심 통신용 아이데미아 검증 통과",
-              "original": "IonQ's QKD Systems Pass IDEMIA Validation for Critical Communications",
+              "title": "Quantinuum 대 IonQ: 2027년에는 어느 Quantum 주식이 더 나은 매수인가요?",
+              "original": "Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027?",
               "source": "Zacks",
-              "url": "https://finance.yahoo.com/technology/ai/articles/ionqs-qkd-systems-pass-idemia-104600717.html",
-              "published": "2026-11-27T19:46:00+09:00"
+              "url": "https://finance.yahoo.com/markets/stocks/articles/quantinuum-vs-ionq-quantum-stock-190000084.html",
+              "published": "2026-12-01T04:00:00+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - 中 거래중단 결단 속 소폭 상승",
-          "body": "엔비디아는 중국 관련 거래에 대한 강경 대응 방침이 부각된 가운데 +0.80% 오른 <b>150.49달러</b> 마감. 젠슨 황과 연계된 중국 시설에서 최첨단 칩이 발견됐다는 보도와 향후 가치 하락 가능성을 제기하는 분석도 나오며 투자심리가 엇갈린 모습이다.",
-          "pct": 0.8,
-          "price": 150.49000549316406,
-          "prev_close": 149.3000030517578,
+          "title": "엔비디아 - 엔비디아, 의회 출석 앞두고 中밀반입…",
+          "body": "+1.37% 오른 <b>152.55달러</b> 마감. 엔비디아, 의회 출석 앞두고 中밀반입 차단책 발표…\"면피용\" 지적도 · 엔비디아, 젠슨 황 청문회 앞두고 AI칩 수출 감시 대책 내놔 ·…",
+          "pct": 1.37,
+          "price": 152.5500030517578,
+          "prev_close": 150.49000549316406,
           "currency": "USD",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 147.33999633789062,
-              "pct": -2.09,
+              "price": 148.7100067138672,
+              "pct": -1.18,
               "prev_close": 150.49000549316406,
               "is_close": false,
               "date": "2026-11-30",
@@ -232,38 +232,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "젠슨 황 부담 커지나…‘불륜 상대’ 연계 中시설서 엔비디아 최첨단 칩 발견",
-              "original": "젠슨 황 부담 커지나…‘불륜 상대’ 연계 中시설서 엔비디아 최첨단 칩 발견",
-              "source": "경기일보",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vb05LRklmQW9ZYkpuNC1hVnRZVXdrbHczLXo0ZmtYbms0V3NJQkg2OGxETW1WWHdETGVYdmtjbUF3dEVvQ0Nya3BnQjFLVWNvTzdoQ1lOaGRGNDg?oc=5",
-              "published": "2026-11-28T06:46:28+09:00"
-            },
-            {
-              "title": "AI 노스트라다무스 \"엔비디아·테슬라 가치 잃을것\"…대체 왜 - 머니투데이",
-              "original": "AI 노스트라다무스 \"엔비디아·테슬라 가치 잃을것\"…대체 왜 - 머니투데이",
+              "title": "엔비디아, 의회 출석 앞두고 中밀반입 차단책 발표…\"면피용\" 지적도",
+              "original": "엔비디아, 의회 출석 앞두고 中밀반입 차단책 발표…\"면피용\" 지적도",
               "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kLTBjZFRSZ1ZMR016VkQ4YXZpeHNrMmYyYVVvVVBqZ1ZMSGptTS1QNmJMSEJGekx2eXpUQ3l5MFJRbHNRY0cyRF84ZklHQUNuZzRjZTdLVTEwLTYwa3ZiUTI1dkwtSUxp0gFuQVVfeXFMT1c0emQtNjdVaVpTMzVYeFN3ZnEwOTBiZ0YxRGJNOC1qN3pRVUFUQVRxNllyYUFqMElTU0xnVFhVbG1Jd1MtaHNHLXlJSnVGTmlBZTA1SzBCR0RtQ1NFem03YkhmdHVpNEtab1BrcVE?oc=5",
-              "published": "2026-11-28T06:43:37+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TWWx1ZHd5UDI0TkZnakFzdEMwSTBnWTFKa0RuYmE4cXpFYXY0dlpvd1ZzOGdOZWoza3Buc0lqWGRGZDUxT3NyTzRNa0hJNktBd1RBUzJRb3FIUEhQOEpORldXQ1dMVS0w0gFuQVVfeXFMTXJKQS1RQ29NLW9wd1N4REZUTjY2SVFoUkppWlpZNnBPUE9JNW5weEZaZ2VvdVg0dWhXbnR0eVdEdFY4QnFjZ0VkdEFvSWprUkxER3F6RHhwMzNQaERTelBuZm9DTFRyS0FnNm9yakE?oc=5",
+              "published": "2026-12-01T06:46:27+09:00"
             },
             {
-              "title": "“중국 냄새만 풍겨도 거래중단” 엔비디아 결단…中 AI독립 빨라질까",
-              "original": "“중국 냄새만 풍겨도 거래중단” 엔비디아 결단…中 AI독립 빨라질까",
-              "source": "매일경제",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01a2pPS3VjRTNvOHlQdTZNZFQxOXJkNlhQU1Ixd3d4X2Z6b3QxVjYyZG1DcDkwZWptTnNPcmJySE5zcWVBQ2ZEZnRRQTE3VWRtVGc?oc=5",
-              "published": "2026-11-28T06:20:05+09:00"
+              "title": "엔비디아, 젠슨 황 청문회 앞두고 AI칩 수출 감시 대책 내놔",
+              "original": "엔비디아, 젠슨 황 청문회 앞두고 AI칩 수출 감시 대책 내놔",
+              "source": "MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XWmZ5QWJKX0dURF9yNy13WU13OFBpX2pRaHRQdXpiZGRwWkVXYXRtR2Y2MWFuS3IzQlgxcUNkQTc3QS1mdExlNXdyOEdqeTRUOWRxLXY0SVRoQ0JSSVdn?oc=5",
+              "published": "2026-12-01T06:44:30+09:00"
+            },
+            {
+              "title": "엔비디아, AI 반도체에 추적 도구 사용 의무화⋯밀수 방지",
+              "original": "엔비디아, AI 반도체에 추적 도구 사용 의무화⋯밀수 방지",
+              "source": "이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zMktWeW0yeFV1Qk1WNDllTHpPRWRuWU9ZTFU0Yk9ZZE5mQ3RBb3Y3bkhLd1dtbFhwbDRMa09jZ0pGWGc0RHZlZGVsSUY0NVB0czNHcA?oc=5",
+              "published": "2026-12-01T06:31:00+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - 핀테크 비교 분석 속 상승",
-          "body": "소파이테크놀로지는 누 홀딩스, 인터랙티브 브로커스 등과 비교되며 핀테크 투자처로서의 매력이 부각된 가운데 +2.30% 오른 <b>13.37달러</b> 마감.",
-          "pct": 2.3,
-          "price": 13.369999885559082,
-          "prev_close": 13.069999694824219,
+          "title": "소파이테크놀로지 - Morningstar 대 SoFi Tech…",
+          "body": "+0.82% 오른 <b>13.48달러</b> 마감. Morningstar 대 SoFi Technologies: 2027년에는 어느 금융주가 더 나은 매수인가요? · Circle vs. SoFi: 현재 어느 핀테크 주식…",
+          "pct": 0.82,
+          "price": 13.479999542236328,
+          "prev_close": 13.369999885559082,
           "currency": "USD",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "slots": [
             {
               "time": "11:30PM",
@@ -289,32 +289,31 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "누 홀딩스 vs. 소파이: 어느 핀테크 강자가 더 현명한 매수인가?",
-              "original": "Nu Holdings vs. SoFi: Which Fintech Powerhouse Is the Smarter Buy?",
-              "source": "Zacks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-vs-sofi-fintech-165300670.html",
-              "published": "2026-11-28T01:53:00+09:00"
-            },
-            {
-              "title": "인터랙티브 브로커스 그룹 vs. 소파이 테크놀로지스: 2027년 더 나은 금융 종목은?",
-              "original": "Interactive Brokers Group vs. SoFi Technologies: Which Financial Stock Is a Better Buy for 2027?",
+              "title": "Morningstar 대 SoFi Technologies: 2027년에는 어느 금융주가 더 나은 매수인가요?",
+              "original": "Morningstar vs. SoFi Technologies: Which Financial Stock Is a Better Buy for 2027?",
               "source": "Motley Fool",
-              "url": "https://www.fool.com/coverage/better-buy/2026/11/27/interactive-brokers-group-vs-sofi-technologies-which-financial-stock-is-a-better-buy-for-2027/",
-              "published": "2026-11-28T01:29:26+09:00"
+              "url": "https://www.fool.com/coverage/better-buy/2026/11/30/morningstar-vs-sofi-technologies-which-financial-stock-is-a-better-buy-for-2027/",
+              "published": "2026-12-01T04:13:24+09:00"
             },
             {
-              "title": "소파이의 500종목 ETF, 단순 시가총액 가중 아니야...SFY, 미국 최대 기업들을 성장주 쪽으로 기울여",
-              "original": "SoFi’s 500-Stock ETF Doesn’t Weight Strictly by Size. SFY Tilts America’s Biggest Companies Toward Growth",
+              "title": "Circle vs. SoFi: 현재 어느 핀테크 주식이 더 나은 투자인가?",
+              "original": "Circle vs. SoFi: Which Fintech Stock Is a Better Investment Right Now?",
+              "source": "Zacks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/circle-vs-sofi-fintech-stock-173200355.html",
+              "published": "2026-12-01T02:32:00+09:00"
+            },
+            {
+              "title": "1,710만 명의 회원이 나중에 SoFi 주식이 어디로 가는지 확인합니다.",
+              "original": "17.1 Million Members Later, Here’s Where I See SoFi Stock Going",
               "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
-              "published": "2026-11-28T00:32:40+09:00"
+              "url": "https://247wallst.com/investing/2026/11/30/17-1-million-members-later-heres-where-i-see-sofi-stock-going/",
+              "published": "2026-12-01T01:33:00+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-11-28-us.md",
-      "refreshed_at": "2026-11-28 07:01:02 KST",
-      "slots_refreshed_at": "2026-12-01 06:15:26 KST"
+      "markdown": "briefings/2026-12-01-us.md",
+      "refreshed_at": "2026-12-01 07:01:00 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
