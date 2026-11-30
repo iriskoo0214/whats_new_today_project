@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-11-30 18:01:00 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-11-30 23:10:52 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 243.47000122070312,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "장중 완만한 상승",
-              "text": "AI 언어 모델 통합과 유통업체 협업 소식이 전해지며 완만한 오름세를 이어감"
+              "title": "장중 상승세 유지",
+              "text": "연세대와의 양자컴퓨터 가동 소식이 전해진 이후 매수세가 꾸준히 이어지며 상승 흐름이 지속됨"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 243.47000122070312,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "오름폭 확대 마감",
-              "text": "장 후반 들어 상승폭을 키우며 하루 중 가장 높은 수준에서 거래를 마무리함"
+              "title": "상승폭 확대 마감",
+              "text": "장 후반 들어 오름폭이 더 커지며 하루 중 가장 높은 수준에서 상승 마무리를 이어가는 중"
             }
           ],
           "slot_total": 2,
@@ -101,8 +101,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 489.92999267578125,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "상승세 유지",
-              "text": "나델라 발언과 클라우드 경쟁 관련 보도가 이어진 가운데 완만한 상승 흐름을 지속함"
+              "title": "견조한 상승 흐름",
+              "text": "AI 데이터센터 투자 논의와 경쟁사 동향 속에서도 꾸준한 매수세가 유입되며 완만한 상승세 지속"
             },
             {
               "time": "마감",
@@ -111,8 +111,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 489.92999267578125,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "오름폭 다소 축소",
-              "text": "장 막판 들어 상승분을 일부 반납하며 장중 고점 대비 낮은 수준에서 마감함"
+              "title": "상승폭 다소 축소",
+              "text": "장 막판 들어 오름폭이 줄어들며 이날 고점 대비 상승 탄력이 다소 약해진 채 흐름을 이어가는 중"
             }
           ],
           "slot_total": 2,
@@ -158,8 +158,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 23.540000915527344,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "실적 기대에 급등",
-              "text": "매출 급증 소식과 용량 완판 보도가 겹치며 하루 내내 강한 상승세를 이어감"
+              "title": "강한 상승세 지속",
+              "text": "전략적 투자 추진 소식 이후 매수세가 이어지며 하루 내내 눈에 띄는 오름세가 유지되는 모습"
             },
             {
               "time": "마감",
@@ -169,7 +169,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-11-27",
               "title": "상승폭 더 확대",
-              "text": "장 후반으로 갈수록 매수세가 몰리며 하루 중 가장 큰 상승폭으로 거래를 마감함"
+              "text": "장 후반 들어 상승 탄력이 오히려 커지며 이날 가장 높은 수준으로 오름세를 이어가는 중"
             }
           ],
           "slot_total": 2,
@@ -215,8 +215,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 149.3000030517578,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "엇갈린 소식 속 강세",
-              "text": "매수 추천과 이사회 관련 잡음이 동시에 나온 가운데서도 꾸준한 상승흐름을 유지함"
+              "title": "견조한 오름세 유지",
+              "text": "청문회 등 정책 변수 속에서도 매수세가 유지되며 상승 흐름을 꾸준히 이어가는 모습 포착"
             },
             {
               "time": "마감",
@@ -225,8 +225,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 149.3000030517578,
               "is_close": true,
               "date": "2026-11-27",
-              "title": "오름폭 다소 줄어",
-              "text": "장 후반 들어 상승세가 둔화되며 장중 고점보다 낮은 수준에서 거래를 마무리함"
+              "title": "상승폭 다소 둔화",
+              "text": "장 마감을 앞두고 오름폭이 다소 줄어들며 하루 중 고점보다 낮은 수준에서 상승을 유지하는 중"
             }
           ],
           "slot_total": 2,
@@ -272,8 +272,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.069999694824219,
               "is_close": false,
               "date": "2026-11-27",
-              "title": "꾸준한 상승 흐름",
-              "text": "특별한 소식 없이도 매수세가 이어지며 장중 내내 견조한 오름세를 유지함"
+              "title": "트렌딩 속 강세 지속",
+              "text": "트렌딩 종목으로 부각된 이후 투자자 관심이 이어지며 장중 내내 뚜렷한 상승 흐름이 유지됨"
             },
             {
               "time": "마감",
@@ -283,7 +283,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-11-27",
               "title": "상승폭 소폭 축소",
-              "text": "장 막판 들어 상승폭이 다소 줄었지만 여전히 뚜렷한 플러스권에서 거래를 마감함"
+              "text": "장 후반 들어 오름폭이 다소 줄었지만 여전히 하루 중 높은 수준에서 상승 흐름을 이어가는 중"
             }
           ],
           "slot_total": 2,
@@ -314,7 +314,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-28-us.md",
       "refreshed_at": "2026-11-28 07:01:02 KST",
-      "slots_refreshed_at": "2026-11-30 02:41:38 KST"
+      "slots_refreshed_at": "2026-11-30 23:10:52 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
