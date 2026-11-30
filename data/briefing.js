@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-11-30 10:40:42 KST",
+  "generated_at": "2026-11-30 13:10:46 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -361,18 +361,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1110000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "장 초반 급등세",
-              "text": "자사주 매입 기대감 속에 장 초반부터 강한 매수세가 유입되며 큰 폭으로 상승 출발함"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후부터 큰 폭의 오름세로 시작하며 투자심리가 양호하게 형성됨"
             },
             {
-              "time": "10:20AM",
-              "price": 1199000.0,
-              "pct": 8.02,
+              "time": "10:30AM",
+              "price": 1185000.0,
+              "pct": 6.76,
               "prev_close": 1110000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "상승폭 더 확대",
-              "text": "자사주 승부수 소식과 120만원 돌파 소식이 잇따르며 오전 중 상승폭을 한층 더 키우는 중"
+              "title": "오전 내내 상승폭 확대",
+              "text": "장 초반 상승세가 오전 중반까지 꾸준히 이어지며 오름폭이 점차 커짐"
+            },
+            {
+              "time": "12:50PM",
+              "price": 1198000.0,
+              "pct": 7.93,
+              "prev_close": 1110000.0,
+              "is_close": false,
+              "date": "2026-11-30",
+              "title": "사이드카 속 급등 지속",
+              "text": "코스피 급등에 매수 사이드카가 발동될 정도로 지수 상승을 주도하며 오름폭 더 키움"
             }
           ],
           "slot_total": 4,
@@ -419,17 +429,27 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-11-30",
               "title": "장 초반 상승 출발",
-              "text": "의료진단 AI 기술 결합 소식이 전해진 가운데 장 초반부터 꾸준히 매수세가 붙으며 상승 출발함"
+              "text": "개장 직후 완만한 오름세로 출발하며 하루를 시작함"
             },
             {
-              "time": "10:20AM",
-              "price": 186700.0,
-              "pct": 4.24,
+              "time": "10:30AM",
+              "price": 185400.0,
+              "pct": 3.52,
               "prev_close": 179100.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오전 상승폭 확대",
-              "text": "SK하이닉스와 동반 강세를 보이며 오전 중 상승폭을 꾸준히 키워가는 흐름을 이어가는 중"
+              "title": "오전 내내 오름세 지속",
+              "text": "장 초반 상승분을 지키며 오전 내내 꾸준히 상승폭을 늘려감"
+            },
+            {
+              "time": "12:50PM",
+              "price": 187400.0,
+              "pct": 4.63,
+              "prev_close": 179100.0,
+              "is_close": false,
+              "date": "2026-11-30",
+              "title": "지수 견인하며 고점 경신",
+              "text": "코스피 5,100 돌파를 이끌며 투자 소식까지 겹쳐 하루 중 가장 높은 수준까지 오름"
             }
           ],
           "slot_total": 4,
@@ -475,18 +495,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 663000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "",
-              "text": ""
+              "title": "보합권 출발",
+              "text": "개장 초반에는 큰 변동 없이 거의 보합 수준에서 움직임을 시작함"
             },
             {
-              "time": "10:20AM",
+              "time": "10:30AM",
+              "price": 676000.0,
+              "pct": 1.96,
+              "prev_close": 663000.0,
+              "is_close": false,
+              "date": "2026-11-30",
+              "title": "방산 기대감에 반등",
+              "text": "국산화 추진 소식이 전해지며 오전 중 상승폭이 눈에 띄게 확대됨"
+            },
+            {
+              "time": "12:50PM",
               "price": 680000.0,
               "pct": 2.56,
               "prev_close": 663000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "",
-              "text": ""
+              "title": "계약 소식에 상승폭 유지",
+              "text": "탄도수정신관 개발 계약 체결 소식까지 더해지며 오전 상승세를 오후까지 이어가는 중"
             }
           ],
           "slot_total": 4,
@@ -511,17 +541,27 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-11-30",
               "title": "장 초반 강세 출발",
-              "text": "신제품 출시 소식이 이어지는 가운데 장 초반부터 눈에 띄는 상승세로 거래를 시작함"
+              "text": "개장과 함께 뚜렷한 오름세를 보이며 하루를 시작함"
             },
             {
-              "time": "10:20AM",
-              "price": 151500.0,
-              "pct": 4.63,
+              "time": "10:30AM",
+              "price": 151400.0,
+              "pct": 4.56,
               "prev_close": 144800.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "상승세 유지 중",
-              "text": "콜드체인 시스템 출시 소식이 연이어 전해졌으나 추가 상승 탄력은 크지 않아 상승폭을 유지 중"
+              "title": "상승폭 다소 둔화",
+              "text": "오전 초반 강세가 다소 주춤해지며 상승폭이 소폭 둔화된 흐름을 보임"
+            },
+            {
+              "time": "12:50PM",
+              "price": 153100.0,
+              "pct": 5.73,
+              "prev_close": 144800.0,
+              "is_close": false,
+              "date": "2026-11-30",
+              "title": "신사업 소식에 재가속",
+              "text": "콜드체인 관련 신제품과 사업 확대 소식이 이어지며 오후 들어 상승폭을 다시 키움"
             }
           ],
           "slot_total": 4,
@@ -568,17 +608,27 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-11-30",
               "title": "장 초반 상승 출발",
-              "text": "로봇 '모베드' 양산 관련 소식이 전해진 가운데 장 초반부터 꾸준한 매수세로 상승 출발함"
+              "text": "개장 직후 완만한 오름세로 시작하며 하루 거래를 시작함"
             },
             {
-              "time": "10:20AM",
-              "price": 279000.0,
-              "pct": 3.72,
+              "time": "10:30AM",
+              "price": 280000.0,
+              "pct": 4.09,
               "prev_close": 269000.0,
               "is_close": false,
               "date": "2026-11-30",
-              "title": "오전 상승폭 확대",
-              "text": "전북대병원과의 협력 소식 등 다양한 호재가 겹치며 오전 중 상승폭을 점차 키워가는 중"
+              "title": "오전 중 상승폭 확대",
+              "text": "전동화 전략 소식이 전해지며 오전 중 상승폭이 한층 커짐"
+            },
+            {
+              "time": "12:50PM",
+              "price": 280000.0,
+              "pct": 4.09,
+              "prev_close": 269000.0,
+              "is_close": false,
+              "date": "2026-11-30",
+              "title": "상승폭 유지한 채 횡보",
+              "text": "대표이사 선임 소식에도 추가 상승 없이 오전 고점 수준에서 유지되는 흐름"
             }
           ],
           "slot_total": 4,
@@ -609,7 +659,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-27-kr.md",
       "refreshed_at": "2026-11-27 18:01:01 KST",
-      "slots_refreshed_at": "2026-11-30 10:40:42 KST"
+      "slots_refreshed_at": "2026-11-30 13:10:46 KST"
     }
   }
 };
