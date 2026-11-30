@@ -1,9 +1,9 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-11-30 02:41:38 KST",
+  "generated_at": "2026-11-30 09:20:44 KST",
   "refreshed": [],
   "slots_refreshed": [
-    "us"
+    "kr"
   ],
   "default": "us",
   "markets": {
@@ -355,44 +355,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-27",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 1040000.0,
-              "pct": 0.68,
-              "prev_close": 1033000.0,
+              "time": "9:00AM",
+              "price": 1154000.0,
+              "pct": 3.96,
+              "prev_close": 1110000.0,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "강보합 출발",
-              "text": "전일 급락 이후 반등 시도로 장을 시작했으며 상승폭은 크지 않은 수준"
-            },
-            {
-              "time": "10:30AM",
-              "price": 1075000.0,
-              "pct": 4.07,
-              "prev_close": 1033000.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "상승폭 빠르게 확대",
-              "text": "오전 들어 매수세가 유입되며 상승폭이 빠르게 커져 4%대까지 올라섬"
-            },
-            {
-              "time": "1:00PM",
-              "price": 1097000.0,
-              "pct": 6.2,
-              "prev_close": 1033000.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "오후까지 강세 지속",
-              "text": "장 중반을 지나며 상승세가 꺾이지 않고 이어져 6%대 상승으로 폭을 넓힘"
-            },
-            {
-              "time": "마감",
-              "price": 1110000.0,
-              "pct": 7.45,
-              "prev_close": 1033000.0,
-              "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 최대로 확대",
-              "text": "오후 들어서도 매수 우위가 이어지며 하루 중 가장 큰 상승폭을 기록하며 유지 중"
+              "date": "2026-11-30",
+              "title": "장 초반 급등세",
+              "text": "코스피가 2%대 급등하며 오천피를 회복한 가운데 외국인 순매수와 자사주 소식까지 겹치며 강세로 출발함"
             }
           ],
           "slot_total": 4,
@@ -432,44 +402,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-27",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 171700.0,
-              "pct": 0.23,
-              "prev_close": 171300.0,
+              "time": "9:00AM",
+              "price": 182400.0,
+              "pct": 1.84,
+              "prev_close": 179100.0,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "소폭 상승 출발",
-              "text": "장 초반 완만한 오름세로 시작했으며 평택 투자 관련 소식이 주목받는 분위기"
-            },
-            {
-              "time": "10:30AM",
-              "price": 174500.0,
-              "pct": 1.87,
-              "prev_close": 171300.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "오름폭 점차 확대",
-              "text": "오전 중반을 지나며 상승폭이 커져 1%대를 넘어서는 흐름으로 전환"
-            },
-            {
-              "time": "1:00PM",
-              "price": 178000.0,
-              "pct": 3.91,
-              "prev_close": 171300.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "상승세 뚜렷해져",
-              "text": "오후 들어 오름폭이 한층 커지며 3%대 후반까지 상승세가 가팔라짐"
-            },
-            {
-              "time": "마감",
-              "price": 179100.0,
-              "pct": 4.55,
-              "prev_close": 171300.0,
-              "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 최고 수준 유지",
-              "text": "장 마감까지 매수세가 이어지며 하루 중 가장 높은 상승률을 이어가는 중"
+              "date": "2026-11-30",
+              "title": "장 초반 동반 강세",
+              "text": "코스피 급등 흐름 속에 우주통신 특허 독주와 의료AI 신제품 소식이 더해지며 상승 출발을 이어가는 중"
             }
           ],
           "slot_total": 4,
@@ -509,44 +449,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-27",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 637000.0,
-              "pct": 1.59,
-              "prev_close": 627000.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "상승 출발",
-              "text": "호주 레드백 생산 현지화 소식이 전해지며 장 초반부터 오름세로 시작"
-            },
-            {
-              "time": "10:30AM",
+              "time": "9:00AM",
               "price": 668000.0,
-              "pct": 6.54,
-              "prev_close": 627000.0,
+              "pct": 0.75,
+              "prev_close": 663000.0,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "오전 상승폭 확대",
-              "text": "오전 중 매수세가 강하게 유입되며 상승폭이 6%대까지 빠르게 커짐"
-            },
-            {
-              "time": "1:00PM",
-              "price": 658000.0,
-              "pct": 4.94,
-              "prev_close": 627000.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "오전 대비 상승폭 줄어",
-              "text": "오후 들어 상승 탄력이 둔화되며 오전 고점 대비 오름폭이 다소 줄어듦"
-            },
-            {
-              "time": "마감",
-              "price": 663000.0,
-              "pct": 5.74,
-              "prev_close": 627000.0,
-              "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 일부 회복",
-              "text": "장 마감 무렵 다시 매수세가 붙으며 오후 한때 줄었던 상승폭을 일부 되찾음"
+              "date": "2026-11-30",
+              "title": "장 초반 완만한 상승",
+              "text": "탄도수정신관 1700억 계약 체결과 방산기술 르포 소식이 이어지며 소폭 오름세로 장을 시작함"
             }
           ],
           "slot_total": 4,
@@ -564,44 +474,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-27",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 141500.0,
-              "pct": 4.66,
-              "prev_close": 135200.0,
+              "time": "9:00AM",
+              "price": 151700.0,
+              "pct": 4.77,
+              "prev_close": 144800.0,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "강한 상승 출발",
-              "text": "해외 가전 시장 진출 소식이 이어지며 장 초반부터 강한 상승세로 출발"
-            },
-            {
-              "time": "10:30AM",
-              "price": 144700.0,
-              "pct": 7.03,
-              "prev_close": 135200.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "상승폭 더 확대",
-              "text": "오전 중 매수세가 이어지며 상승폭이 7%대까지 확대되어 하루 중 고점에 근접"
-            },
-            {
-              "time": "1:00PM",
-              "price": 143650.0,
-              "pct": 6.25,
-              "prev_close": 135200.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "오전 상승폭 일부 반납",
-              "text": "오후 들어 상승 탄력이 둔화되며 오전 고점 대비 오름폭이 소폭 줄어듦"
-            },
-            {
-              "time": "마감",
-              "price": 144800.0,
-              "pct": 7.1,
-              "prev_close": 135200.0,
-              "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 다시 확대",
-              "text": "장 마감을 앞두고 매수세가 재차 유입되며 하루 중 최고 상승률로 마무리"
+              "date": "2026-11-30",
+              "title": "장 초반 큰 폭 강세",
+              "text": "멕시코 첫 해외 체험공간 개소와 글로벌 거점 확대 소식이 겹치며 가파른 상승세로 출발함"
             }
           ],
           "slot_total": 4,
@@ -641,44 +521,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-27",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 264500.0,
-              "pct": 3.12,
-              "prev_close": 256500.0,
+              "time": "9:00AM",
+              "price": 279000.0,
+              "pct": 3.72,
+              "prev_close": 269000.0,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "강세 출발",
-              "text": "미국 주행시험장 누적 기록 소식이 전해지며 장 초반부터 상승세로 시작"
-            },
-            {
-              "time": "10:30AM",
-              "price": 265500.0,
-              "pct": 3.51,
-              "prev_close": 256500.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "상승폭 완만히 확대",
-              "text": "오전 내내 비슷한 수준의 오름세가 이어지며 상승폭이 소폭 더 커짐"
-            },
-            {
-              "time": "1:00PM",
-              "price": 268500.0,
-              "pct": 4.68,
-              "prev_close": 256500.0,
-              "is_close": false,
-              "date": "2026-11-27",
-              "title": "오후 들어 상승폭 확대",
-              "text": "오후 들어 매수세가 강해지며 상승폭이 4%대 중반까지 뚜렷하게 커짐"
-            },
-            {
-              "time": "마감",
-              "price": 269000.0,
-              "pct": 4.87,
-              "prev_close": 256500.0,
-              "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 최대치 유지",
-              "text": "장 마감까지 강세가 꺾이지 않고 이어지며 하루 중 가장 높은 상승률을 유지"
+              "date": "2026-11-30",
+              "title": "장 초반 강한 상승",
+              "text": "수소차 기술력과 광저우 수소공장 관련 소식이 잇따라 전해지며 강세로 거래를 시작한 모습"
             }
           ],
           "slot_total": 4,
@@ -709,7 +559,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-27-kr.md",
       "refreshed_at": "2026-11-27 18:01:01 KST",
-      "slots_refreshed_at": "2026-11-29 09:28:55 KST"
+      "slots_refreshed_at": "2026-11-30 09:20:44 KST"
     }
   }
 };
