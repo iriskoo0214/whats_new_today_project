@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-11-30 23:10:52 KST",
+  "generated_at": "2026-12-01 06:15:26 KST",
   "refreshed": [],
   "slots_refreshed": [
     "us"
@@ -46,23 +46,23 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 245.6199951171875,
-              "pct": 0.88,
-              "prev_close": 243.47000122070312,
+              "price": 247.0,
+              "pct": -0.44,
+              "prev_close": 248.0800018310547,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "장중 상승세 유지",
-              "text": "연세대와의 양자컴퓨터 가동 소식이 전해진 이후 매수세가 꾸준히 이어지며 상승 흐름이 지속됨"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             },
             {
               "time": "마감",
-              "price": 248.0800018310547,
-              "pct": 1.89,
-              "prev_close": 243.47000122070312,
+              "price": 245.24000549316406,
+              "pct": -1.14,
+              "prev_close": 248.0800018310547,
               "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 확대 마감",
-              "text": "장 후반 들어 오름폭이 더 커지며 하루 중 가장 높은 수준에서 상승 마무리를 이어가는 중"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 2,
@@ -96,23 +96,23 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 499.4849853515625,
-              "pct": 1.95,
-              "prev_close": 489.92999267578125,
+              "price": 494.6159973144531,
+              "pct": 0.36,
+              "prev_close": 492.8500061035156,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "견조한 상승 흐름",
-              "text": "AI 데이터센터 투자 논의와 경쟁사 동향 속에서도 꾸준한 매수세가 유입되며 완만한 상승세 지속"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             },
             {
               "time": "마감",
-              "price": 492.8500061035156,
-              "pct": 0.6,
-              "prev_close": 489.92999267578125,
+              "price": 487.20001220703125,
+              "pct": -1.15,
+              "prev_close": 492.8500061035156,
               "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 다소 축소",
-              "text": "장 막판 들어 오름폭이 줄어들며 이날 고점 대비 상승 탄력이 다소 약해진 채 흐름을 이어가는 중"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 2,
@@ -153,23 +153,23 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 24.75,
-              "pct": 5.14,
-              "prev_close": 23.540000915527344,
+              "price": 25.649999618530273,
+              "pct": 2.72,
+              "prev_close": 24.969999313354492,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "강한 상승세 지속",
-              "text": "전략적 투자 추진 소식 이후 매수세가 이어지며 하루 내내 눈에 띄는 오름세가 유지되는 모습"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             },
             {
               "time": "마감",
-              "price": 24.969999313354492,
-              "pct": 6.07,
-              "prev_close": 23.540000915527344,
+              "price": 26.260000228881836,
+              "pct": 5.17,
+              "prev_close": 24.969999313354492,
               "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 더 확대",
-              "text": "장 후반 들어 상승 탄력이 오히려 커지며 이날 가장 높은 수준으로 오름세를 이어가는 중"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 2,
@@ -210,23 +210,23 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 151.9499969482422,
-              "pct": 1.77,
-              "prev_close": 149.3000030517578,
+              "price": 147.33999633789062,
+              "pct": -2.09,
+              "prev_close": 150.49000549316406,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "견조한 오름세 유지",
-              "text": "청문회 등 정책 변수 속에서도 매수세가 유지되며 상승 흐름을 꾸준히 이어가는 모습 포착"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             },
             {
               "time": "마감",
-              "price": 150.49000549316406,
-              "pct": 0.8,
-              "prev_close": 149.3000030517578,
+              "price": 152.5500030517578,
+              "pct": 1.37,
+              "prev_close": 150.49000549316406,
               "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 다소 둔화",
-              "text": "장 마감을 앞두고 오름폭이 다소 줄어들며 하루 중 고점보다 낮은 수준에서 상승을 유지하는 중"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 2,
@@ -267,23 +267,23 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 13.539999961853027,
-              "pct": 3.6,
-              "prev_close": 13.069999694824219,
+              "price": 13.34000015258789,
+              "pct": -0.22,
+              "prev_close": 13.369999885559082,
               "is_close": false,
-              "date": "2026-11-27",
-              "title": "트렌딩 속 강세 지속",
-              "text": "트렌딩 종목으로 부각된 이후 투자자 관심이 이어지며 장중 내내 뚜렷한 상승 흐름이 유지됨"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             },
             {
               "time": "마감",
-              "price": 13.369999885559082,
-              "pct": 2.3,
-              "prev_close": 13.069999694824219,
+              "price": 13.479999542236328,
+              "pct": 0.82,
+              "prev_close": 13.369999885559082,
               "is_close": true,
-              "date": "2026-11-27",
-              "title": "상승폭 소폭 축소",
-              "text": "장 후반 들어 오름폭이 다소 줄었지만 여전히 하루 중 높은 수준에서 상승 흐름을 이어가는 중"
+              "date": "2026-11-30",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 2,
@@ -314,7 +314,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-28-us.md",
       "refreshed_at": "2026-11-28 07:01:02 KST",
-      "slots_refreshed_at": "2026-11-30 23:10:52 KST"
+      "slots_refreshed_at": "2026-12-01 06:15:26 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
