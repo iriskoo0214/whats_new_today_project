@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-01 09:20:51 KST",
+  "generated_at": "2026-12-01 10:40:49 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -354,9 +354,19 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1255000.0,
-              "pct": 1.46,
+              "time": "9:10AM",
+              "price": 1269000.0,
+              "pct": 2.59,
+              "prev_close": 1237000.0,
+              "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 1283000.0,
+              "pct": 3.72,
               "prev_close": 1237000.0,
               "is_close": false,
               "date": "2026-12-01",
@@ -379,9 +389,19 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 193800.0,
-              "pct": 1.1,
+              "time": "9:10AM",
+              "price": 194600.0,
+              "pct": 1.51,
+              "prev_close": 191700.0,
+              "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 192800.0,
+              "pct": 0.57,
               "prev_close": 191700.0,
               "is_close": false,
               "date": "2026-12-01",
@@ -426,9 +446,19 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 691000.0,
-              "pct": 1.77,
+              "time": "9:10AM",
+              "price": 695000.0,
+              "pct": 2.36,
+              "prev_close": 679000.0,
+              "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 694000.0,
+              "pct": 2.21,
               "prev_close": 679000.0,
               "is_close": false,
               "date": "2026-12-01",
@@ -451,9 +481,19 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 152100.0,
-              "pct": -1.55,
+              "time": "9:10AM",
+              "price": 153100.0,
+              "pct": -0.91,
+              "prev_close": 154500.0,
+              "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 152900.0,
+              "pct": -1.04,
               "prev_close": 154500.0,
               "is_close": false,
               "date": "2026-12-01",
@@ -476,9 +516,19 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 279500.0,
-              "pct": -0.89,
+              "time": "9:10AM",
+              "price": 281000.0,
+              "pct": -0.35,
+              "prev_close": 282000.0,
+              "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 280000.0,
+              "pct": -0.71,
               "prev_close": 282000.0,
               "is_close": false,
               "date": "2026-12-01",
@@ -514,7 +564,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-30-kr.md",
       "refreshed_at": "2026-11-30 18:01:00 KST",
-      "slots_refreshed_at": "2026-12-01 09:20:51 KST"
+      "slots_refreshed_at": "2026-12-01 10:40:49 KST"
     }
   }
 };
