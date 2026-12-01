@@ -1,11 +1,11 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-01 15:40:48 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-01 18:01:02 KST",
+  "refreshed": [
     "kr"
   ],
-  "default": "us",
+  "slots_refreshed": [],
+  "default": "kr",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
@@ -317,7 +317,7 @@ window.NOTEFOLIO_BRIEFING = {
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 11. 30. 6:01PM",
+      "label": "한국 증시 요약 2026. 12. 1. 6:01PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -331,27 +331,20 @@ window.NOTEFOLIO_BRIEFING = {
         "다시 찾아올게요."
       ],
       "next": "us",
-      "headline": "국내 5종목 중 5종목 상승 — SK하이닉스가 +11.44%로 가장 많이 올랐고 한화에어로스페이스가 +2.41%로 상승폭이 가장 작았습니다.",
-      "market_headline": "증안펀드 확대·외국인 2.8조 매수에 코스피 6% 급등",
-      "market_card": {
-        "title": "코스피 6.21% 급등 마감...5221선 회복하며 4거래일 만에 5000선 탈환",
-        "bullets": [
-          "외국인 2조8791억원 순매수 유입",
-          "삼성전자 7%·SK하이닉스 11% 급등 견인",
-          "뉴욕증시 훈풍 속 닛케이 6만 회복"
-        ]
-      },
+      "headline": "국내 5종목 중 3종목 상승, 2종목 하락 — SK하이닉스가 +1.86%로 가장 많이 올랐고 LG전자가 -1.17%로 가장 부진했습니다.",
+      "market_headline": "",
+      "market_card": null,
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - 반도체 랠리에 급등",
-          "body": "SK하이닉스는 특별한 악재 없이 반도체 업황 기대감 속에 +11.44% 오른 <b>1,237,000원</b> 마감.",
-          "pct": 11.44,
-          "price": 1237000.0,
-          "prev_close": 1110000.0,
+          "title": "SK하이닉스 - SK하이닉스 \"美 오하이오 D램 팹…",
+          "body": "+1.86% 오른 <b>1,260,000원</b> 마감. SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\" · '슈퍼사이클' SK하닉 승진 잔치 열리나…SK그룹, 3일 임원인사 유력…",
+          "pct": 1.86,
+          "price": 1260000.0,
+          "prev_close": 1237000.0,
           "currency": "KRW",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "slots": [
             {
               "time": "9:10AM",
@@ -375,8 +368,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "1:00PM",
-              "price": 1302000.0,
-              "pct": 5.25,
+              "price": 1302500.0,
+              "pct": 5.3,
               "prev_close": 1237000.0,
               "is_close": false,
               "date": "2026-12-01",
@@ -385,8 +378,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 1261000.0,
-              "pct": 1.94,
+              "price": 1260000.0,
+              "pct": 1.86,
               "prev_close": 1237000.0,
               "is_close": true,
               "date": "2026-12-01",
@@ -395,18 +388,40 @@ window.NOTEFOLIO_BRIEFING = {
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\"",
+              "original": "SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\"",
+              "source": "포쓰저널",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55c0Z0ZHFfaHRCd1p3S01CSzB1WUk0X1NhR1JNR0tHUTh4Y1lqR202X25ZdjNkeWUwbDZNdlEyelVKSUNwQ05TRDNxUWFLWi1HQ2FGSHFZWlQ5b2ZPRmJaUGpFaGE?oc=5",
+              "published": "2026-12-01T17:49:21+09:00"
+            },
+            {
+              "title": "'슈퍼사이클' SK하닉 승진 잔치 열리나…SK그룹, 3일 임원인사 유력",
+              "original": "'슈퍼사이클' SK하닉 승진 잔치 열리나…SK그룹, 3일 임원인사 유력",
+              "source": "뉴스웍스",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yQ1ItQnNOR0p1cHBOTTlNUkIzMlBhUWFrLUtuQ3V6emthcGdNa1M0YkdKaE0yS0VpYUtLSWRmMWZwVHJFckQ0MHc0QURCSkh1VkVrNFZ1V1gxRmVwREdTWERWVzdLVzBlSzNaX1NjUdIBc0FVX3lxTFBFc2xsTDVDZEhpcmZjSFBEcmxZRjB2WVRJVEZrV3JwMzFrWTRVYVQxZnViWE1DMmNieVF4NUlZNkNPYkE5RkNZNTZEV2swQVlYU2t2Yl9aYWJ1NlVrTGM5WVVrTE5jal9lY2pIWjJLQzEyM1U?oc=5",
+              "published": "2026-12-01T17:29:31+09:00"
+            },
+            {
+              "title": "SK하이닉스, 美 오하이오 D램팹 착공설 부인",
+              "original": "SK하이닉스, 美 오하이오 D램팹 착공설 부인",
+              "source": "IT조선",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHd1VBUFBUek41amJRWkZqakE0cVZTRGpZVTFQN25vUERHZmJSSnh3aFBTcjc5cC10VXpXZzNHVTA1RWNWOXcwb3RkYi1HNmdGR01iTmVXTTVVSDdnZkZLbUNwWmtvWW1IdEtLdjViSW_SAXRBVV95cUxPSzFLaWlpcE9MZmthanVTNEgtbXNMbW9kZ2pEWUxJcEVKaFoyUWxwdnljUlFYOTBfN1lnb1RCTWRWRDZMVXNEWjJDemVzeVZnNUZwVS1vaFJOeDU0RW9TNzFTT1gwODlrcXNnamo5V0YwV2JwbQ?oc=5",
+              "published": "2026-12-01T17:22:50+09:00"
+            }
+          ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 증권가 매수 추천에 급등",
-          "body": "삼성전자는 증권사들이 다시 담으라고 추천한 영향 속에 +7.04% 오른 <b>191,700원</b> 마감했다. 한편 기술 유출 의혹과 관련해 로펌 대표에 대한 구속영장이 청구되는 등 보안 이슈도 함께 불거진 모습이다.",
-          "pct": 7.04,
-          "price": 191700.0,
-          "prev_close": 179100.0,
+          "title": "삼성전자 - [실적+] 아이에스티이, 삼성·하닉 H…",
+          "body": "+0.78% 오른 <b>193,200원</b> 마감. [실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회 · 3분기 D램 매출 24.5% 증가…삼성전자 1위·SK하이…",
+          "pct": 0.78,
+          "price": 193200.0,
+          "prev_close": 191700.0,
           "currency": "KRW",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "slots": [
             {
               "time": "9:10AM",
@@ -440,8 +455,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 192700.0,
-              "pct": 0.52,
+              "price": 193200.0,
+              "pct": 0.78,
               "prev_close": 191700.0,
               "is_close": true,
               "date": "2026-12-01",
@@ -452,38 +467,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "\"삼성 기술 빼내려 변호사까지…\" 로펌 대표 구속영장 청구",
-              "original": "\"삼성 기술 빼내려 변호사까지…\" 로펌 대표 구속영장 청구",
-              "source": "한국경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNk9CYUctWWpSTlRFTTdiZzZsNkZLUlhsYVlUWVplcjFzTVhtU1F0ZnJZdGRIeDdwZ0JESHF5aVZ4a3hwRDdpXzR5TVRFTUZad240ZWpva1VlZw?oc=5",
-              "published": "2026-11-30T17:56:21+09:00"
+              "title": "[실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회",
+              "original": "[실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회",
+              "source": "녹색경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50cjJKMGdWTUk1Y1JBLXlpdmdwZUFVZi1KRHViU0Rmd3VYV2NoaUZHMGJLenprRTVfSzFfS01KbWMyTkxFZEdxWGdiOWZMa1I3VXBMS3ZJbExFcGpITEpxNDc2c3JLUlpT?oc=5",
+              "published": "2026-12-01T17:46:23+09:00"
             },
             {
-              "title": "증권사들 \"삼성전자 다시 담아라\" [한경 프리미엄9 TODAY]",
-              "original": "증권사들 \"삼성전자 다시 담아라\" [한경 프리미엄9 TODAY]",
-              "source": "한국경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SNkZPV0cta2J5SkxUTjRXUnI0S3hwWF9xSnJOaUktTXp6NnBJTmxvcGozZENhSVR2UGg2SHBhSVVWOUJFNnU1akJuTllwaXlXYUdlM19YRzVvUQ?oc=5",
-              "published": "2026-11-30T17:45:22+09:00"
+              "title": "3분기 D램 매출 24.5% 증가…삼성전자 1위·SK하이닉스 43% 성장",
+              "original": "3분기 D램 매출 24.5% 증가…삼성전자 1위·SK하이닉스 43% 성장",
+              "source": "포인트데일리",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zaURPODdySExCY2tCbVZ6eDVXcjVfNW1tX0VzejNGWXlmSWlVcDVCSEU1UmNGV1lubGs4UVNySkxZamthSldEdlpXeHZIYkxfM2luLUdkUkhEUTF1ZlZiVUhfUVBCdjJZWHZLU3ctOXbSAXRBVV95cUxNb2lrLW1zTkJWbGN0OWctTGFuN2dLTGF4ajNtOUpqZG9kVk1fWU1ia3U5S0FDLUV4Qnk5Wmo0VFVqUzYzS2VJNUdqRllvUFNmMnZ4V1NodnBkeG1UTWZOYVVidHUyb0thRFY1Vmw0UmxGVzg1Sw?oc=5",
+              "published": "2026-12-01T17:37:25+09:00"
             },
             {
-              "title": "삼성전자, 평택 사회복지시설 가스 안전 개선 위해 기금 1억원 전달",
-              "original": "삼성전자, 평택 사회복지시설 가스 안전 개선 위해 기금 1억원 전달",
-              "source": "매일일보",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdW1PN3lJVThGZTZidHA4a0toNFNvSzdOcExWcjdQb1BSdXhOV1pTUWx2M0hsOTZVZXNFMDdudDVKbkFZRlhBS2pucW1hMHhRbzBoazlscGh3Nm5pMGIzSDA0Tm8?oc=5",
-              "published": "2026-11-30T17:41:21+09:00"
+              "title": "3분기 D램 시장 매출 증가율 둔화… 삼성전자 점유율 1위 수성",
+              "original": "3분기 D램 시장 매출 증가율 둔화… 삼성전자 점유율 1위 수성",
+              "source": "Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTRzclZ4QzRKVEpqWXZkaWlXbTJuOGVDNkRwVVJaOGktbGI1TFZYMmZUSmo1akgwRW14M3VLcDFMdHFVa243VXVvMS1yMmlrMVhjMU5PTWhjWWxYd3BSdHN2UURram8ybDRCVF9CeWlLVFBoU04zV29ZS00tZXNQU3N30gGWAUFVX3lxTE1uYWZBM3MxWThQa3BabjYyRDc0Z3B0S3p5c2lQMnpjQ0ZPemlJcmk5am5iUTZ6QTE5YmVnbndBOHl2OW9ydXpZeW1uc2E1XzJjRFhsMTdPUmhlS0dGVzZCLUJ2UHpFN1ZQT2pqbnJMZzg1cHJ2Y2tMbGVHSnZqUnF1RVVqZjNJd3Y3S3NkWEVmMllyb3d1Zw?oc=5",
+              "published": "2026-12-01T17:35:00+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 재료 없이 상승",
-          "body": "한화에어로스페이스는 특별한 재료 없이 +2.41% 오른 <b>679,000원</b> 마감.",
-          "pct": 2.41,
-          "price": 679000.0,
-          "prev_close": 663000.0,
+          "title": "한화에어로스페이스 - 한화, 자회사 실적 반등과…",
+          "body": "+1.47% 오른 <b>689,000원</b> 마감. 한화, 자회사 실적 반등과 배당 확대로 ROE 도약…‘12% 목표’ 정조준 · 한화에어로 대전사업장 작업중지 해제…내년 상반기 정상화 목표…",
+          "pct": 1.47,
+          "price": 689000.0,
+          "prev_close": 679000.0,
           "currency": "KRW",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "slots": [
             {
               "time": "9:10AM",
@@ -527,18 +542,40 @@ window.NOTEFOLIO_BRIEFING = {
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "한화, 자회사 실적 반등과 배당 확대로 ROE 도약…‘12% 목표’ 정조준",
+              "original": "한화, 자회사 실적 반등과 배당 확대로 ROE 도약…‘12% 목표’ 정조준",
+              "source": "리버티코리아포스트",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nZ0prT1NsNDB6ZzNOb0dxdUZhUlJ0cDVmQldjc0FBLUt6eDJrZUhrc0dsNHIxSjd3ZGtuWDdQWlFWOTRHeWkyTGZpR3dRQW5rbzYxRWFJQjRtZ2NfT3RSWkFQZ9IBZ0FVX3lxTE5UZ1EtWVpHSzNXbUZlYk5TUXpMWS1zWWhWV1RmYURIUFRaTUN1MlgtNXVqVVloSnB2VC1reEQ4LTRjeUpsaDk0UXByUXd0aGNIVURoTGM5S2YyWkVRTnI4RnZaZ0dSbVU?oc=5",
+              "published": "2026-12-01T16:42:59+09:00"
+            },
+            {
+              "title": "한화에어로 대전사업장 작업중지 해제…내년 상반기 정상화 목표",
+              "original": "한화에어로 대전사업장 작업중지 해제…내년 상반기 정상화 목표",
+              "source": "머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DV2tfMnMtMVJIZTBzWlVEZlJwRG9qN1N2OGVBSXVwTnZOR0ozN2U4S19TdzRTWjMtMXlrc0hfRkdfTzJPRkdDc2N3UlhzQjlPSl9jelh1cFdVbkVIbGFnWTVzcDlRTnl5Rl9qQtIBckFVX3lxTFB6WF9SeTVZQVU0T25kVjUybTAwOXluRDZ2bFFmdU02bFJiczhTdkEzRkwxYTFubDMzTFZDMk91TFRtbXY4SFRnUDY4VmwwQU9wUzY1a3k5OW1WRTBLM3VrU1dRTElNaVBsMXUzcHhFSm9QUQ?oc=5",
+              "published": "2026-12-01T16:39:27+09:00"
+            },
+            {
+              "title": "K방산 내년 수출 후보 27.7조 추산...구매국 '재원 확보' 과제",
+              "original": "K방산 내년 수출 후보 27.7조 추산...구매국 '재원 확보' 과제",
+              "source": "블로터",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iaTRQS0FRTDQ3R1VZbjdIQWhOX082NzRXeWdicERXOEI1dTJ2cDZaak1ZVjhpNEZ0MkxKYjRLSW9HQk5fZjdEMWV2ZnhYd3ZkY2szUmhWcy1qNU1UOTFaMktoY2dQNDdV0gFsQVVfeXFMUFhnNTlhTkZOQXYyMWIzVjRjOWR6cFU4S09JbTZSaVZ0RUs4VlF2YmJBSTJvQUJKeFZocG1Jd3RYMmFFRno0ekVSLVJNaVF4c195dHRQTGxfM1FxeFk0S1Q1c2VUcDVfU1J2RFIx?oc=5",
+              "published": "2026-12-01T16:27:58+09:00"
+            }
+          ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - 재료 없이 급등",
-          "body": "LG전자는 뚜렷한 재료 없이 +6.70% 오른 <b>154,500원</b> 마감.",
-          "pct": 6.7,
-          "price": 154500.0,
-          "prev_close": 144800.0,
+          "title": "LG전자 - 가전 양강 삼성·LG, 이제는 휴머노이…",
+          "body": "-1.17% 내린 <b>152,700원</b> 마감. 가전 양강 삼성·LG, 이제는 휴머노이드 경쟁 · 류재철 사장 ‘해외 영업·로봇’ 직속 체제 본격화…LG전자 성장세 견인 최대 관심사 · […",
+          "pct": -1.17,
+          "price": 152700.0,
+          "prev_close": 154500.0,
           "currency": "KRW",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "slots": [
             {
               "time": "9:10AM",
@@ -572,8 +609,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 152600.0,
-              "pct": -1.23,
+              "price": 152700.0,
+              "pct": -1.17,
               "prev_close": 154500.0,
               "is_close": true,
               "date": "2026-12-01",
@@ -582,18 +619,40 @@ window.NOTEFOLIO_BRIEFING = {
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "가전 양강 삼성·LG, 이제는 휴머노이드 경쟁",
+              "original": "가전 양강 삼성·LG, 이제는 휴머노이드 경쟁",
+              "source": "MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZjU5WHlRTmJmc2M5Ym51SG8tUnF2a1BYYWZfX082RERfLWN1d3RYeFJHb0lrempFRHptNDZLWjhjR1FCcTBFVW5hTVhNS0ZZZVpneHh2TjFfZzFOV01j?oc=5",
+              "published": "2026-12-01T17:55:05+09:00"
+            },
+            {
+              "title": "류재철 사장 ‘해외 영업·로봇’ 직속 체제 본격화…LG전자 성장세 견인 최대 관심사",
+              "original": "류재철 사장 ‘해외 영업·로봇’ 직속 체제 본격화…LG전자 성장세 견인 최대 관심사",
+              "source": "아시아투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WcnZlMGh2LU9JSmJXZHhBWFE1Q0lObXc0ZW5pZExRZ1B6WmRIVF9sbEVWRUhyaWJzOUE5a21KNzdtSXQ5NDByOEhRX09rWEVrMFdIc1c0MW1iTlRfN2RUVkdweTVHM252TlE5TGRn?oc=5",
+              "published": "2026-12-01T17:49:39+09:00"
+            },
+            {
+              "title": "[기업] LG전자, 내년 CES서 이족보행 로봇 '클로이드' 첫선",
+              "original": "[기업] LG전자, 내년 CES서 이족보행 로봇 '클로이드' 첫선",
+              "source": "YTN",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EbS1ETEVuRjNSUFJlQTRMeERHR2RDMUdQcXdoX2FBUnJTN2RuUXAydEtFMTJKMldCZ3hZM0E1eHFCa3lsVTR5cm9MeE15V2FHREI2S0pDS1hicW5kQlE?oc=5",
+              "published": "2026-12-01T17:34:00+09:00"
+            }
+          ]
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - 자율주행 등 신사업 기대감",
-          "body": "현대차는 광주에서 자율주행 '아트리아 AI' 기술 개발에 총력을 기울이는 가운데 +4.83% 오른 <b>282,000원</b> 마감했다. 기아와 함께 모바일 로봇 '모베드' 양산 1호를 한국원자력환경공단에 인도하는 등 신사업 확장 소식도 이어졌다.",
-          "pct": 4.83,
-          "price": 282000.0,
-          "prev_close": 269000.0,
+          "title": "현대차 - 중국차 올해 세계 수출 900만대 넘었다…",
+          "body": "-0.71% 내린 <b>280,000원</b> 마감. 중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나 · “중국차 막는데 왜 현대차까지”…EU 규제…",
+          "pct": -0.71,
+          "price": 280000.0,
+          "prev_close": 282000.0,
           "currency": "KRW",
-          "as_of": "2026-11-30",
+          "as_of": "2026-12-01",
           "slots": [
             {
               "time": "9:10AM",
@@ -627,8 +686,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 278500.0,
-              "pct": -1.24,
+              "price": 280000.0,
+              "pct": -0.71,
               "prev_close": 282000.0,
               "is_close": true,
               "date": "2026-12-01",
@@ -639,32 +698,31 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 한국원자력환경공단에 인도",
-              "original": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 한국원자력환경공단에 인도",
-              "source": "코리아리포트",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZk04d3ZUM0lDT2RyT3lFbmNOU0tqcXpOR09rVHVHQWJpWTAtdG5wX0VqbnFBSlZOUGJQcEFmX3d6YWNmWDZucFJTR1dQaGxLWDZCNXJubUtielhzR19JMFhzbV9BWGpTVXJMOWxRa1M?oc=5",
-              "published": "2026-11-30T17:45:23+09:00"
+              "title": "중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나",
+              "original": "중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나",
+              "source": "녹색경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVW16eHlkZWs4Qkp3R2ZJS0RtTnh6QmlKNE8zWFIyQW5NU3Q4TktkbklIaWtFQzUybmNIZk84eXg1Tlp0Z3Y1aXJWYktfOERicnd4QlFfeEZ2c2hTbTZoWGsxM21xbUJl?oc=5",
+              "published": "2026-12-01T17:54:19+09:00"
             },
             {
-              "title": "안동시, 현대차 등과 대마 기반 자동차 부품 소재 공동연구",
-              "original": "안동시, 현대차 등과 대마 기반 자동차 부품 소재 공동연구",
-              "source": "경북일보",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBac0sxWE4xM3JqZTZUS3czWlluVjVhSHJjZXNtZHFLejBwWmxpWTZWdjJWeEhkSGxIcEk2cmJwcHJQdXcyUmJzSzhFOGhTU29pb3QyNTZOYUtVUF9EcWFjTkFvUm12U1Etd05ncE1aMA?oc=5",
-              "published": "2026-11-30T17:43:30+09:00"
+              "title": "“중국차 막는데 왜 현대차까지”…EU 규제에 韓·日 초비상",
+              "original": "“중국차 막는데 왜 현대차까지”…EU 규제에 韓·日 초비상",
+              "source": "에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bE5fcEJPWW9Wc0x5ajNIV3MtLTdnd0NHYmQtNW5nblBYcXh5VmI4WG5pckx3MDNlMzVhRFNtWWxiLUwyMUdUX3EwQ29GREYtMkpORUxlVWtHQklVYXNrWGpR?oc=5",
+              "published": "2026-12-01T17:52:19+09:00"
             },
             {
-              "title": "현대차, 자율주행 총력…광주서 '아트리아 AI' 담금질",
-              "original": "현대차, 자율주행 총력…광주서 '아트리아 AI' 담금질",
-              "source": "ER 이코노믹리뷰",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2NndveWUxc3hJRkplRmVsZUhZdEZsRXdxNENHTzhPcC1XbGg2ZnZnYWkzNDc1WGxmWXF1LXEtZy1zNWVyYVFtMzBuS3U2eWp1RXNaeFo2Q2tUZlZjS1lyOXJEWnFuZkhqajVTOA?oc=5",
-              "published": "2026-11-30T17:43:01+09:00"
+              "title": "“기아·르노 선전하고, 현대차 주춤”..완성차 5개사, 11월 67만3731대 판매",
+              "original": "“기아·르노 선전하고, 현대차 주춤”..완성차 5개사, 11월 67만3731대 판매",
+              "source": "데일리카",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zLV92VjFHY0VVaGJPYlRsbEdJN3NyQmVvOVBNdXdLM1hnRW8zUEVXMlhob3JLWWsxVzJRTVBSTUpqYW9kRFVTdmhmRDJGYk9ucjZZWGZTRlZEVG5OU2RRbnVQaFNDT1pQbGY4cE9HLWhCS3lVZ0E?oc=5",
+              "published": "2026-12-01T17:49:45+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-11-30-kr.md",
-      "refreshed_at": "2026-11-30 18:01:00 KST",
-      "slots_refreshed_at": "2026-12-01 15:40:48 KST"
+      "markdown": "briefings/2026-12-01-kr.md",
+      "refreshed_at": "2026-12-01 18:01:02 KST"
     }
   }
 };
