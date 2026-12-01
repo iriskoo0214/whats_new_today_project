@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-01 07:01:00 KST",
-  "refreshed": [
-    "us"
+  "generated_at": "2026-12-01 09:20:51 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "kr"
   ],
-  "slots_refreshed": [],
   "default": "us",
   "markets": {
     "us": {
@@ -354,44 +354,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 1175000.0,
-              "pct": 5.86,
-              "prev_close": 1110000.0,
+              "time": "9:00AM",
+              "price": 1255000.0,
+              "pct": 1.46,
+              "prev_close": 1237000.0,
               "is_close": false,
-              "date": "2026-11-30",
-              "title": "장 초반 강세 출발",
-              "text": "개장과 동시에 큰 폭으로 뛰어오르며 하루를 힘차게 시작한 모습"
-            },
-            {
-              "time": "10:30AM",
-              "price": 1185000.0,
-              "pct": 6.76,
-              "prev_close": 1110000.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "상승폭 확대",
-              "text": "장 초반 오름세가 꺾이지 않고 오전 내내 상승폭을 더 키워가는 흐름"
-            },
-            {
-              "time": "1:00PM",
-              "price": 1202000.0,
-              "pct": 8.29,
-              "prev_close": 1110000.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "오후 들어 상승 가속",
-              "text": "점심 무렵에도 매수세가 이어지며 오전보다 상승폭이 한층 더 벌어짐"
-            },
-            {
-              "time": "마감",
-              "price": 1237000.0,
-              "pct": 11.44,
-              "prev_close": 1110000.0,
-              "is_close": true,
-              "date": "2026-11-30",
-              "title": "상승폭 최대로 마감",
-              "text": "장 마감까지 오름세가 꺾이지 않고 이어지며 하루 중 가장 큰 상승폭으로 마무리"
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 4,
@@ -409,44 +379,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 184200.0,
-              "pct": 2.85,
-              "prev_close": 179100.0,
+              "time": "9:00AM",
+              "price": 193800.0,
+              "pct": 1.1,
+              "prev_close": 191700.0,
               "is_close": false,
-              "date": "2026-11-30",
-              "title": "장 초반 강세 출발",
-              "text": "개장 직후부터 상승세로 출발하며 하루를 긍정적으로 시작한 흐름"
-            },
-            {
-              "time": "10:30AM",
-              "price": 185400.0,
-              "pct": 3.52,
-              "prev_close": 179100.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "오전 내내 상승폭 확대",
-              "text": "오전 중반까지 오름세가 꾸준히 이어지며 장 초반보다 상승폭이 커짐"
-            },
-            {
-              "time": "1:00PM",
-              "price": 188000.0,
-              "pct": 4.97,
-              "prev_close": 179100.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "점심 무렵 추가 상승",
-              "text": "오전 상승세를 유지한 채 정오 지나서도 상승폭이 한층 더 늘어난 모습"
-            },
-            {
-              "time": "마감",
-              "price": 191700.0,
-              "pct": 7.04,
-              "prev_close": 179100.0,
-              "is_close": true,
-              "date": "2026-11-30",
-              "title": "증권사 매수 의견 속 급등 마감",
-              "text": "증권사들의 긍정적 평가가 전해진 가운데 장중 상승폭을 오후 늦게까지 키우며 하루를 마감"
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 4,
@@ -486,44 +426,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 664000.0,
-              "pct": 0.15,
-              "prev_close": 663000.0,
+              "time": "9:00AM",
+              "price": 691000.0,
+              "pct": 1.77,
+              "prev_close": 679000.0,
               "is_close": false,
-              "date": "2026-11-30",
-              "title": "보합권 출발",
-              "text": "개장 초반에는 큰 변동 없이 전일 수준에서 거의 움직이지 않는 흐름"
-            },
-            {
-              "time": "10:30AM",
-              "price": 676000.0,
-              "pct": 1.96,
-              "prev_close": 663000.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "오전 중 상승 전환",
-              "text": "보합권에 머물던 흐름에서 벗어나 오전 중반 들어 뚜렷한 상승세로 돌아섬"
-            },
-            {
-              "time": "1:00PM",
-              "price": 680000.0,
-              "pct": 2.56,
-              "prev_close": 663000.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "상승폭 소폭 확대",
-              "text": "오전의 상승 전환 흐름이 점심 무렵까지 이어지며 상승폭이 조금 더 커짐"
-            },
-            {
-              "time": "마감",
-              "price": 679000.0,
-              "pct": 2.41,
-              "prev_close": 663000.0,
-              "is_close": true,
-              "date": "2026-11-30",
-              "title": "상승폭 일부 반납 마감",
-              "text": "점심 무렵 고점 대비 오후 들어 상승폭을 다소 줄이며 하루 거래를 마무리"
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 4,
@@ -541,44 +451,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 151100.0,
-              "pct": 4.35,
-              "prev_close": 144800.0,
+              "time": "9:00AM",
+              "price": 152100.0,
+              "pct": -1.55,
+              "prev_close": 154500.0,
               "is_close": false,
-              "date": "2026-11-30",
-              "title": "장 초반 강세 출발",
-              "text": "개장과 동시에 상승 흐름을 타며 하루를 긍정적인 분위기로 시작한 모습"
-            },
-            {
-              "time": "10:30AM",
-              "price": 151400.0,
-              "pct": 4.56,
-              "prev_close": 144800.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "상승폭 보합 수준 유지",
-              "text": "오전 중반까지 큰 변화 없이 장 초반의 상승폭을 거의 그대로 이어감"
-            },
-            {
-              "time": "1:00PM",
-              "price": 153200.0,
-              "pct": 5.8,
-              "prev_close": 144800.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "오후 들어 상승 재개",
-              "text": "점심 무렵 들어서며 상승폭이 다시 확대되는 흐름으로 전환되는 모습"
-            },
-            {
-              "time": "마감",
-              "price": 154500.0,
-              "pct": 6.7,
-              "prev_close": 144800.0,
-              "is_close": true,
-              "date": "2026-11-30",
-              "title": "상승폭 확대 마감",
-              "text": "오후 들어 커진 오름세가 장 마감까지 이어지며 하루 중 가장 큰 상승폭 기록"
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 4,
@@ -596,44 +476,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-11-30",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 276500.0,
-              "pct": 2.79,
-              "prev_close": 269000.0,
+              "time": "9:00AM",
+              "price": 279500.0,
+              "pct": -0.89,
+              "prev_close": 282000.0,
               "is_close": false,
-              "date": "2026-11-30",
-              "title": "장 초반 강세 출발",
-              "text": "개장 직후부터 상승세로 출발하며 하루 거래를 긍정적으로 시작한 흐름"
-            },
-            {
-              "time": "10:30AM",
-              "price": 280000.0,
-              "pct": 4.09,
-              "prev_close": 269000.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "오전 중 상승폭 확대",
-              "text": "장 초반 오름세가 오전 내내 꾸준히 이어지며 상승폭이 한층 더 커짐"
-            },
-            {
-              "time": "1:00PM",
-              "price": 280000.0,
-              "pct": 4.09,
-              "prev_close": 269000.0,
-              "is_close": false,
-              "date": "2026-11-30",
-              "title": "상승폭 제자리 유지",
-              "text": "오전 고점 수준에서 큰 변화 없이 점심 무렵까지 비슷한 상승폭이 지속됨"
-            },
-            {
-              "time": "마감",
-              "price": 282000.0,
-              "pct": 4.83,
-              "prev_close": 269000.0,
-              "is_close": true,
-              "date": "2026-11-30",
-              "title": "소폭 추가 상승 마감",
-              "text": "로봇 양산 인도 등 소식이 전해진 가운데 오후 들어 상승폭이 조금 더 확대되며 마감"
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 4,
@@ -663,7 +513,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-11-30-kr.md",
-      "refreshed_at": "2026-11-30 18:01:00 KST"
+      "refreshed_at": "2026-11-30 18:01:00 KST",
+      "slots_refreshed_at": "2026-12-01 09:20:51 KST"
     }
   }
 };
