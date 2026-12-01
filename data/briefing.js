@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-01 13:10:45 KST",
+  "generated_at": "2026-12-01 15:40:48 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -374,11 +374,21 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "12:50PM",
-              "price": 1293000.0,
-              "pct": 4.53,
+              "time": "1:00PM",
+              "price": 1302000.0,
+              "pct": 5.25,
               "prev_close": 1237000.0,
               "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "마감",
+              "price": 1261000.0,
+              "pct": 1.94,
+              "prev_close": 1237000.0,
+              "is_close": true,
               "date": "2026-12-01",
               "title": "",
               "text": ""
@@ -419,11 +429,21 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "12:50PM",
-              "price": 194850.0,
-              "pct": 1.64,
+              "time": "1:00PM",
+              "price": 195600.0,
+              "pct": 2.03,
               "prev_close": 191700.0,
               "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "마감",
+              "price": 192700.0,
+              "pct": 0.52,
+              "prev_close": 191700.0,
+              "is_close": true,
               "date": "2026-12-01",
               "title": "",
               "text": ""
@@ -486,11 +506,21 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "12:50PM",
-              "price": 696000.0,
-              "pct": 2.5,
+              "time": "1:00PM",
+              "price": 698000.0,
+              "pct": 2.8,
               "prev_close": 679000.0,
               "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "마감",
+              "price": 689000.0,
+              "pct": 1.47,
+              "prev_close": 679000.0,
+              "is_close": true,
               "date": "2026-12-01",
               "title": "",
               "text": ""
@@ -531,11 +561,21 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "12:50PM",
-              "price": 152900.0,
-              "pct": -1.04,
+              "time": "1:00PM",
+              "price": 153300.0,
+              "pct": -0.78,
               "prev_close": 154500.0,
               "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "마감",
+              "price": 152600.0,
+              "pct": -1.23,
+              "prev_close": 154500.0,
+              "is_close": true,
               "date": "2026-12-01",
               "title": "",
               "text": ""
@@ -576,11 +616,21 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "12:50PM",
+              "time": "1:00PM",
               "price": 278500.0,
               "pct": -1.24,
               "prev_close": 282000.0,
               "is_close": false,
+              "date": "2026-12-01",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "마감",
+              "price": 278500.0,
+              "pct": -1.24,
+              "prev_close": 282000.0,
+              "is_close": true,
               "date": "2026-12-01",
               "title": "",
               "text": ""
@@ -614,7 +664,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-11-30-kr.md",
       "refreshed_at": "2026-11-30 18:01:00 KST",
-      "slots_refreshed_at": "2026-12-01 13:10:45 KST"
+      "slots_refreshed_at": "2026-12-01 15:40:48 KST"
     }
   }
 };
