@@ -1,15 +1,15 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-02 23:10:47 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-03 07:01:01 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 12. 2. 7:00AM",
+      "label": "미국 증시 요약 2026. 12. 3. 7:01AM",
       "chips": [
         "전체",
         "IBM",
@@ -22,38 +22,38 @@ window.NOTEFOLIO_BRIEFING = {
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 4종목 상승, 1종목 하락 — 아이온큐가 +6.21%로 가장 많이 올랐고 마이크로소프트가 -2.41%로 가장 부진했습니다.",
+      "headline": "해외 5종목 중 3종목 상승, 2종목 하락 — 아이온큐가 +3.23%로 가장 많이 올랐고 엔비디아가 -3.16%로 가장 부진했습니다.",
       "market_headline": "",
       "market_card": null,
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - Lightwell Marketplace 확장에 따라 I…",
-          "body": "+0.53% 오른 <b>246.54달러</b> 마감. Lightwell Marketplace 확장에 따라 IBM 주식의 상승세가 바뀔 수 있는 이유를 알아보세요 · IBM·Red Hat, AWS Marketplace에…",
-          "pct": 0.53,
-          "price": 246.5399932861328,
-          "prev_close": 245.24000549316406,
+          "title": "IBM - Austin Campbell Says IBM May Have…",
+          "body": "+2.48% 오른 <b>252.66달러</b> 마감. Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains · Cisco Is Up 34…",
+          "pct": 2.48,
+          "price": 252.66000366210938,
+          "prev_close": 246.5399932861328,
           "currency": "USD",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 244.11000061035156,
-              "pct": -0.46,
-              "prev_close": 245.24000549316406,
+              "price": 248.0,
+              "pct": 0.59,
+              "prev_close": 246.5399932861328,
               "is_close": false,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 246.5399932861328,
-              "pct": 0.53,
-              "prev_close": 245.24000549316406,
+              "price": 252.66000366210938,
+              "pct": 2.48,
+              "prev_close": 246.5399932861328,
               "is_close": true,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             }
@@ -61,56 +61,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "Lightwell Marketplace 확장에 따라 IBM 주식의 상승세가 바뀔 수 있는 이유를 알아보세요",
-              "original": "Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion",
-              "source": "Simply Wall St.",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-ibm-190906795.html",
-              "published": "2026-12-02T04:09:06+09:00"
+              "title": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains",
+              "original": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains",
+              "source": "Unchained",
+              "url": "https://unchainedcrypto.com/austin-campbell-says-ibm-may-have-had-it-right-with-hyperledger-as-dtcc-spreads-across-chains/",
+              "published": "2026-12-03T03:40:00+09:00"
             },
             {
-              "title": "IBM·Red Hat, AWS Marketplace에 Lightwell Network 등록",
-              "original": "IBM·Red Hat, AWS Marketplace에 Lightwell Network 등록",
-              "source": "Investing.com 한국어",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWmZGQ1pKSmEzYm1nQmxKUHNna0Q1Z0V4dXVpUGZsNF83bGppSlA4MGc0eW92YklBMDN1TFhqN2xheUpYd1FDZXphelhETWhJR3BQUUVXc1YtSDBNazY0elhfeGtrUVlZb0pPNFRBbko?oc=5",
-              "published": "2026-12-02T01:06:00+09:00"
+              "title": "Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare",
+              "original": "Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/02/cisco-is-up-34-this-year-while-ibm-is-down-14-heres-how-their-dividends-compare/",
+              "published": "2026-12-03T02:47:07+09:00"
             },
             {
-              "title": "IBM이 미국 내 H-1B 컨설턴트 대부분에게 해외로 옮기거나 회사를 떠나는 선택지를 제시한 것으로 전해졌다",
-              "original": "IBM이 미국 내 H-1B 컨설턴트 대부분에게 해외로 옮기거나 회사를 떠나는 선택지를 제시한 것으로 전해졌다",
-              "source": "Mezha.net",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2hlM3hFVHZfMy1jZE9qcWJ6WEhQUVloQk1EUmg1aFlYUFkyLXFZNzBTb1RPVnRVNkgtLWo3SkdqU2xuVkdxeHhENUxlR0tUS3BzZjJ0MDRxY3BYNUVVeUhtejVvTG02WkNvN3RkbzJLcFNsVnRleEcyYjBOYXVqV0NNZVlpWk1nenRzMTRnRXpNUQ?oc=5",
-              "published": "2026-12-01T22:12:00+09:00"
+              "title": "What Could Lift IBM Stock?",
+              "original": "What Could Lift IBM Stock?",
+              "source": "Trefis",
+              "url": "https://www.trefis.com/stock/ibm/articles/630426/what-could-lift-ibm-stock-2/2026-12-02",
+              "published": "2026-12-02T23:27:48+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 마이크로소프트, 데이터센터 확…",
-          "body": "-2.41% 내린 <b>475.46달러</b> 마감. 마이크로소프트, 데이터센터 확장 위해 멕시코 에너지 투자 검토 · 마이크로소프트, UBS 기술·AI 콘퍼런스서 기업용 AI 플랫폼 전략 강…",
-          "pct": -2.41,
-          "price": 475.4599914550781,
-          "prev_close": 487.20001220703125,
+          "title": "마이크로소프트 - 스노우플레이크, 마이크로소프트…",
+          "body": "+0.23% 오른 <b>476.54달러</b> 마감. 스노우플레이크, 마이크로소프트 Azure 계약 확대·신임 CFO 선임 · 스노우플레이크, 마이크로소프트 Azure 협력 확대…수십억 달러 투…",
+          "pct": 0.23,
+          "price": 476.5400085449219,
+          "prev_close": 475.4599914550781,
           "currency": "USD",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 484.4224853515625,
-              "pct": -0.57,
-              "prev_close": 487.20001220703125,
+              "price": 475.95001220703125,
+              "pct": 0.1,
+              "prev_close": 475.4599914550781,
               "is_close": false,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 475.4599914550781,
-              "pct": -2.41,
-              "prev_close": 487.20001220703125,
+              "price": 476.5400085449219,
+              "pct": 0.23,
+              "prev_close": 475.4599914550781,
               "is_close": true,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             }
@@ -118,56 +118,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "마이크로소프트, 데이터센터 확장 위해 멕시코 에너지 투자 검토",
-              "original": "마이크로소프트, 데이터센터 확장 위해 멕시코 에너지 투자 검토",
+              "title": "스노우플레이크, 마이크로소프트 Azure 계약 확대·신임 CFO 선임",
+              "original": "스노우플레이크, 마이크로소프트 Azure 계약 확대·신임 CFO 선임",
               "source": "Investing.com 한국어",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wdnZnSWw0ZVVITnJYOUhLbXZEZUZvUk45LWR5YW1lWTVlM19FMGdHVEc4ejhBYUhWbXNJajZ0MUxTcGdkaXFUN1RYdW9zNHI4a05ibnRxcEtBUU1Sa285eGV0RXV6dlJ0aHhveVZsTF9Fdm5RNnlN?oc=5",
-              "published": "2026-12-02T05:24:00+09:00"
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUUVmRnpNNkExcnhRdGExQTNPWmJLdUlnMTMtUUhtT3ZyaVVGeTZqbDJwVEVmaEY5MWVkaHh1RHpuaFZZRUFuYjY3THRDdGNvTmE5V3JiR0E2dXlsYnU3cjB5RUFwSEdOSTZpV2VMS04?oc=5",
+              "published": "2026-12-03T06:26:00+09:00"
             },
             {
-              "title": "마이크로소프트, UBS 기술·AI 콘퍼런스서 기업용 AI 플랫폼 전략 강조",
-              "original": "마이크로소프트, UBS 기술·AI 콘퍼런스서 기업용 AI 플랫폼 전략 강조",
+              "title": "스노우플레이크, 마이크로소프트 Azure 협력 확대…수십억 달러 투입 약정",
+              "original": "스노우플레이크, 마이크로소프트 Azure 협력 확대…수십억 달러 투입 약정",
               "source": "Investing.com 한국어",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzc0Jfbmg1TU5KWlZLZnktYlZSY3NwNnhZallXYlBBTzJGa2tabGFWRS15S2dKcW5PR0J6X0xFeXNuNE5iTVVJTUVPeXZib1pRNk1hMVhKWW5HM25heDZQeTJULXM2b1REcFJZaHMzQQ?oc=5",
-              "published": "2026-12-02T05:03:00+09:00"
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jeThXNC1IRDhObE9fZTYxTDdUY1BOcElQb0JEQTNIaFozQlBqd1d4N2dSQ2o1Y1RLSHBMaUUwRmFFRWM3VFVmcW90SEdmemRDZDRlRGkwcV9hcnpHa19jU2tSTlVMMGVCd3p3YU1rQnA?oc=5",
+              "published": "2026-12-03T06:14:00+09:00"
             },
             {
-              "title": "마이크로소프트, 코파일럿 일일 이용자 50% 가까이 증가",
-              "original": "마이크로소프트, 코파일럿 일일 이용자 50% 가까이 증가",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaUduNFAwT3c1UEF1MHI4dGpzd0JJVHg3czQ3dzBGREJHb0dlQUZzR1RRTVo3a1ZoTy1XR1kzYVZXeUhiRW5oZER2LUdQaWxsSlhZOVR30gFWQVVfeXFMTlBpR240UDBPdzVQQXUwcjh0anN3QklUeDdzNDd3MEZEQkdvR2VBRnNHVFFNWjdrVmhPLVdHWTNhVld5SGJFbmhkRHYtR1BpbGxKWFk5VHc?oc=5",
-              "published": "2026-12-02T01:44:08+09:00"
+              "title": "“We Let the World Down”: Microsoft’s Outlook Outage Could Cost Nearly $500 Million",
+              "original": "“We Let the World Down”: Microsoft’s Outlook Outage Could Cost Nearly $500 Million",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/",
+              "published": "2026-12-03T06:02:36+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - IonQ는 11월에 마이너스를 기록했지…",
-          "body": "+6.21% 오른 <b>27.89달러</b> 마감. IonQ는 11월에 마이너스를 기록했지만 오늘은 6% 상승했습니다. 20달러가 IONQ 주식의 '영원한 바닥'인가요? · 현재 IonQ 주식에 가장…",
-          "pct": 6.21,
-          "price": 27.889999389648438,
-          "prev_close": 26.260000228881836,
+          "title": "아이온큐 - Can IonQ Stock Double From Here?",
+          "body": "+3.23% 오른 <b>28.79달러</b> 마감. Can IonQ Stock Double From Here?",
+          "pct": 3.23,
+          "price": 28.790000915527344,
+          "prev_close": 27.889999389648438,
           "currency": "USD",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 26.975000381469727,
-              "pct": 2.72,
-              "prev_close": 26.260000228881836,
+              "price": 27.040000915527344,
+              "pct": -3.05,
+              "prev_close": 27.889999389648438,
               "is_close": false,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 27.889999389648438,
-              "pct": 6.21,
-              "prev_close": 26.260000228881836,
+              "price": 28.790000915527344,
+              "pct": 3.23,
+              "prev_close": 27.889999389648438,
               "is_close": true,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             }
@@ -175,56 +175,42 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "IonQ는 11월에 마이너스를 기록했지만 오늘은 6% 상승했습니다. 20달러가 IONQ 주식의 '영원한 바닥'인가요?",
-              "original": "IonQ Had a Negative November but It’s Up 6% Today: Is $20 the ‘Forever Floor’ for IONQ Stock?",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/01/ionq-had-a-negative-november-but-its-up-6-today-is-20-the-forever-floor-for-ionq-stock/",
-              "published": "2026-12-02T03:58:51+09:00"
-            },
-            {
-              "title": "현재 IonQ 주식에 가장 큰 위협은 무엇입니까?",
-              "original": "What Is The Biggest Threat To IonQ Stock Now?",
+              "title": "Can IonQ Stock Double From Here?",
+              "original": "Can IonQ Stock Double From Here?",
               "source": "Trefis",
-              "url": "https://www.trefis.com/stock/ionq/articles/630157/what-is-the-biggest-threat-to-ionq-stock-now/2026-12-01",
-              "published": "2026-12-02T03:14:17+09:00"
-            },
-            {
-              "title": "이온큐 매출 336% 급증. 주식이 또 다른 큰 움직임에 대비할 수 있을까요?",
-              "original": "IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/01/ionq-revenue-surged-336-could-its-stock-be-ready-for-another-big-move/",
-              "published": "2026-12-02T03:03:19+09:00"
+              "url": "https://www.trefis.com/stock/ionq/articles/630540/can-ionq-stock-double-from-here/2026-12-02",
+              "published": "2026-12-03T01:03:14+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - 트럼프 “젠슨 황 해명 매우 진실해 보…",
-          "body": "+2.70% 오른 <b>156.67달러</b> 마감. 트럼프 “젠슨 황 해명 매우 진실해 보여”…미 정부, 엔비디아 지분 취득도 검토 · 루비오 \"엔비디아, 반도체 중국 유출 조사 협조\" ·…",
-          "pct": 2.7,
-          "price": 156.6699981689453,
-          "prev_close": 152.5500030517578,
+          "title": "엔비디아 - [엔비디아發 투자 파장] GPU 확보했…",
+          "body": "-3.16% 내린 <b>151.72달러</b> 마감. [엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 '전쟁' : 네이버 블로그 · [엔비디아發 투자 파장] 젠슨 황 돌…",
+          "pct": -3.16,
+          "price": 151.72000122070312,
+          "prev_close": 156.6699981689453,
           "currency": "USD",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 157.10000610351562,
-              "pct": 2.98,
-              "prev_close": 152.5500030517578,
+              "price": 152.9199981689453,
+              "pct": -2.39,
+              "prev_close": 156.6699981689453,
               "is_close": false,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 156.6699981689453,
-              "pct": 2.7,
-              "prev_close": 152.5500030517578,
+              "price": 151.72000122070312,
+              "pct": -3.16,
+              "prev_close": 156.6699981689453,
               "is_close": true,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             }
@@ -232,56 +218,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "트럼프 “젠슨 황 해명 매우 진실해 보여”…미 정부, 엔비디아 지분 취득도 검토",
-              "original": "트럼프 “젠슨 황 해명 매우 진실해 보여”…미 정부, 엔비디아 지분 취득도 검토",
-              "source": "한겨레",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZN1RNUjdUV0ZCY29jSW5QaE1UTHJuVFA4RVd0MS03dFFaUHhYck9vRHVMRWROUll1N0RrdmVmZlN6b1p1UjZaY29CbnhvTUJsVmVteWRUSnZ4UmVrUi05N2RxU19WaGdURzJHNWdOcw?oc=5",
-              "published": "2026-12-02T06:48:00+09:00"
+              "title": "[엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 '전쟁' : 네이버 블로그",
+              "original": "[엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 '전쟁' : 네이버 블로그",
+              "source": "Naver Blog",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTlDS2VpdFdrU1M2YTh5WF9sWGNJOWVIX2Yxd2otWlZTb2NkcUZieHF5dWRFTG4zdlNMVDFuQllWNzQ5ZTFQRXR5Um1JaXlLbjJ6QVlQX3BpRmhPOTFMcXkyQzVhNjNjMl9QaGZSeVExRTlPaXZCTEZQNGlBTDl0OXFMNWJza3AxUGpZYWhYcw?oc=5",
+              "published": "2026-12-03T06:56:00+09:00"
             },
             {
-              "title": "루비오 \"엔비디아, 반도체 중국 유출 조사 협조\"",
-              "original": "루비오 \"엔비디아, 반도체 중국 유출 조사 협조\"",
-              "source": "연합뉴스TV",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1MElBN2RwS1JadG5ROWYxNnFZWEZ0SXM1QVRaeWs2b3lxNTQ1MVlyZ0FxN1B4R0RsRk9pOFMtWXhZcWxRdVVWRC1xdVNBZEFVeHdZV1Q5UTFrdlNlWUlzMmZxNVhrNEU?oc=5",
-              "published": "2026-12-02T06:47:00+09:00"
+              "title": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전자·IT : 네이버 블로그",
+              "original": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전자·IT : 네이버 블로그",
+              "source": "Naver Blog",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjJUNkZDb0RQQXFJZEJsOUtIMW8xNFRCREFRQkNQTGpSSG5ocEFMbG15azI4SGJuN2J4Sm5Jdm9uakhDbTVZN0hTdkEzcEFuVU1oUGN6Szlib00wSzRsTFFFbHN6bWM2WmgxdlEwNjFid09zLWh6cnQ5UzhqYmpjSjlUNjR4ejkyeXNiMGVQMA?oc=5",
+              "published": "2026-12-03T06:55:55+09:00"
             },
             {
-              "title": "엔비디아, 경쟁사 세레브라스와 'AI 추론 분업' 협력",
-              "original": "엔비디아, 경쟁사 세레브라스와 'AI 추론 분업' 협력",
-              "source": "연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6YzZIbGQzZGM1aFBsVjFCWTZwd2I1NDlzVEZON2NHMGJELUNKajBrM3lYVl9FTmpVb2dHUUd1cFphNnVkOWtqN2l5b0xDQUN2WThDMUdPMjFCX2PSAWBBVV95cUxObl9pRFZsVVl2azEyR0lsaERBNHU0Q1Byd2tVRmJFTy1ITUxjSThlbWt5ZVM0dHNrOERoczJ2LWc1UEtHcDl4LWp0OFlPR3pXN1JOVFlMR2tJei1KYXBNdUg?oc=5",
-              "published": "2026-12-02T06:44:35+09:00"
+              "title": "뉴욕증시 혼조…다우 7일째 상승, 엔비디아 3%↓",
+              "original": "뉴욕증시 혼조…다우 7일째 상승, 엔비디아 3%↓",
+              "source": "경북매일",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SkdJTGFCdnd2T2pWV000MjNVRWpfczBidlJmNk10Q2stN0hlNDRxckFUdTFXWjRuUDRRMldjcVV0VVo5NzE0Q2tqdFhmdzF3WFdSUHlURmhBZw?oc=5",
+              "published": "2026-12-03T06:55:00+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - SoFi 주식 기술적 분석: 상…",
-          "body": "+2.74% 오른 <b>13.85달러</b> 마감. SoFi 주식 기술적 분석: 상승세 속 매수세가 주도권 유지 · SoFi Technologies(SOFI)는 강력한 3분기 실적을 게시했는데, 여전히 적…",
-          "pct": 2.74,
-          "price": 13.850000381469727,
-          "prev_close": 13.479999542236328,
+          "title": "소파이테크놀로지 - SoFi(SOFI) 주가는 73% 급…",
+          "body": "-0.51% 내린 <b>13.78달러</b> 마감. SoFi(SOFI) 주가는 73% 급등한 상황에서 이미 적정 가격에 도달한 것으로 보인다",
+          "pct": -0.51,
+          "price": 13.779999732971191,
+          "prev_close": 13.850000381469727,
           "currency": "USD",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 13.670000076293945,
-              "pct": 1.41,
-              "prev_close": 13.479999542236328,
+              "price": 13.744999885559082,
+              "pct": -0.76,
+              "prev_close": 13.850000381469727,
               "is_close": false,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 13.850000381469727,
-              "pct": 2.74,
-              "prev_close": 13.479999542236328,
+              "price": 13.779999732971191,
+              "pct": -0.51,
+              "prev_close": 13.850000381469727,
               "is_close": true,
-              "date": "2026-12-01",
+              "date": "2026-12-02",
               "title": "",
               "text": ""
             }
@@ -289,32 +275,17 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "SoFi 주식 기술적 분석: 상승세 속 매수세가 주도권 유지",
-              "original": "SoFi 주식 기술적 분석: 상승세 속 매수세가 주도권 유지",
-              "source": "Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUtTTkNKd1VCMHlCSmk5cDBwY1ZCWUNSRWFDQWRjUlptQWFyaml1bGVsTFMzQ1NqNEpNdkVSLW1xLWsyYXZJaTF2cUdCYUFFSTFMVVF0NE5IVkNvSXV4ZG9vdkpWaEdoOHZBYVhPQUxHRXB1V1BGZTZnOU0wOEh2SFpBdUViM3BOa1BKZGdlS1Vtdw?oc=5",
-              "published": "2026-12-02T03:29:51+09:00"
-            },
-            {
-              "title": "SoFi Technologies(SOFI)는 강력한 3분기 실적을 게시했는데, 여전히 적정 가치보다 23% 낮습니까?",
-              "original": "SoFi Technologies (SOFI) Posts Strong Third Quarter Results, Is It Still 23% Below Fair Value?",
-              "source": "Simply Wall St.",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-posts-strong-161233201.html",
-              "published": "2026-12-02T01:12:33+09:00"
-            },
-            {
-              "title": "기록적인 회원 증가와 포트폴리오 조정에 투자자 관심이 쏠리며 SoFi 주가 3% 넘게 상승",
-              "original": "기록적인 회원 증가와 포트폴리오 조정에 투자자 관심이 쏠리며 SoFi 주가 3% 넘게 상승",
-              "source": "Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObEVhT19vTnI0Q0UwYWZDLWwtZTg5N3RvUzlnNXpQU0t3bG9QMmRlQjkxTzZUcE1GQ25JaC1IZjF5N2gzOUlZYnktanNMUmoxQzcybWFlN3RsZjRsaXhBQl90YU40aDZJUHMxOWxWLU1uaF9OdXNxckNINzVsUUI3MzY3V2Z2OEVhX3Z4dHRYZw?oc=5",
-              "published": "2026-12-02T01:03:05+09:00"
+              "title": "SoFi(SOFI) 주가는 73% 급등한 상황에서 이미 적정 가격에 도달한 것으로 보인다",
+              "original": "SoFi(SOFI) 주가는 73% 급등한 상황에서 이미 적정 가격에 도달한 것으로 보인다",
+              "source": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnhydVZiYWFjT2pUVHhad1l4ZERabEk4MU9kSy1MSkQwTHN4bkRUWEJRN3ozWkZqZWdXRXZRbGJaN2tYZnI3b0FtYS1SeTY4Tlo3RjZRbGRodGFoSV9Ic2dlSDdSUkRXVkU3b3ZrcWhhSXZoc3ZkdGNyOEpDaEVfbHBlZllkOHhRU1NlaVJCX1RJTE0yTzh5djE4cFl3bXc0eThCdE5vbTIySEJGa044Qi1hTdIBswFBVV95cUxOVnhydVZiYWFjT2pUVHhad1l4ZERabEk4MU9kSy1MSkQwTHN4bkRUWEJRN3ozWkZqZWdXRXZRbGJaN2tYZnI3b0FtYS1SeTY4Tlo3RjZRbGRodGFoSV9Ic2dlSDdSUkRXVkU3b3ZrcWhhSXZoc3ZkdGNyOEpDaEVfbHBlZllkOHhRU1NlaVJCX1RJTE0yTzh5djE4cFl3bXc0eThCdE5vbTIySEJGa044Qi1hTQ?oc=5",
+              "published": "2026-12-02T19:08:21+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-02-us.md",
-      "refreshed_at": "2026-12-02 07:00:51 KST",
-      "slots_refreshed_at": "2026-12-02 23:10:47 KST"
+      "markdown": "briefings/2026-12-03-us.md",
+      "refreshed_at": "2026-12-03 07:01:01 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
