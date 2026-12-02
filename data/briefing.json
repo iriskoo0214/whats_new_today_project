@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 09:20:50 KST",
+  "generated_at": "2026-12-02 10:40:43 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -346,9 +346,19 @@
           "as_of": "2026-12-01",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1304000.0,
-              "pct": 3.49,
+              "time": "9:10AM",
+              "price": 1316000.0,
+              "pct": 4.44,
+              "prev_close": 1260000.0,
+              "is_close": false,
+              "date": "2026-12-02",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 1325000.0,
+              "pct": 5.16,
               "prev_close": 1260000.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -393,9 +403,19 @@
           "as_of": "2026-12-01",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 197800.0,
-              "pct": 2.38,
+              "time": "9:10AM",
+              "price": 198200.0,
+              "pct": 2.59,
+              "prev_close": 193200.0,
+              "is_close": false,
+              "date": "2026-12-02",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 200250.0,
+              "pct": 3.65,
               "prev_close": 193200.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -440,9 +460,19 @@
           "as_of": "2026-12-01",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 698000.0,
-              "pct": 1.31,
+              "time": "9:10AM",
+              "price": 689000.0,
+              "pct": 0.0,
+              "prev_close": 689000.0,
+              "is_close": false,
+              "date": "2026-12-02",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 693000.0,
+              "pct": 0.58,
               "prev_close": 689000.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -487,9 +517,19 @@
           "as_of": "2026-12-01",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 155300.0,
-              "pct": 1.7,
+              "time": "9:10AM",
+              "price": 154600.0,
+              "pct": 1.24,
+              "prev_close": 152700.0,
+              "is_close": false,
+              "date": "2026-12-02",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 152800.0,
+              "pct": 0.07,
               "prev_close": 152700.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -534,9 +574,19 @@
           "as_of": "2026-12-01",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 282000.0,
-              "pct": 0.71,
+              "time": "9:10AM",
+              "price": 280500.0,
+              "pct": 0.18,
+              "prev_close": 280000.0,
+              "is_close": false,
+              "date": "2026-12-02",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 277000.0,
+              "pct": -1.07,
               "prev_close": 280000.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -572,7 +622,7 @@
       ],
       "markdown": "briefings/2026-12-01-kr.md",
       "refreshed_at": "2026-12-01 18:01:02 KST",
-      "slots_refreshed_at": "2026-12-02 09:20:50 KST"
+      "slots_refreshed_at": "2026-12-02 10:40:43 KST"
     }
   }
 }
