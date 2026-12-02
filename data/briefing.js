@@ -1,11 +1,11 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-02 15:40:42 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-02 18:01:00 KST",
+  "refreshed": [
     "kr"
   ],
-  "default": "us",
+  "slots_refreshed": [],
+  "default": "kr",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
@@ -317,7 +317,7 @@ window.NOTEFOLIO_BRIEFING = {
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 12. 1. 6:01PM",
+      "label": "한국 증시 요약 2026. 12. 2. 6:01PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -331,25 +331,25 @@ window.NOTEFOLIO_BRIEFING = {
         "다시 찾아올게요."
       ],
       "next": "us",
-      "headline": "국내 5종목 중 3종목 상승, 2종목 하락 — SK하이닉스가 +1.86%로 가장 많이 올랐고 LG전자가 -1.17%로 가장 부진했습니다.",
+      "headline": "국내 5종목 중 3종목 상승, 2종목 하락 — SK하이닉스가 +2.46%로 가장 많이 올랐고 현대차가 -2.32%로 가장 부진했습니다.",
       "market_headline": "",
       "market_card": null,
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - SK하이닉스 \"美 오하이오 D램 팹…",
-          "body": "+1.86% 오른 <b>1,260,000원</b> 마감. SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\" · '슈퍼사이클' SK하닉 승진 잔치 열리나…SK그룹, 3일 임원인사 유력…",
-          "pct": 1.86,
-          "price": 1260000.0,
-          "prev_close": 1237000.0,
+          "title": "SK하이닉스 - SK하이닉스 미국 공장 설립 가능성…",
+          "body": "+2.46% 오른 <b>1,291,000원</b> 마감. SK하이닉스 미국 공장 설립 가능성...'득과 실'은 · 코스피 5거래일 연속 상승… 외국인 3641억원 사들인 SK하이닉스 상승폭 반납 -…",
+          "pct": 2.46,
+          "price": 1291000.0,
+          "prev_close": 1260000.0,
           "currency": "KRW",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "9:10AM",
-              "price": 1317000.0,
-              "pct": 4.52,
+              "price": 1316000.0,
+              "pct": 4.44,
               "prev_close": 1260000.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -378,8 +378,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 1284000.0,
-              "pct": 1.9,
+              "price": 1291000.0,
+              "pct": 2.46,
               "prev_close": 1260000.0,
               "is_close": true,
               "date": "2026-12-02",
@@ -390,43 +390,43 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\"",
-              "original": "SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\"",
-              "source": "포쓰저널",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55c0Z0ZHFfaHRCd1p3S01CSzB1WUk0X1NhR1JNR0tHUTh4Y1lqR202X25ZdjNkeWUwbDZNdlEyelVKSUNwQ05TRDNxUWFLWi1HQ2FGSHFZWlQ5b2ZPRmJaUGpFaGE?oc=5",
-              "published": "2026-12-01T17:49:21+09:00"
+              "title": "SK하이닉스 미국 공장 설립 가능성...'득과 실'은",
+              "original": "SK하이닉스 미국 공장 설립 가능성...'득과 실'은",
+              "source": "MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pV1VLNGlyQVJIaWNDZkp6VnppRkdmVzZQZnAzQWFtWkMwa2NmcEFzSjJJVlRVRGVnVl9Ub0tEZENCa1p3RWZaMjZpVkpObWp1UXdQRm1hb1F1VDU4YWlB?oc=5",
+              "published": "2026-12-02T17:47:05+09:00"
             },
             {
-              "title": "'슈퍼사이클' SK하닉 승진 잔치 열리나…SK그룹, 3일 임원인사 유력",
-              "original": "'슈퍼사이클' SK하닉 승진 잔치 열리나…SK그룹, 3일 임원인사 유력",
-              "source": "뉴스웍스",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yQ1ItQnNOR0p1cHBOTTlNUkIzMlBhUWFrLUtuQ3V6emthcGdNa1M0YkdKaE0yS0VpYUtLSWRmMWZwVHJFckQ0MHc0QURCSkh1VkVrNFZ1V1gxRmVwREdTWERWVzdLVzBlSzNaX1NjUdIBc0FVX3lxTFBFc2xsTDVDZEhpcmZjSFBEcmxZRjB2WVRJVEZrV3JwMzFrWTRVYVQxZnViWE1DMmNieVF4NUlZNkNPYkE5RkNZNTZEV2swQVlYU2t2Yl9aYWJ1NlVrTGM5WVVrTE5jal9lY2pIWjJLQzEyM1U?oc=5",
-              "published": "2026-12-01T17:29:31+09:00"
+              "title": "코스피 5거래일 연속 상승… 외국인 3641억원 사들인 SK하이닉스 상승폭 반납 - https://www.theconnectmoney.com/",
+              "original": "코스피 5거래일 연속 상승… 외국인 3641억원 사들인 SK하이닉스 상승폭 반납 - https://www.theconnectmoney.com/",
+              "source": "https://www.theconnectmoney.com/",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PMnlocEJQbkhKY0xsNEY0QlhuQkowckcxeFgwbFhsZEh0Z1ZCNnN1Tzh3eDVrOXcxYmJoeTdXSG9mMXhYQVd1TFhUUExuaFJEM3d4djhxZTlKX1ZFYmw1Zw?oc=5",
+              "published": "2026-12-02T17:35:00+09:00"
             },
             {
-              "title": "SK하이닉스, 美 오하이오 D램팹 착공설 부인",
-              "original": "SK하이닉스, 美 오하이오 D램팹 착공설 부인",
-              "source": "IT조선",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHd1VBUFBUek41amJRWkZqakE0cVZTRGpZVTFQN25vUERHZmJSSnh3aFBTcjc5cC10VXpXZzNHVTA1RWNWOXcwb3RkYi1HNmdGR01iTmVXTTVVSDdnZkZLbUNwWmtvWW1IdEtLdjViSW_SAXRBVV95cUxPSzFLaWlpcE9MZmthanVTNEgtbXNMbW9kZ2pEWUxJcEVKaFoyUWxwdnljUlFYOTBfN1lnb1RCTWRWRDZMVXNEWjJDemVzeVZnNUZwVS1vaFJOeDU0RW9TNzFTT1gwODlrcXNnamo5V0YwV2JwbQ?oc=5",
-              "published": "2026-12-01T17:22:50+09:00"
+              "title": "iM증권 \"반도체 수출 265% 폭증…삼성전자·SK하이닉스 슈퍼사이클 지속\"",
+              "original": "iM증권 \"반도체 수출 265% 폭증…삼성전자·SK하이닉스 슈퍼사이클 지속\"",
+              "source": "핀포인트뉴스",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BZGZQUWtFd0F4Vl9NdDl4bVVaZ1hjUXpMZ0JZR2llWEZ6U2VOeWk2clZRdUlQUDhhcFhhQVR3cXBmN3pES21OM3dvd1puWEExMi03cVZrM0pzekI2dE01MXBpU3prcjk3VkRwTm15bzF4X1k?oc=5",
+              "published": "2026-12-02T17:15:57+09:00"
             }
           ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - [실적+] 아이에스티이, 삼성·하닉 H…",
-          "body": "+0.78% 오른 <b>193,200원</b> 마감. [실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회 · 3분기 D램 매출 24.5% 증가…삼성전자 1위·SK하이…",
-          "pct": 0.78,
-          "price": 193200.0,
-          "prev_close": 191700.0,
+          "title": "삼성전자 - 5평 원룸이 월세 90만원…삼성 공장…",
+          "body": "+1.19% 오른 <b>195,500원</b> 마감. 5평 원룸이 월세 90만원…삼성 공장 옆에서 벌어진 일 · 삼성전자 특별배당 효과…KODEX 200커버드콜액티브 11월 분배율 2.24% · 새벽…",
+          "pct": 1.19,
+          "price": 195500.0,
+          "prev_close": 193200.0,
           "currency": "KRW",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "9:10AM",
-              "price": 198100.0,
-              "pct": 2.54,
+              "price": 198200.0,
+              "pct": 2.59,
               "prev_close": 193200.0,
               "is_close": false,
               "date": "2026-12-02",
@@ -455,8 +455,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 194400.0,
-              "pct": 0.62,
+              "price": 195500.0,
+              "pct": 1.19,
               "prev_close": 193200.0,
               "is_close": true,
               "date": "2026-12-02",
@@ -467,38 +467,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "[실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회",
-              "original": "[실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회",
-              "source": "녹색경제신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50cjJKMGdWTUk1Y1JBLXlpdmdwZUFVZi1KRHViU0Rmd3VYV2NoaUZHMGJLenprRTVfSzFfS01KbWMyTkxFZEdxWGdiOWZMa1I3VXBMS3ZJbExFcGpITEpxNDc2c3JLUlpT?oc=5",
-              "published": "2026-12-01T17:46:23+09:00"
+              "title": "5평 원룸이 월세 90만원…삼성 공장 옆에서 벌어진 일",
+              "original": "5평 원룸이 월세 90만원…삼성 공장 옆에서 벌어진 일",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1elVUTWI5TnRBOGdEZF9iVUZhYkpEbm5Sc2t1dElkQ0s4QlN4eVhsd3BIRVpkS0MzOU9hREZxc2ZCVktxOGJRbkFDQjRCZW1OOGJtV1JkRl9YQQ?oc=5",
+              "published": "2026-12-02T17:41:40+09:00"
             },
             {
-              "title": "3분기 D램 매출 24.5% 증가…삼성전자 1위·SK하이닉스 43% 성장",
-              "original": "3분기 D램 매출 24.5% 증가…삼성전자 1위·SK하이닉스 43% 성장",
-              "source": "포인트데일리",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zaURPODdySExCY2tCbVZ6eDVXcjVfNW1tX0VzejNGWXlmSWlVcDVCSEU1UmNGV1lubGs4UVNySkxZamthSldEdlpXeHZIYkxfM2luLUdkUkhEUTF1ZlZiVUhfUVBCdjJZWHZLU3ctOXbSAXRBVV95cUxNb2lrLW1zTkJWbGN0OWctTGFuN2dLTGF4ajNtOUpqZG9kVk1fWU1ia3U5S0FDLUV4Qnk5Wmo0VFVqUzYzS2VJNUdqRllvUFNmMnZ4V1NodnBkeG1UTWZOYVVidHUyb0thRFY1Vmw0UmxGVzg1Sw?oc=5",
-              "published": "2026-12-01T17:37:25+09:00"
+              "title": "삼성전자 특별배당 효과…KODEX 200커버드콜액티브 11월 분배율 2.24%",
+              "original": "삼성전자 특별배당 효과…KODEX 200커버드콜액티브 11월 분배율 2.24%",
+              "source": "이지경제",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hb3ZtaTllaTg3b0lzWF9waUJvUTFNNzRFaVJHaDJFaGpjSDlUUFNpVWVlWUt3YlN6RDhBbS1vN2doeWNKdUQ2NjNYandjRXNrckxnRDJ3Y3IxTHdCYm1aSkJ1Q0RkME9PWEM4Rmp3?oc=5",
+              "published": "2026-12-02T17:32:47+09:00"
             },
             {
-              "title": "3분기 D램 시장 매출 증가율 둔화… 삼성전자 점유율 1위 수성",
-              "original": "3분기 D램 시장 매출 증가율 둔화… 삼성전자 점유율 1위 수성",
-              "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTRzclZ4QzRKVEpqWXZkaWlXbTJuOGVDNkRwVVJaOGktbGI1TFZYMmZUSmo1akgwRW14M3VLcDFMdHFVa243VXVvMS1yMmlrMVhjMU5PTWhjWWxYd3BSdHN2UURram8ybDRCVF9CeWlLVFBoU04zV29ZS00tZXNQU3N30gGWAUFVX3lxTE1uYWZBM3MxWThQa3BabjYyRDc0Z3B0S3p5c2lQMnpjQ0ZPemlJcmk5am5iUTZ6QTE5YmVnbndBOHl2OW9ydXpZeW1uc2E1XzJjRFhsMTdPUmhlS0dGVzZCLUJ2UHpFN1ZQT2pqbnJMZzg1cHJ2Y2tMbGVHSnZqUnF1RVVqZjNJd3Y3S3NkWEVmMllyb3d1Zw?oc=5",
-              "published": "2026-12-01T17:35:00+09:00"
+              "title": "새벽 어둠 뚫은 2.5만명·크레인 60여대…평택 삼성 팹 가보니 [르포]",
+              "original": "새벽 어둠 뚫은 2.5만명·크레인 60여대…평택 삼성 팹 가보니 [르포]",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GNW1zYWI0TVBjZ21yM000LVp2bi1pN0Q0TlJMRGc5bzlweDRBX0swYVVoaEYtVEluVWl0SHZoTHFmcmhqdnI5aDlXekJIYUJoOHlIMlh0SFU3QQ?oc=5",
+              "published": "2026-12-02T17:32:22+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 한화, 자회사 실적 반등과…",
-          "body": "+1.47% 오른 <b>689,000원</b> 마감. 한화, 자회사 실적 반등과 배당 확대로 ROE 도약…‘12% 목표’ 정조준 · 한화에어로 대전사업장 작업중지 해제…내년 상반기 정상화 목표…",
-          "pct": 1.47,
-          "price": 689000.0,
-          "prev_close": 679000.0,
+          "title": "한화에어로스페이스 - [헬로스톡] 12/2 주목할…",
+          "body": "+0.87% 오른 <b>695,000원</b> 마감. [헬로스톡] 12/2 주목할 종목 : 매드업·GS건설·SK텔레콤·한화에어로스페이스 · 경상남도자원봉사센터‧한화에어로스페이스, ‘사랑의 김…",
+          "pct": 0.87,
+          "price": 695000.0,
+          "prev_close": 689000.0,
           "currency": "KRW",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "9:10AM",
@@ -544,38 +544,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "한화, 자회사 실적 반등과 배당 확대로 ROE 도약…‘12% 목표’ 정조준",
-              "original": "한화, 자회사 실적 반등과 배당 확대로 ROE 도약…‘12% 목표’ 정조준",
-              "source": "리버티코리아포스트",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nZ0prT1NsNDB6ZzNOb0dxdUZhUlJ0cDVmQldjc0FBLUt6eDJrZUhrc0dsNHIxSjd3ZGtuWDdQWlFWOTRHeWkyTGZpR3dRQW5rbzYxRWFJQjRtZ2NfT3RSWkFQZ9IBZ0FVX3lxTE5UZ1EtWVpHSzNXbUZlYk5TUXpMWS1zWWhWV1RmYURIUFRaTUN1MlgtNXVqVVloSnB2VC1reEQ4LTRjeUpsaDk0UXByUXd0aGNIVURoTGM5S2YyWkVRTnI4RnZaZ0dSbVU?oc=5",
-              "published": "2026-12-01T16:42:59+09:00"
+              "title": "[헬로스톡] 12/2 주목할 종목 : 매드업·GS건설·SK텔레콤·한화에어로스페이스",
+              "original": "[헬로스톡] 12/2 주목할 종목 : 매드업·GS건설·SK텔레콤·한화에어로스페이스",
+              "source": "헬로티",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wak9WdzliZ0tQcmlYdEhtcTE2QW9kR2ZjRjZHQThDX1VocHNtRGFiektGYWk2X0gxV1Y4dUpvNnUyRkNURzI0UTdJQWcydkp6dDV0YUNfcGpmLUIzZmxZ?oc=5",
+              "published": "2026-12-02T17:50:26+09:00"
             },
             {
-              "title": "한화에어로 대전사업장 작업중지 해제…내년 상반기 정상화 목표",
-              "original": "한화에어로 대전사업장 작업중지 해제…내년 상반기 정상화 목표",
-              "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DV2tfMnMtMVJIZTBzWlVEZlJwRG9qN1N2OGVBSXVwTnZOR0ozN2U4S19TdzRTWjMtMXlrc0hfRkdfTzJPRkdDc2N3UlhzQjlPSl9jelh1cFdVbkVIbGFnWTVzcDlRTnl5Rl9qQtIBckFVX3lxTFB6WF9SeTVZQVU0T25kVjUybTAwOXluRDZ2bFFmdU02bFJiczhTdkEzRkwxYTFubDMzTFZDMk91TFRtbXY4SFRnUDY4VmwwQU9wUzY1a3k5OW1WRTBLM3VrU1dRTElNaVBsMXUzcHhFSm9QUQ?oc=5",
-              "published": "2026-12-01T16:39:27+09:00"
+              "title": "경상남도자원봉사센터‧한화에어로스페이스, ‘사랑의 김장나눔’으로 이웃사랑 실천",
+              "original": "경상남도자원봉사센터‧한화에어로스페이스, ‘사랑의 김장나눔’으로 이웃사랑 실천",
+              "source": "자치행정신문",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYm8zbnlsUW9JaXdxVTZZNHJtRU9iOHMzNDZCYURqQ3pSd0x3b1BsZk5kX3ZxZDJiQWpYaW56eWdRb1pHSUxUUHU3OXE3cE5xSk8wSjdvdEVaYklQa2VzeHZzZ3pqSFhSRElfODlua1ctRGV4S3VPU0c1VXJ4Ykc4YVNVWUk1NTFDdVZWTW5BTFdZRU1QV19BQXBnc3hQc3psQXExVk9WVUFsRFRPTHp3?oc=5",
+              "published": "2026-12-02T17:41:00+09:00"
             },
             {
-              "title": "K방산 내년 수출 후보 27.7조 추산...구매국 '재원 확보' 과제",
-              "original": "K방산 내년 수출 후보 27.7조 추산...구매국 '재원 확보' 과제",
-              "source": "블로터",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iaTRQS0FRTDQ3R1VZbjdIQWhOX082NzRXeWdicERXOEI1dTJ2cDZaak1ZVjhpNEZ0MkxKYjRLSW9HQk5fZjdEMWV2ZnhYd3ZkY2szUmhWcy1qNU1UOTFaMktoY2dQNDdV0gFsQVVfeXFMUFhnNTlhTkZOQXYyMWIzVjRjOWR6cFU4S09JbTZSaVZ0RUs4VlF2YmJBSTJvQUJKeFZocG1Jd3RYMmFFRno0ekVSLVJNaVF4c195dHRQTGxfM1FxeFk0S1Q1c2VUcDVfU1J2RFIx?oc=5",
-              "published": "2026-12-01T16:27:58+09:00"
+              "title": "한화에어로스페이스 주가 6,000원 상승 후 장마감",
+              "original": "한화에어로스페이스 주가 6,000원 상승 후 장마감",
+              "source": "아시아뉴스통신",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UdzJadU1QMWFrNkI1MmlrempSUjBTNmRUaTdHUFZSa2tHU0FTVWphR19MTkxvUUpaWEhiQUlsNi15aWR2XzU2b3NNdE82SmdQWk5OcVBFcWpPZkJC?oc=5",
+              "published": "2026-12-02T15:53:41+09:00"
             }
           ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - 가전 양강 삼성·LG, 이제는 휴머노이…",
-          "body": "-1.17% 내린 <b>152,700원</b> 마감. 가전 양강 삼성·LG, 이제는 휴머노이드 경쟁 · 류재철 사장 ‘해외 영업·로봇’ 직속 체제 본격화…LG전자 성장세 견인 최대 관심사 · […",
-          "pct": -1.17,
-          "price": 152700.0,
-          "prev_close": 154500.0,
+          "title": "LG전자 - 무선청소기 소음 커지면 회전솔과 흡입…",
+          "body": "-0.65% 내린 <b>151,700원</b> 마감. 무선청소기 소음 커지면 회전솔과 흡입구 확인 · 냉장고 채소가 얼면 냉기구와 서랍 레버부터 확인 · LG엔솔, 日 혼다용 각형 배터리 투…",
+          "pct": -0.65,
+          "price": 151700.0,
+          "prev_close": 152700.0,
           "currency": "KRW",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "9:10AM",
@@ -609,8 +609,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 151500.0,
-              "pct": -0.79,
+              "price": 151700.0,
+              "pct": -0.65,
               "prev_close": 152700.0,
               "is_close": true,
               "date": "2026-12-02",
@@ -621,38 +621,38 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "가전 양강 삼성·LG, 이제는 휴머노이드 경쟁",
-              "original": "가전 양강 삼성·LG, 이제는 휴머노이드 경쟁",
-              "source": "MTN 머니투데이방송",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZjU5WHlRTmJmc2M5Ym51SG8tUnF2a1BYYWZfX082RERfLWN1d3RYeFJHb0lrempFRHptNDZLWjhjR1FCcTBFVW5hTVhNS0ZZZVpneHh2TjFfZzFOV01j?oc=5",
-              "published": "2026-12-01T17:55:05+09:00"
+              "title": "무선청소기 소음 커지면 회전솔과 흡입구 확인",
+              "original": "무선청소기 소음 커지면 회전솔과 흡입구 확인",
+              "source": "비건뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtdzF3OG1GNkhpNDZPenpuMFV6ak9KZW8zLWNUMjFucERMU0FZX3lSdnhlQ2F6akRVSjdQZFJKUVJFVlFrd2Ytd08wOVpONWFLekFUS21WV2x4V3VTdHZvMFRTcWJQUQ?oc=5",
+              "published": "2026-12-02T17:42:40+09:00"
             },
             {
-              "title": "류재철 사장 ‘해외 영업·로봇’ 직속 체제 본격화…LG전자 성장세 견인 최대 관심사",
-              "original": "류재철 사장 ‘해외 영업·로봇’ 직속 체제 본격화…LG전자 성장세 견인 최대 관심사",
-              "source": "아시아투데이",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WcnZlMGh2LU9JSmJXZHhBWFE1Q0lObXc0ZW5pZExRZ1B6WmRIVF9sbEVWRUhyaWJzOUE5a21KNzdtSXQ5NDByOEhRX09rWEVrMFdIc1c0MW1iTlRfN2RUVkdweTVHM252TlE5TGRn?oc=5",
-              "published": "2026-12-01T17:49:39+09:00"
+              "title": "냉장고 채소가 얼면 냉기구와 서랍 레버부터 확인",
+              "original": "냉장고 채소가 얼면 냉기구와 서랍 레버부터 확인",
+              "source": "비건뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CRXFTU2dmNXhJTF9xZ05QdWM4Z2ZNVkZ0YUNjNHI4T2VJNkR5ZEZ2YktJQmVodHA2WTNFeXZhV0ZQcGZ5TFY1SUJqeDlFVVRaMmpfOWMtemFNaDRoVlo5UE95alZrZw?oc=5",
+              "published": "2026-12-02T17:26:43+09:00"
             },
             {
-              "title": "[기업] LG전자, 내년 CES서 이족보행 로봇 '클로이드' 첫선",
-              "original": "[기업] LG전자, 내년 CES서 이족보행 로봇 '클로이드' 첫선",
-              "source": "YTN",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EbS1ETEVuRjNSUFJlQTRMeERHR2RDMUdQcXdoX2FBUnJTN2RuUXAydEtFMTJKMldCZ3hZM0E1eHFCa3lsVTR5cm9MeE15V2FHREI2S0pDS1hicW5kQlE?oc=5",
-              "published": "2026-12-01T17:34:00+09:00"
+              "title": "LG엔솔, 日 혼다용 각형 배터리 투자 본격화",
+              "original": "LG엔솔, 日 혼다용 각형 배터리 투자 본격화",
+              "source": "디일렉",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rR2lVOXRvVjdtSmg2bFF4RFhSSjZBeXpldmFXSG91ZVI2cDhxazY0anIzdTJTVEhmRHVfZjQtRWtnel9nbXppWE5sVmJDQVpBQktCV0JwT2tNYklnWkQ5eEFCM2NyUQ?oc=5",
+              "published": "2026-12-02T17:22:25+09:00"
             }
           ]
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - 중국차 올해 세계 수출 900만대 넘었다…",
-          "body": "-0.71% 내린 <b>280,000원</b> 마감. 중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나 · “중국차 막는데 왜 현대차까지”…EU 규제…",
-          "pct": -0.71,
-          "price": 280000.0,
-          "prev_close": 282000.0,
+          "title": "현대차 - 전일 대비 -2.32%",
+          "body": "-2.32% 내린 <b>273,500원</b> 마감. 오늘 새로 올라온 뉴스는 없습니다.",
+          "pct": -2.32,
+          "price": 273500.0,
+          "prev_close": 280000.0,
           "currency": "KRW",
-          "as_of": "2026-12-01",
+          "as_of": "2026-12-02",
           "slots": [
             {
               "time": "9:10AM",
@@ -686,8 +686,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "마감",
-              "price": 272500.0,
-              "pct": -2.68,
+              "price": 273500.0,
+              "pct": -2.32,
               "prev_close": 280000.0,
               "is_close": true,
               "date": "2026-12-02",
@@ -696,34 +696,11 @@ window.NOTEFOLIO_BRIEFING = {
             }
           ],
           "slot_total": 4,
-          "news": [
-            {
-              "title": "중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나",
-              "original": "중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나",
-              "source": "녹색경제신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVW16eHlkZWs4Qkp3R2ZJS0RtTnh6QmlKNE8zWFIyQW5NU3Q4TktkbklIaWtFQzUybmNIZk84eXg1Tlp0Z3Y1aXJWYktfOERicnd4QlFfeEZ2c2hTbTZoWGsxM21xbUJl?oc=5",
-              "published": "2026-12-01T17:54:19+09:00"
-            },
-            {
-              "title": "“중국차 막는데 왜 현대차까지”…EU 규제에 韓·日 초비상",
-              "original": "“중국차 막는데 왜 현대차까지”…EU 규제에 韓·日 초비상",
-              "source": "에너지경제신문",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bE5fcEJPWW9Wc0x5ajNIV3MtLTdnd0NHYmQtNW5nblBYcXh5VmI4WG5pckx3MDNlMzVhRFNtWWxiLUwyMUdUX3EwQ29GREYtMkpORUxlVWtHQklVYXNrWGpR?oc=5",
-              "published": "2026-12-01T17:52:19+09:00"
-            },
-            {
-              "title": "“기아·르노 선전하고, 현대차 주춤”..완성차 5개사, 11월 67만3731대 판매",
-              "original": "“기아·르노 선전하고, 현대차 주춤”..완성차 5개사, 11월 67만3731대 판매",
-              "source": "데일리카",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zLV92VjFHY0VVaGJPYlRsbEdJN3NyQmVvOVBNdXdLM1hnRW8zUEVXMlhob3JLWWsxVzJRTVBSTUpqYW9kRFVTdmhmRDJGYk9ucjZZWGZTRlZEVG5OU2RRbnVQaFNDT1pQbGY4cE9HLWhCS3lVZ0E?oc=5",
-              "published": "2026-12-01T17:49:45+09:00"
-            }
-          ]
+          "news": []
         }
       ],
-      "markdown": "briefings/2026-12-01-kr.md",
-      "refreshed_at": "2026-12-01 18:01:02 KST",
-      "slots_refreshed_at": "2026-12-02 15:40:42 KST"
+      "markdown": "briefings/2026-12-02-kr.md",
+      "refreshed_at": "2026-12-02 18:01:00 KST"
     }
   }
 };
