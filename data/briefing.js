@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-03 18:01:02 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-03 23:10:46 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -197,8 +197,8 @@ window.NOTEFOLIO_BRIEFING = {
             {
               "time": "11:30PM",
               "price": 152.9199981689453,
-              "pct": -2.39,
-              "prev_close": 156.6699981689453,
+              "pct": -2.24,
+              "prev_close": 156.4199981689453,
               "is_close": false,
               "date": "2026-12-02",
               "title": "",
@@ -207,8 +207,8 @@ window.NOTEFOLIO_BRIEFING = {
             {
               "time": "마감",
               "price": 151.72000122070312,
-              "pct": -3.16,
-              "prev_close": 156.6699981689453,
+              "pct": -3.0,
+              "prev_close": 156.4199981689453,
               "is_close": true,
               "date": "2026-12-02",
               "title": "",
@@ -285,7 +285,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-03-us.md",
-      "refreshed_at": "2026-12-03 07:01:01 KST"
+      "refreshed_at": "2026-12-03 07:01:01 KST",
+      "slots_refreshed_at": "2026-12-03 23:10:46 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
