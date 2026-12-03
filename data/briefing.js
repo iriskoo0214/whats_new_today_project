@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-03 10:40:45 KST",
+  "generated_at": "2026-12-03 13:10:46 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -329,9 +329,19 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "10:20AM",
-              "price": 1304000.0,
-              "pct": 1.01,
+              "time": "10:30AM",
+              "price": 1306000.0,
+              "pct": 1.16,
+              "prev_close": 1291000.0,
+              "is_close": false,
+              "date": "2026-12-03",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "12:50PM",
+              "price": 1348000.0,
+              "pct": 4.42,
               "prev_close": 1291000.0,
               "is_close": false,
               "date": "2026-12-03",
@@ -386,9 +396,19 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "10:20AM",
-              "price": 197700.0,
-              "pct": 1.13,
+              "time": "10:30AM",
+              "price": 198100.0,
+              "pct": 1.33,
+              "prev_close": 195500.0,
+              "is_close": false,
+              "date": "2026-12-03",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "12:50PM",
+              "price": 201750.0,
+              "pct": 3.2,
               "prev_close": 195500.0,
               "is_close": false,
               "date": "2026-12-03",
@@ -443,9 +463,19 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "10:20AM",
-              "price": 722000.0,
-              "pct": 3.88,
+              "time": "10:30AM",
+              "price": 732000.0,
+              "pct": 5.32,
+              "prev_close": 695000.0,
+              "is_close": false,
+              "date": "2026-12-03",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "12:50PM",
+              "price": 750000.0,
+              "pct": 7.91,
               "prev_close": 695000.0,
               "is_close": false,
               "date": "2026-12-03",
@@ -500,9 +530,19 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "10:20AM",
-              "price": 157800.0,
-              "pct": 4.02,
+              "time": "10:30AM",
+              "price": 158600.0,
+              "pct": 4.55,
+              "prev_close": 151700.0,
+              "is_close": false,
+              "date": "2026-12-03",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "12:50PM",
+              "price": 158500.0,
+              "pct": 4.48,
               "prev_close": 151700.0,
               "is_close": false,
               "date": "2026-12-03",
@@ -557,9 +597,19 @@ window.NOTEFOLIO_BRIEFING = {
               "text": ""
             },
             {
-              "time": "10:20AM",
-              "price": 276500.0,
-              "pct": 1.1,
+              "time": "10:30AM",
+              "price": 277750.0,
+              "pct": 1.55,
+              "prev_close": 273500.0,
+              "is_close": false,
+              "date": "2026-12-03",
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "12:50PM",
+              "price": 279500.0,
+              "pct": 2.19,
               "prev_close": 273500.0,
               "is_close": false,
               "date": "2026-12-03",
@@ -573,7 +623,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-02-kr.md",
       "refreshed_at": "2026-12-02 18:01:00 KST",
-      "slots_refreshed_at": "2026-12-03 10:40:45 KST"
+      "slots_refreshed_at": "2026-12-03 13:10:46 KST"
     }
   }
 };
