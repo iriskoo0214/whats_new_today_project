@@ -1,15 +1,15 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-03 23:10:46 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-04 07:01:02 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 12. 3. 7:01AM",
+      "label": "미국 증시 요약 2026. 12. 4. 7:01AM",
       "chips": [
         "전체",
         "IBM",
@@ -22,38 +22,38 @@ window.NOTEFOLIO_BRIEFING = {
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 3종목 상승, 2종목 하락 — 아이온큐가 +3.23%로 가장 많이 올랐고 엔비디아가 -3.16%로 가장 부진했습니다.",
+      "headline": "해외 5종목 중 2종목 상승, 3종목 하락 — 아이온큐가 +20.32%로 가장 많이 올랐고 소파이테크놀로지가 -2.18%로 가장 부진했습니다.",
       "market_headline": "",
       "market_card": null,
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - Austin Campbell Says IBM May Have…",
-          "body": "+2.48% 오른 <b>252.66달러</b> 마감. Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains · Cisco Is Up 34…",
-          "pct": 2.48,
-          "price": 252.66000366210938,
-          "prev_close": 246.5399932861328,
+          "title": "IBM - What Is IBM (IBM) Proving With A…",
+          "body": "+8.71% 오른 <b>274.67달러</b> 마감. What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone? · IBM Jumps 7% on Encryption Jitters:…",
+          "pct": 8.71,
+          "price": 274.6700134277344,
+          "prev_close": 252.66000366210938,
           "currency": "USD",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 248.0,
-              "pct": 0.59,
-              "prev_close": 246.5399932861328,
+              "price": 265.0,
+              "pct": 4.88,
+              "prev_close": 252.66000366210938,
               "is_close": false,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 252.66000366210938,
-              "pct": 2.48,
-              "prev_close": 246.5399932861328,
+              "price": 274.6700134277344,
+              "pct": 8.71,
+              "prev_close": 252.66000366210938,
               "is_close": true,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             }
@@ -61,56 +61,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains",
-              "original": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains",
-              "source": "Unchained",
-              "url": "https://unchainedcrypto.com/austin-campbell-says-ibm-may-have-had-it-right-with-hyperledger-as-dtcc-spreads-across-chains/",
-              "published": "2026-12-03T03:40:00+09:00"
+              "title": "What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone?",
+              "original": "What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone?",
+              "source": "Simply Wall St.",
+              "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-proving-major-bank-181047888.html",
+              "published": "2026-12-04T03:10:47+09:00"
             },
             {
-              "title": "Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare",
-              "original": "Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare",
+              "title": "IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?",
+              "original": "IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?",
               "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/02/cisco-is-up-34-this-year-while-ibm-is-down-14-heres-how-their-dividends-compare/",
-              "published": "2026-12-03T02:47:07+09:00"
+              "url": "https://247wallst.com/investing/2026/12/03/ibm-jumps-7-on-encryption-jitters-can-ibm-stock-break-above-300-in-december/",
+              "published": "2026-12-04T00:54:49+09:00"
             },
             {
-              "title": "What Could Lift IBM Stock?",
-              "original": "What Could Lift IBM Stock?",
-              "source": "Trefis",
-              "url": "https://www.trefis.com/stock/ibm/articles/630426/what-could-lift-ibm-stock-2/2026-12-02",
-              "published": "2026-12-02T23:27:48+09:00"
+              "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?",
+              "original": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?",
+              "source": "Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/03/ibm-vs-ionq-which-quantum-stock-is-the-better-buy-during-the-encryption-scare/",
+              "published": "2026-12-04T00:07:02+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 스노우플레이크, 마이크로소프트…",
-          "body": "+0.23% 오른 <b>476.54달러</b> 마감. 스노우플레이크, 마이크로소프트 Azure 계약 확대·신임 CFO 선임 · 스노우플레이크, 마이크로소프트 Azure 협력 확대…수십억 달러 투…",
-          "pct": 0.23,
-          "price": 476.5400085449219,
-          "prev_close": 475.4599914550781,
+          "title": "마이크로소프트 - [시세] AMD 7.1% 상승, 마이…",
+          "body": "-1.98% 내린 <b>467.11달러</b> 마감. [시세] AMD 7.1% 상승, 마이크로소프트 2.0% 하락 · Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contra…",
+          "pct": -1.98,
+          "price": 467.1099853515625,
+          "prev_close": 476.5400085449219,
           "currency": "USD",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 475.95001220703125,
-              "pct": 0.1,
-              "prev_close": 475.4599914550781,
+              "price": 469.6050109863281,
+              "pct": -1.46,
+              "prev_close": 476.5400085449219,
               "is_close": false,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 476.5400085449219,
-              "pct": 0.23,
-              "prev_close": 475.4599914550781,
+              "price": 467.1099853515625,
+              "pct": -1.98,
+              "prev_close": 476.5400085449219,
               "is_close": true,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             }
@@ -118,56 +118,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "스노우플레이크, 마이크로소프트 Azure 계약 확대·신임 CFO 선임",
-              "original": "스노우플레이크, 마이크로소프트 Azure 계약 확대·신임 CFO 선임",
-              "source": "Investing.com 한국어",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUUVmRnpNNkExcnhRdGExQTNPWmJLdUlnMTMtUUhtT3ZyaVVGeTZqbDJwVEVmaEY5MWVkaHh1RHpuaFZZRUFuYjY3THRDdGNvTmE5V3JiR0E2dXlsYnU3cjB5RUFwSEdOSTZpV2VMS04?oc=5",
-              "published": "2026-12-03T06:26:00+09:00"
+              "title": "[시세] AMD 7.1% 상승, 마이크로소프트 2.0% 하락",
+              "original": "[시세] AMD 7.1% 상승, 마이크로소프트 2.0% 하락",
+              "source": "코인리더스",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mZHQ0UjJHNFBzY2dhVlFjYXNDQ0h5M3BScHhqUE9Na1RNWDlBWktXRlZ3OEdpLTh1eFBvNFVaR1dpMlFBb3Z5UHZR?oc=5",
+              "published": "2026-12-04T06:32:01+09:00"
             },
             {
-              "title": "스노우플레이크, 마이크로소프트 Azure 협력 확대…수십억 달러 투입 약정",
-              "original": "스노우플레이크, 마이크로소프트 Azure 협력 확대…수십억 달러 투입 약정",
-              "source": "Investing.com 한국어",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jeThXNC1IRDhObE9fZTYxTDdUY1BOcElQb0JEQTNIaFozQlBqd1d4N2dSQ2o1Y1RLSHBMaUUwRmFFRWM3VFVmcW90SEdmemRDZDRlRGkwcV9hcnpHa19jU2tSTlVMMGVCd3p3YU1rQnA?oc=5",
-              "published": "2026-12-03T06:14:00+09:00"
+              "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+              "original": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+              "source": "TIKR",
+              "url": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
+              "published": "2026-12-04T05:35:40+09:00"
             },
             {
-              "title": "“We Let the World Down”: Microsoft’s Outlook Outage Could Cost Nearly $500 Million",
-              "original": "“We Let the World Down”: Microsoft’s Outlook Outage Could Cost Nearly $500 Million",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/",
-              "published": "2026-12-03T06:02:36+09:00"
+              "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+              "original": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+              "source": "CX Dive",
+              "url": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
+              "published": "2026-12-04T05:26:00+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - Can IonQ Stock Double From Here?",
-          "body": "+3.23% 오른 <b>28.79달러</b> 마감. Can IonQ Stock Double From Here?",
-          "pct": 3.23,
-          "price": 28.790000915527344,
-          "prev_close": 27.889999389648438,
+          "title": "아이온큐 - IonQ Is Up 46% in a Week. Can…",
+          "body": "+20.32% 오른 <b>34.64달러</b> 마감. IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50? · Why IonQ Quantum Stock Popped Today · IonQ Soars…",
+          "pct": 20.32,
+          "price": 34.63999938964844,
+          "prev_close": 28.790000915527344,
           "currency": "USD",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 27.040000915527344,
-              "pct": -3.05,
-              "prev_close": 27.889999389648438,
+              "price": 30.895000457763672,
+              "pct": 7.31,
+              "prev_close": 28.790000915527344,
               "is_close": false,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 28.790000915527344,
-              "pct": 3.23,
-              "prev_close": 27.889999389648438,
+              "price": 34.63999938964844,
+              "pct": 20.32,
+              "prev_close": 28.790000915527344,
               "is_close": true,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             }
@@ -175,42 +175,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "Can IonQ Stock Double From Here?",
-              "original": "Can IonQ Stock Double From Here?",
-              "source": "Trefis",
-              "url": "https://www.trefis.com/stock/ionq/articles/630540/can-ionq-stock-double-from-here/2026-12-02",
-              "published": "2026-12-03T01:03:14+09:00"
+              "title": "IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?",
+              "original": "IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/03/ionq-is-up-46-in-a-week-can-ionq-stock-get-back-to-50/",
+              "published": "2026-12-04T04:25:55+09:00"
+            },
+            {
+              "title": "Why IonQ Quantum Stock Popped Today",
+              "original": "Why IonQ Quantum Stock Popped Today",
+              "source": "Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/03/why-ionq-quantum-stock-popped-today/",
+              "published": "2026-12-04T02:28:03+09:00"
+            },
+            {
+              "title": "IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says “No Longer a Drill”",
+              "original": "IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says “No Longer a Drill”",
+              "source": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXpJWnRPVnUta0dkOFA4WTBvbW95eWFLNkFKdDNxeGNGSGFGYVpvS003ZmFydlllQWlxLWtIaHNOcjc1UHFsS0wzM0t2OUxLV0VRMlAwbHBNOGxJMkFDUHhGNlo1a3h1bHFibU5zcVpQRU5GOEFUT0JWTnB6Uk1kdk5KNDVsV3RGbm1zYUc3Uzh2aDREMXlhX3p6RnAxZkJETG1nNzE2WDdkeUZ5alFVQk0yVF83NVduaWxXcUVuTmI?oc=5",
+              "published": "2026-12-04T00:56:15+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - [엔비디아發 투자 파장] GPU 확보했…",
-          "body": "-3.16% 내린 <b>151.72달러</b> 마감. [엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 '전쟁' : 네이버 블로그 · [엔비디아發 투자 파장] 젠슨 황 돌…",
-          "pct": -3.16,
-          "price": 151.72000122070312,
-          "prev_close": 156.6699981689453,
+          "title": "엔비디아 - 젠슨황 \"앨리스황과 올해초까지 성관…",
+          "body": "-0.76% 내린 <b>150.57달러</b> 마감. 젠슨황 \"앨리스황과 올해초까지 성관계\"…엔비디아칩 中 밀반입 인정 · 젠슨 황, 엔비디아 칩 中 밀반입 공개 인정…스파이 연루설 부인…",
+          "pct": -0.76,
+          "price": 150.57000732421875,
+          "prev_close": 151.72000122070312,
           "currency": "USD",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 152.9199981689453,
-              "pct": -2.24,
-              "prev_close": 156.4199981689453,
+              "price": 146.1199951171875,
+              "pct": -3.69,
+              "prev_close": 151.72000122070312,
               "is_close": false,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 151.72000122070312,
-              "pct": -3.0,
-              "prev_close": 156.4199981689453,
+              "price": 150.57000732421875,
+              "pct": -0.76,
+              "prev_close": 151.72000122070312,
               "is_close": true,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             }
@@ -218,56 +232,56 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "[엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 '전쟁' : 네이버 블로그",
-              "original": "[엔비디아發 투자 파장] GPU 확보했지만…AI데이터센터, 장기 고객 유치 '전쟁' : 네이버 블로그",
-              "source": "Naver Blog",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTlDS2VpdFdrU1M2YTh5WF9sWGNJOWVIX2Yxd2otWlZTb2NkcUZieHF5dWRFTG4zdlNMVDFuQllWNzQ5ZTFQRXR5Um1JaXlLbjJ6QVlQX3BpRmhPOTFMcXkyQzVhNjNjMl9QaGZSeVExRTlPaXZCTEZQNGlBTDl0OXFMNWJza3AxUGpZYWhYcw?oc=5",
-              "published": "2026-12-03T06:56:00+09:00"
+              "title": "젠슨황 \"앨리스황과 올해초까지 성관계\"…엔비디아칩 中 밀반입 인정",
+              "original": "젠슨황 \"앨리스황과 올해초까지 성관계\"…엔비디아칩 中 밀반입 인정",
+              "source": "아이뉴스24",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xTmI4WFVsVGhKZjVCaF9HZ1c2QU5BZHFBMVBnN3hOTE9zSlppVGZRZlJMVThQb1ZzV1lseS1NaUxtbXF3QTNKbzI2Yw?oc=5",
+              "published": "2026-12-04T06:55:08+09:00"
             },
             {
-              "title": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전자·IT : 네이버 블로그",
-              "original": "[엔비디아發 투자 파장] 젠슨 황 돌아왔지만…엔비디아 변수 커진 韓 전자·IT : 네이버 블로그",
-              "source": "Naver Blog",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjJUNkZDb0RQQXFJZEJsOUtIMW8xNFRCREFRQkNQTGpSSG5ocEFMbG15azI4SGJuN2J4Sm5Jdm9uakhDbTVZN0hTdkEzcEFuVU1oUGN6Szlib00wSzRsTFFFbHN6bWM2WmgxdlEwNjFid09zLWh6cnQ5UzhqYmpjSjlUNjR4ejkyeXNiMGVQMA?oc=5",
-              "published": "2026-12-03T06:55:55+09:00"
+              "title": "젠슨 황, 엔비디아 칩 中 밀반입 공개 인정…스파이 연루설 부인",
+              "original": "젠슨 황, 엔비디아 칩 中 밀반입 공개 인정…스파이 연루설 부인",
+              "source": "데일리안",
+              "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTVB5eVRibmtBdENkbllBMGZUelpKdGRrcXItZllNSHBBM1JGeGVjOVlTbzFNdU5wR1l3WVlQQkdSMWhESGhyRjc0TkRIdzJ5c2RTbGFWajY3ejcyb0ExTkc4MDRTa2pwMVBCWTBjelM0cHV1aHZMUGlmSDE0X1pSbE5SbnlQU3pPOG9yVTdhYlNrbTVTVDFoV3NMQVBrQnJyVDEyUnJIOHZhck5kU0w5TUNXOHY5RV9OVEpncGpFYjZDVXZSeWZTb2lmSjc2aXM4aURGMTlNOFY0Z2Q1T283Qmh1RVJpTm8zTWdHQndDVFlWMEdmaEx4ZDNHbFNtbXliNEIyUjduQ0xYWUNzVWc?oc=5",
+              "published": "2026-12-04T06:52:00+09:00"
             },
             {
-              "title": "뉴욕증시 혼조…다우 7일째 상승, 엔비디아 3%↓",
-              "original": "뉴욕증시 혼조…다우 7일째 상승, 엔비디아 3%↓",
-              "source": "경북매일",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SkdJTGFCdnd2T2pWV000MjNVRWpfczBidlJmNk10Q2stN0hlNDRxckFUdTFXWjRuUDRRMldjcVV0VVo5NzE0Q2tqdFhmdzF3WFdSUHlURmhBZw?oc=5",
-              "published": "2026-12-03T06:55:00+09:00"
+              "title": "[뉴욕증시] AI 보안 쇼크·엔비디아 약세에도 나스닥 84P 상승",
+              "original": "[뉴욕증시] AI 보안 쇼크·엔비디아 약세에도 나스닥 84P 상승",
+              "source": "글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTF9xX255NnpKbmFwSmV0eHhzUUdqcVhIeUZQMWR2ZGJFNFBCNG9qcUNrOXhIenNYNkEwaHRzT0w0WlJjaXBMTGRNWFpYdzB5NFp6QzFYdlhkZDR1V29vS3hzeDF4VDdLX1RocXh2aTlkT1dZc2FUQllCY3dpMEx1TTVYUE9LMlBl?oc=5",
+              "published": "2026-12-04T06:45:32+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - SoFi(SOFI) 주가는 73% 급…",
-          "body": "-0.51% 내린 <b>13.78달러</b> 마감. SoFi(SOFI) 주가는 73% 급등한 상황에서 이미 적정 가격에 도달한 것으로 보인다",
-          "pct": -0.51,
-          "price": 13.779999732971191,
-          "prev_close": 13.850000381469727,
+          "title": "소파이테크놀로지 - SoFi vs. Block: Which F…",
+          "body": "-2.18% 내린 <b>13.48달러</b> 마감. SoFi vs. Block: Which Fintech Stock is the Smarter Buy Right Now?",
+          "pct": -2.18,
+          "price": 13.479999542236328,
+          "prev_close": 13.779999732971191,
           "currency": "USD",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "slots": [
             {
               "time": "11:30PM",
-              "price": 13.744999885559082,
-              "pct": -0.76,
-              "prev_close": 13.850000381469727,
+              "price": 13.380000114440918,
+              "pct": -2.9,
+              "prev_close": 13.779999732971191,
               "is_close": false,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             },
             {
               "time": "마감",
-              "price": 13.779999732971191,
-              "pct": -0.51,
-              "prev_close": 13.850000381469727,
+              "price": 13.479999542236328,
+              "pct": -2.18,
+              "prev_close": 13.779999732971191,
               "is_close": true,
-              "date": "2026-12-02",
+              "date": "2026-12-03",
               "title": "",
               "text": ""
             }
@@ -275,18 +289,17 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 2,
           "news": [
             {
-              "title": "SoFi(SOFI) 주가는 73% 급등한 상황에서 이미 적정 가격에 도달한 것으로 보인다",
-              "original": "SoFi(SOFI) 주가는 73% 급등한 상황에서 이미 적정 가격에 도달한 것으로 보인다",
-              "source": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnhydVZiYWFjT2pUVHhad1l4ZERabEk4MU9kSy1MSkQwTHN4bkRUWEJRN3ozWkZqZWdXRXZRbGJaN2tYZnI3b0FtYS1SeTY4Tlo3RjZRbGRodGFoSV9Ic2dlSDdSUkRXVkU3b3ZrcWhhSXZoc3ZkdGNyOEpDaEVfbHBlZllkOHhRU1NlaVJCX1RJTE0yTzh5djE4cFl3bXc0eThCdE5vbTIySEJGa044Qi1hTdIBswFBVV95cUxOVnhydVZiYWFjT2pUVHhad1l4ZERabEk4MU9kSy1MSkQwTHN4bkRUWEJRN3ozWkZqZWdXRXZRbGJaN2tYZnI3b0FtYS1SeTY4Tlo3RjZRbGRodGFoSV9Ic2dlSDdSUkRXVkU3b3ZrcWhhSXZoc3ZkdGNyOEpDaEVfbHBlZllkOHhRU1NlaVJCX1RJTE0yTzh5djE4cFl3bXc0eThCdE5vbTIySEJGa044Qi1hTQ?oc=5",
-              "published": "2026-12-02T19:08:21+09:00"
+              "title": "SoFi vs. Block: Which Fintech Stock is the Smarter Buy Right Now?",
+              "original": "SoFi vs. Block: Which Fintech Stock is the Smarter Buy Right Now?",
+              "source": "Zacks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-vs-block-fintech-stock-164400131.html",
+              "published": "2026-12-04T01:44:00+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-03-us.md",
-      "refreshed_at": "2026-12-03 07:01:01 KST",
-      "slots_refreshed_at": "2026-12-03 23:10:46 KST"
+      "markdown": "briefings/2026-12-04-us.md",
+      "refreshed_at": "2026-12-04 07:01:02 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
