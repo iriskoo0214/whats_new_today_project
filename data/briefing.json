@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 23:15:43 KST",
+  "generated_at": "2026-12-04 23:20:44 KST",
   "refreshed": [
     "kr"
   ],
@@ -303,7 +303,7 @@
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 12. 4. 11:15PM",
+      "label": "한국 증시 요약 2026. 12. 4. 11:20PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -318,14 +318,21 @@
       ],
       "next": "us",
       "headline": "국내 5종목 중 0종목 상승, 5종목 하락 — 현대차가 -3.75%로 낙폭이 가장 작았고 LG전자가 -7.01%로 가장 부진했습니다.",
-      "market_headline": "",
-      "market_card": null,
+      "market_headline": "오픈AI 쇼크에 외국인 1.4조 매도, 코스피 5%대 급락",
+      "market_card": {
+        "title": "코스피 5% 급락 마감...5240선으로 7거래일 만에 하락 전환",
+        "bullets": [
+          "외국인 1.4조 순매도에 급락세 전환",
+          "AI 수익성 우려에 양 시장 매도 사이드카 발동",
+          "원·달러 환율 2년2개월만 최저치 반등"
+        ]
+      },
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - SK하이닉스, 뉴욕주 450억달러 낸…",
-          "body": "-6.28% 내린 <b>1,253,000원</b> 마감. SK하이닉스, 뉴욕주 450억달러 낸드 공장 계획 철회… 中 다롄 장비 반입 협상도 난항 · 로이터 “SK하이닉스, 뉴욕주 450억달러 낸드…",
+          "title": "SK하이닉스 - 뉴욕주 낸드 공장 철회",
+          "body": "SK하이닉스는 뉴욕주 450억달러 낸드플래시 공장 계획을 철회했다는 소식에 -6.28% 내린 <b>1,253,000원</b> 마감. 중국 다롄 공장 장비 반입 협상도 난항을 겪고 있는 것으로 전해지며 투자심리가 위축된 모습이다.",
           "pct": -6.28,
           "price": 1253000.0,
           "prev_close": 1337000.0,
@@ -339,8 +346,8 @@
               "prev_close": 1337000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "장 초반 강세 출발",
+              "text": "전일 미국발 투자 관련 소식이 없던 상태에서 매수세가 유입되며 상승 출발함"
             },
             {
               "time": "10:30AM",
@@ -349,8 +356,8 @@
               "prev_close": 1337000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "상승폭 확대",
+              "text": "장 초반 오름세가 오전 중반까지 이어지며 하루 중 가장 높은 수준까지 올라섬"
             },
             {
               "time": "1:00PM",
@@ -359,8 +366,8 @@
               "prev_close": 1337000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 전환, 급락",
+              "text": "뉴욕주 대규모 낸드 공장 계획 철회 소식이 뒤늦게 반영되며 오전 상승분이 모두 반납되고 하락 전환함"
             },
             {
               "time": "마감",
@@ -369,8 +376,8 @@
               "prev_close": 1337000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 확대 마감",
+              "text": "공장 계획 철회와 중국 장비 반입 난항 소식이 겹치며 오후 들어 하락폭이 더 커진 채 마감함"
             }
           ],
           "slot_total": 4,
@@ -383,26 +390,26 @@
               "published": "2026-12-04T23:07:00+09:00"
             },
             {
+              "title": "SK하이닉스, 美 뉴욕주 450억달러 낸드 공장 계획 철회",
+              "original": "SK하이닉스, 美 뉴욕주 450억달러 낸드 공장 계획 철회",
+              "source": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUHpxSFNiT2llWGZac0JrUHZsV2xmSlNpSTcwbUF5cFVTREJ2T3VGMHBrdTlHZS1FcE42RGpNQWFxaVRBVFFFeTVmUEJmYS1kRWfSAVNBVV95cUxNcDJHa1dNXzlsZV9zWERza3NuazBqa2Rhb04zVU1pdHlDNnZCeEVwUE1ENUZaNEZmU29TaXFycVBmaHoyOTBEQVJTQV9RT2JSb2ZNUQ?oc=5",
+              "published": "2026-12-04T23:06:13+09:00"
+            },
+            {
               "title": "로이터 “SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
               "original": "로이터 “SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
               "source": "경향신문",
               "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03Z3Z0OWtrbkFYNVVCVjhsSEc3em9pQndzNmk3TE1ENm0tLU9uUmFianZCaDNlN0F6bExWZ0dObjk3a2xqQXhQSW5BbXVMNzBoU2R2NnVEbjVTd2RFVmI40gFfQVVfeXFMTTdndnQ5a2tuQVg1VUJWOGxIRzd6b2lCd3M2aTdMTUQ2bS0tT25SYWJqdkJoM2U3QXpsTFZnR05uOTdrbGpBeFBJbkFtdUw3MGhTZHY2dURuNVN3ZEVWYjg?oc=5",
               "published": "2026-12-04T23:05:00+09:00"
-            },
-            {
-              "title": "로이터 \"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
-              "original": "로이터 \"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
-              "source": "연합뉴스TV",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRUpDOFBlN1JvLUdVaXVNWWxFUkpNNW1uaDZTLXM5Y1BWekd6Y0k3RWFjLTgwc3VHS21wVE1xbWo3em1GUVFkX3gtV0NMaXVOTEczdGhFX3RUcEc5WC1GdzlmUnlYeTQ?oc=5",
-              "published": "2026-12-04T23:00:00+09:00"
             }
           ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 삼전닉스 부사장, 무역의 날 '금탑산…",
-          "body": "-6.07% 내린 <b>188,800원</b> 마감. 삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈 · SK텔레콤, 삼성전자와 연말 갤럭시 체험 이벤트 진행 · [포토] 삼성전자, ‘AGF 20…",
+          "title": "삼성전자 - 18만8800원 마감",
+          "body": "삼성전자는 -6.07% 내린 <b>188,800원</b> 마감했다. 유안타증권이 이런 주가 흐름에도 목표가 69만원을 고수한 배경에 관심이 모인 것으로 전해진다.",
           "pct": -6.07,
           "price": 188800.0,
           "prev_close": 201000.0,
@@ -416,8 +423,8 @@
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "장 초반 강세 출발",
+              "text": "특별한 악재 없이 매수세가 유입되며 상승 흐름으로 장을 시작함"
             },
             {
               "time": "10:30AM",
@@ -426,8 +433,8 @@
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "상승폭 확대",
+              "text": "장 초반 오름세가 오전 중반까지 유지되며 하루 중 고점 부근까지 올라섬"
             },
             {
               "time": "1:00PM",
@@ -436,8 +443,8 @@
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 전환, 급락",
+              "text": "오전 상승분을 모두 반납하고 하락 전환하며 오후 들어 낙폭이 크게 벌어짐"
             },
             {
               "time": "마감",
@@ -446,12 +453,19 @@
               "prev_close": 201000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 확대 마감",
+              "text": "오후 내내 하락세가 이어지며 장중 저점 부근에서 하루를 마감, 목표주가 유지 보도가 뒤따름"
             }
           ],
           "slot_total": 4,
           "news": [
+            {
+              "title": "[The Numbers] 18만8800원에 마감한 삼성전자…유안타는 왜 ‘69만원’을 고수했나",
+              "original": "[The Numbers] 18만8800원에 마감한 삼성전자…유안타는 왜 ‘69만원’을 고수했나",
+              "source": "뉴스스페이스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSXA0REM4LVNyTEM5SDc5NW93RzZRellldkg3WDRYc28wWWNidE9SSG1hWnBvM096UEFuWjFLbFdqS195SGZ5anJsaS1OWkstZWVDUkg2Rzl6SE52bHRFXw?oc=5",
+              "published": "2026-12-04T23:17:59+09:00"
+            },
             {
               "title": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
               "original": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
@@ -465,21 +479,14 @@
               "source": "더글로벌기빙뉴스",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JRXVNZVgwUVFfOEhSc19lTkU4bjJNbGtDdU93Y0E3OFZyeFNRelM5YkF1bVR5ci1kNnFvX0tXb1llaTRKeUFmWDhvbUUwNEV6bnR3bg?oc=5",
               "published": "2026-12-04T22:23:00+09:00"
-            },
-            {
-              "title": "[포토] 삼성전자, ‘AGF 2026’ 참가···갤럭시 스토어 리프레시존 운영",
-              "original": "[포토] 삼성전자, ‘AGF 2026’ 참가···갤럭시 스토어 리프레시존 운영",
-              "source": "이뉴스투데이",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NllIY202QXpvUWoxY3JVa1VnRTE3SHRPNTZsbXBiODk2T3RnaXVRZTNWRWJqVWNNaS1ibFF5ZnhpaGU0ZWhQWVBTVjZvY1ZTWEhXeUptMXNNMFNQOUpheVBaTnpBVjJvVzEzRGxvcWnSAXRBVV95cUxON0cwWHNKaFEtMy1pdGNYejVJZ3c0eldnWlZadS0wemh1a2NlQU1yUkw4eXloZEhtR3pNNkVoMk9kV1c5MVZvNHdwaHk0c2JWTTAySVMzV3Y1S01fYWhKblpLanFkQV83RGthLVczbmRwdWU2Tw?oc=5",
-              "published": "2026-12-04T20:06:00+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 美 하이마스 대신 韓 천무…",
-          "body": "-3.99% 내린 <b>721,000원</b> 마감. 美 하이마스 대신 韓 천무 택하더니…노르웨이, 무기만 산 게 아니었다 [밀리터리+] · 내년 국방예산 72조6000억…AI·드론에 집중 투자…",
+          "title": "한화에어로스페이스 - 엔진 차질에 예산 삭감",
+          "body": "한화에어로스페이스는 LAH 엔진 개발 차질로 예산이 결국 삭감됐다는 소식 속에 -3.99% 내린 <b>721,000원</b> 마감. 내년 국방예산이 AI·드론 분야에 집중 투자되며 수혜가 기대된다는 전망도 나왔지만 주가 하락을 막지는 못한 모습이다.",
           "pct": -3.99,
           "price": 721000.0,
           "prev_close": 751000.0,
@@ -493,8 +500,8 @@
               "prev_close": 751000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "장 초반 소폭 강세",
+              "text": "노르웨이 천무 수출 관련 기대감이 남아있는 가운데 장 초반 소폭 오름세로 출발함"
             },
             {
               "time": "10:30AM",
@@ -503,8 +510,8 @@
               "prev_close": 751000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "상승분 반납, 하락 전환",
+              "text": "장 초반 올랐던 흐름이 오전 중반 꺾이며 보합권 아래로 내려앉음"
             },
             {
               "time": "1:00PM",
@@ -513,8 +520,8 @@
               "prev_close": 751000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 점차 확대",
+              "text": "LAH 엔진 차질과 예산 삭감 소식이 부담으로 작용하며 오후 들어 하락폭이 계속 커짐"
             },
             {
               "time": "마감",
@@ -523,8 +530,8 @@
               "prev_close": 751000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 확대 마감",
+              "text": "국방예산 수혜 기대에도 불구하고 오후 내내 매도세가 이어지며 하루 중 가장 큰 낙폭으로 마감함"
             }
           ],
           "slot_total": 4,
@@ -537,26 +544,26 @@
               "published": "2026-12-04T20:37:40+09:00"
             },
             {
+              "title": "엔진 차질에 LAH 예산 결국 삭감… KAI, 연내 납품 위해 최종 시험비행 나서",
+              "original": "엔진 차질에 LAH 예산 결국 삭감… KAI, 연내 납품 위해 최종 시험비행 나서",
+              "source": "녹색경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QLVdCcXc4Z2x5Mk90QU9UN2JmTlBjYngzYnJOMXM1UlEwbzJTQ3NtUFBja2ZJX2JGMThYMFd6VTFOQzk5R2FRMU5RbHprODdfcmlNb2xSV1U0ZnlpM1ZRbEQ0eFl2MTRD?oc=5",
+              "published": "2026-12-04T18:26:20+09:00"
+            },
+            {
               "title": "내년 국방예산 72조6000억…AI·드론에 집중 투자…한화·LIG·KAI 수혜 기대 : 경제",
               "original": "내년 국방예산 72조6000억…AI·드론에 집중 투자…한화·LIG·KAI 수혜 기대 : 경제",
               "source": "재경일보",
               "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Pd3diQmQyamtSV0c1VERrdmU1TVVhaEx2Yzl3eEdrbUtPTWN3dGJPTExQOVEyX1VVTlVpUS1jTDVEUUkzRkZUampaTQ?oc=5",
               "published": "2026-12-04T17:51:00+09:00"
-            },
-            {
-              "title": "정진완 우리은행장, K방산 수출 온기 협력사까지 전한다",
-              "original": "정진완 우리은행장, K방산 수출 온기 협력사까지 전한다",
-              "source": "인사이트코리아",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yOHFxSmcxeWZKdmJkcjhmQ0lSUFEtb3RseVZWc3AwU21IQW8wRlpWZGd1dmxRamhXRlR3c0tMcGR2MXJkT0psLVR6bkp4NmZtQncwZHBoWDctTVdQblQ2Ty00aVpPOG5qeng3OEk0akEzTENsbEFv0gF3QVVfeXFMTzI4cXFKZzF5Zkp2YmRyOGZDSVJQUS1vdGx5VlZzcDBTbUhBbzBGWlZkZ3V2bFFqaFdGVHdzS0xwZHYxcmRPSmwtVHpuSng2Zm1CdzBkcGhYNy1NV1BuVDZPLTRpWk84bmp6eDc4STRqQTNMQ2xsQW8?oc=5",
-              "published": "2026-12-04T16:47:59+09:00"
             }
           ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - 수장은 그대로, 미래사업 인재는 전진…",
-          "body": "-7.01% 내린 <b>152,500원</b> 마감. 수장은 그대로, 미래사업 인재는 전진 배치…삼성·SK·LG 인사 키워드 · LG전자, 전장 사업 기술동맹 확대하며 투자 전략 전환 · 공장…",
+          "title": "LG전자 - 전장 기술동맹 확대",
+          "body": "LG전자는 공장 증설 대신 기술동맹으로 미래차 솔루션 전략을 전환한다는 소식 속에 -7.01% 내린 <b>152,500원</b> 마감. 전장 사업 투자 전략 전환이 시장에서 성장 둔화 우려로 받아들여진 것으로 보인다.",
           "pct": -7.01,
           "price": 152500.0,
           "prev_close": 164000.0,
@@ -570,8 +577,8 @@
               "prev_close": 164000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "장 초반 약세 출발",
+              "text": "특별한 호재 반영 없이 소폭 하락세로 장을 시작함"
             },
             {
               "time": "10:30AM",
@@ -580,8 +587,8 @@
               "prev_close": 164000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "약세 지속",
+              "text": "전장 사업 기술동맹 확대 소식에도 불구하고 하락폭이 장 초반과 비슷한 수준으로 유지됨"
             },
             {
               "time": "1:00PM",
@@ -590,8 +597,8 @@
               "prev_close": 164000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 크게 확대",
+              "text": "오전까지의 완만한 약세가 오후 들어 가파르게 커지며 하루 중 가장 낮은 수준까지 밀림"
             },
             {
               "time": "마감",
@@ -600,8 +607,8 @@
               "prev_close": 164000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 확대 마감",
+              "text": "미래차 솔루션 전환 소식에도 매수세가 붙지 않으며 장 막판까지 낙폭이 더 커진 채 마감함"
             }
           ],
           "slot_total": 4,
@@ -632,8 +639,8 @@
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - 현대차그룹 모셔널, 美 라스베이거스서…",
-          "body": "-3.75% 내린 <b>269,500원</b> 마감. 현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시… : 네이버 블로그 · [단독] 현대차그룹, 美 조지아주(州)…",
+          "title": "현대차 - 로보택시·로봇 투자 소식도",
+          "body": "현대차는 -3.75% 내린 <b>269,500원</b> 마감했다. 모셔널의 라스베이거스 무인 로보택시 상용 서비스 개시와 조지아주 휴머노이드 로봇 수직계열화 생산 벨트 구축 계획이 전해졌지만, 정년 65세 입법에 따른 인건비 부담 우려가 부각된 모습이다.",
           "pct": -3.75,
           "price": 269500.0,
           "prev_close": 280000.0,
@@ -647,8 +654,8 @@
               "prev_close": 280000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "장 초반 강세 출발",
+              "text": "로보택시 상용 서비스 개시 소식 등 긍정적 뉴스 흐름 속에 상승 출발함"
             },
             {
               "time": "10:30AM",
@@ -657,8 +664,8 @@
               "prev_close": 280000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "상승폭 소폭 축소",
+              "text": "장 초반 오름세가 오전 중반까지 이어졌으나 상승폭은 다소 줄어듦"
             },
             {
               "time": "1:00PM",
@@ -667,8 +674,8 @@
               "prev_close": 280000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "상승분 반납, 하락 전환",
+              "text": "오전까지의 상승분을 모두 반납하고 오후 들어 하락 전환하며 약세로 돌아섬"
             },
             {
               "time": "마감",
@@ -677,8 +684,8 @@
               "prev_close": 280000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "",
-              "text": ""
+              "title": "낙폭 확대 마감",
+              "text": "휴머노이드 생산 투자 소식에도 매수세가 이어지지 못하며 하락폭이 커진 채 마감함"
             }
           ],
           "slot_total": 4,
@@ -708,7 +715,7 @@
         }
       ],
       "markdown": "briefings/2026-12-04-kr.md",
-      "refreshed_at": "2026-12-04 23:15:43 KST"
+      "refreshed_at": "2026-12-04 23:20:44 KST"
     }
   }
 }
