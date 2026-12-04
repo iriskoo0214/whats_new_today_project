@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-04 23:10:52 KST",
-  "refreshed": [],
-  "slots_refreshed": [
-    "us"
+  "generated_at": "2026-12-04 23:15:43 KST",
+  "refreshed": [
+    "kr"
   ],
+  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -304,7 +304,7 @@ window.NOTEFOLIO_BRIEFING = {
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 12. 4. 6:01PM",
+      "label": "한국 증시 요약 2026. 12. 4. 11:15PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -325,8 +325,8 @@ window.NOTEFOLIO_BRIEFING = {
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - 삼전닉스 ETF, 해외서 쏟아지지만…",
-          "body": "-6.28% 내린 <b>1,253,000원</b> 마감. 삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검' · '고부가 SSD·LTA 방패' 장착한 삼성·SK 낸드 쾌속 질주…내년도 독…",
+          "title": "SK하이닉스 - SK하이닉스, 뉴욕주 450억달러 낸…",
+          "body": "-6.28% 내린 <b>1,253,000원</b> 마감. SK하이닉스, 뉴욕주 450억달러 낸드 공장 계획 철회… 中 다롄 장비 반입 협상도 난항 · 로이터 “SK하이닉스, 뉴욕주 450억달러 낸드…",
           "pct": -6.28,
           "price": 1253000.0,
           "prev_close": 1337000.0,
@@ -377,33 +377,33 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
-              "original": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
-              "source": "매일경제 마켓",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oYXVjSmRLRHdFNTJVSjRlTkVxcFRFTHNxbFBEOXZDdHM2eTNwZk5zaEJOZy04SXJLRmFXNU1lSm1ROF91cDRYelpZQ09jNDZIa3c?oc=5",
-              "published": "2026-12-04T17:39:45+09:00"
+              "title": "SK하이닉스, 뉴욕주 450억달러 낸드 공장 계획 철회… 中 다롄 장비 반입 협상도 난항",
+              "original": "SK하이닉스, 뉴욕주 450억달러 낸드 공장 계획 철회… 中 다롄 장비 반입 협상도 난항",
+              "source": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcG56bnF0cUxIOUM0VEVfUWI3cHNTNnNBTzhpTkhwVkxNNHpCbGgxRWVlMFpndHlIOXQ0cDIzSnJuMzcza0xidmgtSXlZblRISGlXRUlpN091WUVJR3FDWExtRG9PMEJFZDhMaVREbUhZX1NQMmROOWsyak44UG1FNG1tdGYwSThu?oc=5",
+              "published": "2026-12-04T23:07:00+09:00"
             },
             {
-              "title": "'고부가 SSD·LTA 방패' 장착한 삼성·SK 낸드 쾌속 질주…내년도 독주체제",
-              "original": "'고부가 SSD·LTA 방패' 장착한 삼성·SK 낸드 쾌속 질주…내년도 독주체제",
-              "source": "파이낸셜포스트",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mZExuakp5QzFNek9CT3lvcW5zOWg3TnZqQV82QjJ0cUp2RHFjdVh2dmJBOUs1WEtUNnJtRkZLQVd5aVlpQnJtWEVrS2pvZFRtZXc1SDIzRmdSUEtvQS04YUE1ZDdwOVg0ako0ZDFxT1NJM2xB?oc=5",
-              "published": "2026-12-04T17:30:09+09:00"
+              "title": "로이터 “SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
+              "original": "로이터 “SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
+              "source": "경향신문",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03Z3Z0OWtrbkFYNVVCVjhsSEc3em9pQndzNmk3TE1ENm0tLU9uUmFianZCaDNlN0F6bExWZ0dObjk3a2xqQXhQSW5BbXVMNzBoU2R2NnVEbjVTd2RFVmI40gFfQVVfeXFMTTdndnQ5a2tuQVg1VUJWOGxIRzd6b2lCd3M2aTdMTUQ2bS0tT25SYWJqdkJoM2U3QXpsTFZnR05uOTdrbGpBeFBJbkFtdUw3MGhTZHY2dURuNVN3ZEVWYjg?oc=5",
+              "published": "2026-12-04T23:05:00+09:00"
             },
             {
-              "title": "삼성전자·SK하이닉스, 장 초반 급등 뒤 6%대 급락",
-              "original": "삼성전자·SK하이닉스, 장 초반 급등 뒤 6%대 급락",
-              "source": "شبكة تواصل الإخبارية",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IWl9tZzU5Wld1dF8zMXg5YWE5RDNQLUJiX3pIX2pEMHZ5eVNNWVNUSUc0cktJUkpGVlRPY2ZqWGhVemtZNnpLUlAxVkxFdkl6VFgw?oc=5",
-              "published": "2026-12-04T17:29:11+09:00"
+              "title": "로이터 \"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
+              "original": "로이터 \"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
+              "source": "연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRUpDOFBlN1JvLUdVaXVNWWxFUkpNNW1uaDZTLXM5Y1BWekd6Y0k3RWFjLTgwc3VHS21wVE1xbWo3em1GUVFkX3gtV0NMaXVOTEczdGhFX3RUcEc5WC1GdzlmUnlYeTQ?oc=5",
+              "published": "2026-12-04T23:00:00+09:00"
             }
           ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 삼전닉스 ETF, 해외서 쏟아지지만 ……",
-          "body": "-6.07% 내린 <b>188,800원</b> 마감. 삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검' · 엔씨디지텍, 삼성 AI 구독 온라인 운영...12월 신규 고객 상품권 행사…",
+          "title": "삼성전자 - 삼전닉스 부사장, 무역의 날 '금탑산…",
+          "body": "-6.07% 내린 <b>188,800원</b> 마감. 삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈 · SK텔레콤, 삼성전자와 연말 갤럭시 체험 이벤트 진행 · [포토] 삼성전자, ‘AGF 20…",
           "pct": -6.07,
           "price": 188800.0,
           "prev_close": 201000.0,
@@ -422,8 +422,8 @@ window.NOTEFOLIO_BRIEFING = {
             },
             {
               "time": "10:30AM",
-              "price": 209500.0,
-              "pct": 4.23,
+              "price": 209250.0,
+              "pct": 4.1,
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
@@ -454,33 +454,33 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
-              "original": "삼전닉스 ETF, 해외서 쏟아지지만 … 韓 증시엔 '양날의 검'",
-              "source": "매일경제 마켓",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oYXVjSmRLRHdFNTJVSjRlTkVxcFRFTHNxbFBEOXZDdHM2eTNwZk5zaEJOZy04SXJLRmFXNU1lSm1ROF91cDRYelpZQ09jNDZIa3c?oc=5",
-              "published": "2026-12-04T17:39:45+09:00"
+              "title": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
+              "original": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
+              "source": "디일렉",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBneWgzUHJ4OHNnU3FvS01EWFRGd3pwSk1uX1FyTkFGWGlOYlR0UlZoMkRlSVR5RFVJSTA4bV9LajJOUk5Ydmx0QVRNcDVJdWpCWXdPNHBuUm1BWUpldlZKa0lPcUVWUQ?oc=5",
+              "published": "2026-12-04T22:31:49+09:00"
             },
             {
-              "title": "엔씨디지텍, 삼성 AI 구독 온라인 운영...12월 신규 고객 상품권 행사",
-              "original": "엔씨디지텍, 삼성 AI 구독 온라인 운영...12월 신규 고객 상품권 행사",
-              "source": "전자신문",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5haUhweXRMaVhPOVNGQVZrVUZVNzdMSWpCTG9QSk8wbUVKcUZjaWg0UHNSTXNnWGJ1ZUE2dS1oSmNuTGFhNVZrMkpWV0xnUQ?oc=5",
-              "published": "2026-12-04T17:30:00+09:00"
+              "title": "SK텔레콤, 삼성전자와 연말 갤럭시 체험 이벤트 진행",
+              "original": "SK텔레콤, 삼성전자와 연말 갤럭시 체험 이벤트 진행",
+              "source": "더글로벌기빙뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JRXVNZVgwUVFfOEhSc19lTkU4bjJNbGtDdU93Y0E3OFZyeFNRelM5YkF1bVR5ci1kNnFvX0tXb1llaTRKeUFmWDhvbUUwNEV6bnR3bg?oc=5",
+              "published": "2026-12-04T22:23:00+09:00"
             },
             {
-              "title": "삼성전자, 웨어러블 사업 고전…“‘갤럭시핏4’로 반격 나선다”",
-              "original": "삼성전자, 웨어러블 사업 고전…“‘갤럭시핏4’로 반격 나선다”",
-              "source": "CEO스코어데일리",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UcU0wUl9GbV9RS2lHcXoyWmtQWVp5UXhvZVFQVUNaZk5hSDhOb2Mxano5T2VrNzBZVnlQYVlGOEpSUE1aeEhnX0JwSWJRaERwZktacDB4eEczVE91dGJDNUx4cVplTTAt?oc=5",
-              "published": "2026-12-04T17:25:13+09:00"
+              "title": "[포토] 삼성전자, ‘AGF 2026’ 참가···갤럭시 스토어 리프레시존 운영",
+              "original": "[포토] 삼성전자, ‘AGF 2026’ 참가···갤럭시 스토어 리프레시존 운영",
+              "source": "이뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NllIY202QXpvUWoxY3JVa1VnRTE3SHRPNTZsbXBiODk2T3RnaXVRZTNWRWJqVWNNaS1ibFF5ZnhpaGU0ZWhQWVBTVjZvY1ZTWEhXeUptMXNNMFNQOUpheVBaTnpBVjJvVzEzRGxvcWnSAXRBVV95cUxON0cwWHNKaFEtMy1pdGNYejVJZ3c0eldnWlZadS0wemh1a2NlQU1yUkw4eXloZEhtR3pNNkVoMk9kV1c5MVZvNHdwaHk0c2JWTTAySVMzV3Y1S01fYWhKblpLanFkQV83RGthLVczbmRwdWU2Tw?oc=5",
+              "published": "2026-12-04T20:06:00+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 전일 대비 -3.99%",
-          "body": "-3.99% 내린 <b>721,000원</b> 마감. 오늘 새로 올라온 뉴스는 없습니다.",
+          "title": "한화에어로스페이스 - 美 하이마스 대신 韓 천무…",
+          "body": "-3.99% 내린 <b>721,000원</b> 마감. 美 하이마스 대신 韓 천무 택하더니…노르웨이, 무기만 산 게 아니었다 [밀리터리+] · 내년 국방예산 72조6000억…AI·드론에 집중 투자…",
           "pct": -3.99,
           "price": 721000.0,
           "prev_close": 751000.0,
@@ -529,13 +529,35 @@ window.NOTEFOLIO_BRIEFING = {
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "美 하이마스 대신 韓 천무 택하더니…노르웨이, 무기만 산 게 아니었다 [밀리터리+]",
+              "original": "美 하이마스 대신 韓 천무 택하더니…노르웨이, 무기만 산 게 아니었다 [밀리터리+]",
+              "source": "서울신문",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbmNRT1RxeXZua2JxZDZSUC1kczAtRGxMY0swZ2pCWndjMHFpM096ckxLYXVpajluT1U3UThCQjRaQUppMDhEWG9rWnphcEx3OFBjVmpDN3l0Zw?oc=5",
+              "published": "2026-12-04T20:37:40+09:00"
+            },
+            {
+              "title": "내년 국방예산 72조6000억…AI·드론에 집중 투자…한화·LIG·KAI 수혜 기대 : 경제",
+              "original": "내년 국방예산 72조6000억…AI·드론에 집중 투자…한화·LIG·KAI 수혜 기대 : 경제",
+              "source": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Pd3diQmQyamtSV0c1VERrdmU1TVVhaEx2Yzl3eEdrbUtPTWN3dGJPTExQOVEyX1VVTlVpUS1jTDVEUUkzRkZUampaTQ?oc=5",
+              "published": "2026-12-04T17:51:00+09:00"
+            },
+            {
+              "title": "정진완 우리은행장, K방산 수출 온기 협력사까지 전한다",
+              "original": "정진완 우리은행장, K방산 수출 온기 협력사까지 전한다",
+              "source": "인사이트코리아",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yOHFxSmcxeWZKdmJkcjhmQ0lSUFEtb3RseVZWc3AwU21IQW8wRlpWZGd1dmxRamhXRlR3c0tMcGR2MXJkT0psLVR6bkp4NmZtQncwZHBoWDctTVdQblQ2Ty00aVpPOG5qeng3OEk0akEzTENsbEFv0gF3QVVfeXFMTzI4cXFKZzF5Zkp2YmRyOGZDSVJQUS1vdGx5VlZzcDBTbUhBbzBGWlZkZ3V2bFFqaFdGVHdzS0xwZHYxcmRPSmwtVHpuSng2Zm1CdzBkcGhYNy1NV1BuVDZPLTRpWk84bmp6eDc4STRqQTNMQ2xsQW8?oc=5",
+              "published": "2026-12-04T16:47:59+09:00"
+            }
+          ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - LG그룹 승진 132명으로 35% 확대…CEO…",
-          "body": "-7.01% 내린 <b>152,500원</b> 마감. LG그룹 승진 132명으로 35% 확대…CEO 유임 속 R&D 강화 · 한성대, LG전자와 피지컬 AI 핵심기술 개발…로봇 데이터팩토리 연구 참여…",
+          "title": "LG전자 - 수장은 그대로, 미래사업 인재는 전진…",
+          "body": "-7.01% 내린 <b>152,500원</b> 마감. 수장은 그대로, 미래사업 인재는 전진 배치…삼성·SK·LG 인사 키워드 · LG전자, 전장 사업 기술동맹 확대하며 투자 전략 전환 · 공장…",
           "pct": -7.01,
           "price": 152500.0,
           "prev_close": 164000.0,
@@ -586,33 +608,33 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "LG그룹 승진 132명으로 35% 확대…CEO 유임 속 R&D 강화",
-              "original": "LG그룹 승진 132명으로 35% 확대…CEO 유임 속 R&D 강화",
-              "source": "شبكة تواصل الإخبارية",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52NE5wNUk5WTk4MWxaLV9UVlltRG1WdjNMMzV5R2JrTXJSSklSbmU5c09randURFpzWWhpbUgyNDhoTEkyenFIOTBVRWZLcVRibWVz?oc=5",
-              "published": "2026-12-04T17:57:04+09:00"
+              "title": "수장은 그대로, 미래사업 인재는 전진 배치…삼성·SK·LG 인사 키워드",
+              "original": "수장은 그대로, 미래사업 인재는 전진 배치…삼성·SK·LG 인사 키워드",
+              "source": "쿠키뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83dXBBTHJTYktHNUV2MHpIYnItSkYxbVJEVVpSaXd2RkpsMmRZQlBqZjBWU2dNYXhKbzFCNHhjRVlRNFRFOUt4WmVRVlVud3NCaVZjMFdLc3hla1IyWTUxY3FNYw?oc=5",
+              "published": "2026-12-04T18:27:22+09:00"
             },
             {
-              "title": "한성대, LG전자와 피지컬 AI 핵심기술 개발…로봇 데이터팩토리 연구 참여",
-              "original": "한성대, LG전자와 피지컬 AI 핵심기술 개발…로봇 데이터팩토리 연구 참여",
-              "source": "교수신문",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Y3pfbVdvNnpXMFdLcTViQ21vWlhSZmdMU1ItSk1ycG14NFQ1SW1DYXBndnFMLWZucFFTTExoV2JrOUFEUmpHTkZ3SFJzQ1M4VXVHYzJQM2JoNmJ1TU1lYVhkbXBqOXM?oc=5",
-              "published": "2026-12-04T17:42:36+09:00"
+              "title": "LG전자, 전장 사업 기술동맹 확대하며 투자 전략 전환",
+              "original": "LG전자, 전장 사업 기술동맹 확대하며 투자 전략 전환",
+              "source": "Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2QyWFVmY3NLTDlXLXdfUlpHaWlDXzFSaW5rRklNekdzMzEtWXRScXhQV3BzTTNSNkc5N2Q5SEVheTY5bVZ0UGptTk9NWlJUQVZPMG14TlpGUThlaEdybUgwS3VvbUVmMUZrcXpBLURMNUE0SEV0VlA3czVUeGltT3h2M0V5b3J6eTAwQTlRRDlVZ3lSR1otREtnOWV5TEE?oc=5",
+              "published": "2026-12-04T18:08:35+09:00"
             },
             {
-              "title": "OLED 고집하던 LG전자, 미니 LED로 눈 돌린 이유",
-              "original": "OLED 고집하던 LG전자, 미니 LED로 눈 돌린 이유",
-              "source": "MTN 머니투데이방송",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sLXV4VnUxd05jd2lhWlY4a3ZYdjRhclIyU3FZWWh1R1l5VmNReVZta3ZOd0dzN0NTajRmNVRSSnE2aFYtWnBXVHBGYVJQRGJVR1YwZGhUMlJfME0zU3hN?oc=5",
-              "published": "2026-12-04T17:37:07+09:00"
+              "title": "공장 증설보다 기술동맹…LG ‘미래차 솔루션’ 새판 짠다",
+              "original": "공장 증설보다 기술동맹…LG ‘미래차 솔루션’ 새판 짠다",
+              "source": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvbFFUcXJFVzBtbC00NVRKT0NCc2Z5RDFlU2wzQjlFal8tdUZEeGMtcm9DNkN4OHdXM05ENXdQalBnbFpiVWZvdUxvVUVFV1dkSmfSAVNBVV95cUxPdWUzdmIzdmQtTWo3U0sxd0dLUldITFRtUEtrcC1rRVl4U1U5b0gzU0QwMnhuMFB0ejlQbFl2X1ZyeGROd29tV3hCTjFFdVRzOEh0QQ?oc=5",
+              "published": "2026-12-04T18:03:56+09:00"
             }
           ]
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - [기자수첩] 현대차는 인테리어 회사가…",
-          "body": "-3.75% 내린 <b>269,500원</b> 마감. [기자수첩] 현대차는 인테리어 회사가 아니다 : 네이버 블로그 · 정의선 “차값 낮출 것…세액공제 혜택 소비자에게” · [단독]현대차 자…",
+          "title": "현대차 - 현대차그룹 모셔널, 美 라스베이거스서…",
+          "body": "-3.75% 내린 <b>269,500원</b> 마감. 현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시… : 네이버 블로그 · [단독] 현대차그룹, 美 조지아주(州)…",
           "pct": -3.75,
           "price": 269500.0,
           "prev_close": 280000.0,
@@ -663,31 +685,31 @@ window.NOTEFOLIO_BRIEFING = {
           "slot_total": 4,
           "news": [
             {
-              "title": "[기자수첩] 현대차는 인테리어 회사가 아니다 : 네이버 블로그",
-              "original": "[기자수첩] 현대차는 인테리어 회사가 아니다 : 네이버 블로그",
+              "title": "현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시… : 네이버 블로그",
+              "original": "현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시… : 네이버 블로그",
               "source": "Naver Blog",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVhOOVN1bG5SLU90cEZfdTdxUGpaRDh6SzZSa2xZNnpmeGVqX0VtcmhtLUF6cjdUNS1DZ3dtLWdrUkRjdWQ0NHBUb3YySnU3X1JlLWxESVU1MkdmS0I0RDM1dlN4OE92aDcwckMzR2ZYbmIxSjV2dXdtRXhxREpRRTl3NGJhY0dxdWlhY2F5aw?oc=5",
-              "published": "2026-12-04T17:58:31+09:00"
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGRlb3c5VkRsN2E3ZkpHcDdXRDJfc0hRWXQ2SHlUcUliaW5OMFpYOWM2cUM1UUtobG9INFk2cGlKUENwN1dpRnhfQ25HdGZfRG9pUkhEUXJsazB3MmZmTnFxREFzbzZtUTZoSDk4Z2Rwc2lDb1hHRUIxQlhPQjdZVnRLbkFTS29MY3FYME13YW1maGZka1BXaQ?oc=5",
+              "published": "2026-12-04T21:54:56+09:00"
             },
             {
-              "title": "정의선 “차값 낮출 것…세액공제 혜택 소비자에게”",
-              "original": "정의선 “차값 낮출 것…세액공제 혜택 소비자에게”",
-              "source": "한겨레",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSHVXelhtaFJTX04tZV9nM01BS3ZsZ19WQzA0N3RneUJpNzM1TmFzM29ib3NYcHR3em1oODR0Z0h3TGlHSWc1My1sVnk5MDdxZ2t0djQxMjcwd1BtTlN0VlZNd1A3Q2lrbmc?oc=5",
-              "published": "2026-12-04T17:53:24+09:00"
+              "title": "[단독] 현대차그룹, 美 조지아주(州)에 휴머노이드 로봇 ‘수직계열화 생산 벨트’ 만든다",
+              "original": "[단독] 현대차그룹, 美 조지아주(州)에 휴머노이드 로봇 ‘수직계열화 생산 벨트’ 만든다",
+              "source": "이코노미트리뷴",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc2ZwcE80dHRrY0xVN1NTYzVVeC1Mb0hlN0xPUi00Nng4RFRfTUpBS3Z0dEJYVkIyclN1b3ltN1UtbnFQSXAtN212R2pOS1lJMTMwY0hxY2lSQV9xQnZzVjBwdE56REpRMTU0RzkyUXltMkhzTUFV?oc=5",
+              "published": "2026-12-04T20:48:51+09:00"
             },
             {
-              "title": "[단독]현대차 자율주행 허가 지연…\"이달 중 통과 확신\"",
-              "original": "[단독]현대차 자율주행 허가 지연…\"이달 중 통과 확신\"",
-              "source": "MTN 머니투데이방송",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zeGtEazFsZGhPT05sZ2Vhc3RTMXdCYlVoQU02UjR1MTJaYXp3dE9ER0dKRm1hNklyVW1yT3c0S0Q0TnNibTF6bUJ6a0ZiUjBxRjNNRUI1VTNFV0JzNE9J?oc=5",
-              "published": "2026-12-04T17:39:06+09:00"
+              "title": "현대차·기아 급여 1억원대…정년 65세 입법에 인건비 부담",
+              "original": "현대차·기아 급여 1억원대…정년 65세 입법에 인건비 부담",
+              "source": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GOThRMl9WTkV2UWNGWWNZREJHbDJIZ29hUEM4RzE0Nm55cVF6MF9UN2g4MG8yMF96elhUQnBSemRZR0FZQ1g4aktFUXd5cmpEWlhzRFZKRHJFZXpXTW9aT0dGTHoxRk0?oc=5",
+              "published": "2026-12-04T20:35:22+09:00"
             }
           ]
         }
       ],
       "markdown": "briefings/2026-12-04-kr.md",
-      "refreshed_at": "2026-12-04 18:01:08 KST"
+      "refreshed_at": "2026-12-04 23:15:43 KST"
     }
   }
 };
