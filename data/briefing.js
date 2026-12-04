@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-04 07:01:02 KST",
-  "refreshed": [
-    "us"
+  "generated_at": "2026-12-04 09:20:46 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "kr"
   ],
-  "slots_refreshed": [],
   "default": "us",
   "markets": {
     "us": {
@@ -333,42 +333,12 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-03",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 1285500.0,
-              "pct": -0.43,
-              "prev_close": 1291000.0,
+              "time": "9:00AM",
+              "price": 1373000.0,
+              "pct": 2.69,
+              "prev_close": 1337000.0,
               "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "10:30AM",
-              "price": 1306000.0,
-              "pct": 1.16,
-              "prev_close": 1291000.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "1:00PM",
-              "price": 1343000.0,
-              "pct": 4.03,
-              "prev_close": 1291000.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "마감",
-              "price": 1337000.0,
-              "pct": 3.56,
-              "prev_close": 1291000.0,
-              "is_close": true,
-              "date": "2026-12-03",
+              "date": "2026-12-04",
               "title": "",
               "text": ""
             }
@@ -388,42 +358,12 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-03",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 194950.0,
-              "pct": -0.28,
-              "prev_close": 195500.0,
+              "time": "9:00AM",
+              "price": 204500.0,
+              "pct": 1.74,
+              "prev_close": 201000.0,
               "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "10:30AM",
-              "price": 198100.0,
-              "pct": 1.33,
-              "prev_close": 195500.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "1:00PM",
-              "price": 200750.0,
-              "pct": 2.69,
-              "prev_close": 195500.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "마감",
-              "price": 201000.0,
-              "pct": 2.81,
-              "prev_close": 195500.0,
-              "is_close": true,
-              "date": "2026-12-03",
+              "date": "2026-12-04",
               "title": "",
               "text": ""
             }
@@ -465,42 +405,12 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-03",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 730500.0,
-              "pct": 5.11,
-              "prev_close": 695000.0,
+              "time": "9:00AM",
+              "price": 765000.0,
+              "pct": 1.86,
+              "prev_close": 751000.0,
               "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "10:30AM",
-              "price": 732000.0,
-              "pct": 5.32,
-              "prev_close": 695000.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "1:00PM",
-              "price": 750000.0,
-              "pct": 7.91,
-              "prev_close": 695000.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "마감",
-              "price": 751000.0,
-              "pct": 8.06,
-              "prev_close": 695000.0,
-              "is_close": true,
-              "date": "2026-12-03",
+              "date": "2026-12-04",
               "title": "",
               "text": ""
             }
@@ -542,42 +452,12 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-03",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 153500.0,
-              "pct": 1.19,
-              "prev_close": 151700.0,
+              "time": "9:00AM",
+              "price": 162500.0,
+              "pct": -0.91,
+              "prev_close": 164000.0,
               "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "10:30AM",
-              "price": 158600.0,
-              "pct": 4.55,
-              "prev_close": 151700.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "1:00PM",
-              "price": 158500.0,
-              "pct": 4.48,
-              "prev_close": 151700.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "마감",
-              "price": 164000.0,
-              "pct": 8.11,
-              "prev_close": 151700.0,
-              "is_close": true,
-              "date": "2026-12-03",
+              "date": "2026-12-04",
               "title": "",
               "text": ""
             }
@@ -597,42 +477,12 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-03",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 273000.0,
-              "pct": -0.18,
-              "prev_close": 273500.0,
+              "time": "9:00AM",
+              "price": 295000.0,
+              "pct": 5.36,
+              "prev_close": 280000.0,
               "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "10:30AM",
-              "price": 277750.0,
-              "pct": 1.55,
-              "prev_close": 273500.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "1:00PM",
-              "price": 280000.0,
-              "pct": 2.38,
-              "prev_close": 273500.0,
-              "is_close": false,
-              "date": "2026-12-03",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "마감",
-              "price": 280000.0,
-              "pct": 2.38,
-              "prev_close": 273500.0,
-              "is_close": true,
-              "date": "2026-12-03",
+              "date": "2026-12-04",
               "title": "",
               "text": ""
             }
@@ -664,7 +514,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-03-kr.md",
-      "refreshed_at": "2026-12-03 18:01:02 KST"
+      "refreshed_at": "2026-12-03 18:01:02 KST",
+      "slots_refreshed_at": "2026-12-04 09:20:46 KST"
     }
   }
 };
