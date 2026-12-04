@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-04 18:01:08 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-04 23:10:52 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -210,8 +210,8 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 146.1199951171875,
-              "pct": -3.69,
+              "price": 147.7050018310547,
+              "pct": -2.65,
               "prev_close": 151.72000122070312,
               "is_close": false,
               "date": "2026-12-03",
@@ -299,7 +299,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-04-us.md",
-      "refreshed_at": "2026-12-04 07:01:02 KST"
+      "refreshed_at": "2026-12-04 07:01:02 KST",
+      "slots_refreshed_at": "2026-12-04 23:10:52 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",

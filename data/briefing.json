@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04 18:01:08 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-04 23:10:52 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -209,8 +209,8 @@
           "slots": [
             {
               "time": "11:30PM",
-              "price": 146.1199951171875,
-              "pct": -3.69,
+              "price": 147.7050018310547,
+              "pct": -2.65,
               "prev_close": 151.72000122070312,
               "is_close": false,
               "date": "2026-12-03",
@@ -298,7 +298,8 @@
         }
       ],
       "markdown": "briefings/2026-12-04-us.md",
-      "refreshed_at": "2026-12-04 07:01:02 KST"
+      "refreshed_at": "2026-12-04 07:01:02 KST",
+      "slots_refreshed_at": "2026-12-04 23:10:52 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
