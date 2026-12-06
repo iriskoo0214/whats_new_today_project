@@ -1,9 +1,9 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-06 02:04:02 KST",
+  "generated_at": "2026-12-06 12:52:17 KST",
   "refreshed": [],
   "slots_refreshed": [
-    "us"
+    "kr"
   ],
   "default": "us",
   "markets": {
@@ -355,7 +355,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-04",
               "title": "장 초반 강세 출발",
-              "text": "전일 미국발 투자 관련 소식이 없던 상태에서 매수세가 유입되며 상승 출발함"
+              "text": "개장과 함께 매수세가 유입되며 큰 폭의 상승으로 거래를 시작함"
             },
             {
               "time": "10:30AM",
@@ -365,7 +365,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-04",
               "title": "상승폭 확대",
-              "text": "장 초반 오름세가 오전 중반까지 이어지며 하루 중 가장 높은 수준까지 올라섬"
+              "text": "오전 중반까지 오름세가 이어지며 하루 중 가장 높은 수준까지 올라섬"
             },
             {
               "time": "1:00PM",
@@ -374,8 +374,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1337000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "낙폭 전환, 급락",
-              "text": "뉴욕주 대규모 낸드 공장 계획 철회 소식이 뒤늦게 반영되며 오전 상승분이 모두 반납되고 하락 전환함"
+              "title": "상승분 반납하며 급락",
+              "text": "코스피 단기 조정 경계감이 부각된 가운데 오전 상승폭을 모두 반납하고 하락 전환함"
             },
             {
               "time": "마감",
@@ -384,8 +384,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1337000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "낙폭 확대 마감",
-              "text": "공장 계획 철회와 중국 장비 반입 난항 소식이 겹치며 오후 들어 하락폭이 더 커진 채 마감함"
+              "title": "낙폭 확대로 마감",
+              "text": "중국 반도체 추격과 수급 엇갈림 보도 속 오후 들어 낙폭이 더 커지며 하루를 마감함"
             }
           ],
           "slot_total": 4,
@@ -431,18 +431,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "장 초반 강세 출발",
-              "text": "특별한 악재 없이 매수세가 유입되며 상승 흐름으로 장을 시작함"
+              "title": "장 초반 상승 출발",
+              "text": "개장 직후 매수세가 붙으며 완만한 오름세로 하루를 시작함"
             },
             {
               "time": "10:30AM",
-              "price": 209250.0,
-              "pct": 4.1,
+              "price": 209500.0,
+              "pct": 4.23,
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "상승폭 확대",
-              "text": "장 초반 오름세가 오전 중반까지 유지되며 하루 중 고점 부근까지 올라섬"
+              "title": "오전 중 상승폭 확대",
+              "text": "오전 중반까지 상승 흐름이 이어지며 하루 중 고점 부근까지 올라섬"
             },
             {
               "time": "1:00PM",
@@ -451,8 +451,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 201000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "낙폭 전환, 급락",
-              "text": "오전 상승분을 모두 반납하고 하락 전환하며 오후 들어 낙폭이 크게 벌어짐"
+              "title": "오후 들어 급반전",
+              "text": "노노 갈등 관련 보도가 나온 이후 상승분을 모두 반납하고 하락세로 돌아섬"
             },
             {
               "time": "마감",
@@ -461,8 +461,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 201000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "낙폭 확대 마감",
-              "text": "오후 내내 하락세가 이어지며 장중 저점 부근에서 하루를 마감, 목표주가 유지 보도가 뒤따름"
+              "title": "낙폭 키우며 약세 지속",
+              "text": "데이터센터 냉각 기업 인수 소식에도 매수세가 붙지 못하고 낙폭이 하루 중 가장 커짐"
             }
           ],
           "slot_total": 4,
@@ -509,7 +509,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-04",
               "title": "장 초반 소폭 강세",
-              "text": "노르웨이 천무 수출 관련 기대감이 남아있는 가운데 장 초반 소폭 오름세로 출발함"
+              "text": "개장 직후 완만한 상승으로 출발했으나 상승폭은 크지 않았음"
             },
             {
               "time": "10:30AM",
@@ -518,8 +518,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 751000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "상승분 반납, 하락 전환",
-              "text": "장 초반 올랐던 흐름이 오전 중반 꺾이며 보합권 아래로 내려앉음"
+              "title": "상승분 반납하며 하락 전환",
+              "text": "오전 중반 들어 상승분을 반납하며 약보합권으로 내려앉음"
             },
             {
               "time": "1:00PM",
@@ -529,7 +529,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-04",
               "title": "낙폭 점차 확대",
-              "text": "LAH 엔진 차질과 예산 삭감 소식이 부담으로 작용하며 오후 들어 하락폭이 계속 커짐"
+              "text": "여성이사 관련 기획기사가 나온 이후에도 반등하지 못하고 하락폭이 서서히 커짐"
             },
             {
               "time": "마감",
@@ -538,8 +538,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 751000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "낙폭 확대 마감",
-              "text": "국방예산 수혜 기대에도 불구하고 오후 내내 매도세가 이어지며 하루 중 가장 큰 낙폭으로 마감함"
+              "title": "하락폭 키우며 유지",
+              "text": "수주잔고 감소 보도가 전해진 가운데 낙폭을 더 키우며 하루 중 가장 낮은 수준을 유지 중"
             }
           ],
           "slot_total": 4,
@@ -585,8 +585,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 164000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "장 초반 약세 출발",
-              "text": "특별한 호재 반영 없이 소폭 하락세로 장을 시작함"
+              "title": "장 초반 약보합 출발",
+              "text": "개장 직후부터 매수세가 약해 소폭 하락한 채 거래를 시작함"
             },
             {
               "time": "10:30AM",
@@ -595,8 +595,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 164000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "약세 지속",
-              "text": "전장 사업 기술동맹 확대 소식에도 불구하고 하락폭이 장 초반과 비슷한 수준으로 유지됨"
+              "title": "약세 흐름 지속",
+              "text": "오전 중반까지 큰 변화 없이 비슷한 수준의 하락세가 이어짐"
             },
             {
               "time": "1:00PM",
@@ -606,7 +606,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-04",
               "title": "낙폭 크게 확대",
-              "text": "오전까지의 완만한 약세가 오후 들어 가파르게 커지며 하루 중 가장 낮은 수준까지 밀림"
+              "text": "휴머노이드 공개 소식이 전해진 이후에도 반등하지 못하고 낙폭이 급격히 커짐"
             },
             {
               "time": "마감",
@@ -615,8 +615,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 164000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "낙폭 확대 마감",
-              "text": "미래차 솔루션 전환 소식에도 매수세가 붙지 않으며 장 막판까지 낙폭이 더 커진 채 마감함"
+              "title": "하락폭 더 커지며 유지",
+              "text": "오후 들어서도 매수세가 살아나지 못하며 하루 중 가장 큰 낙폭을 유지 중"
             }
           ],
           "slot_total": 4,
@@ -663,7 +663,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-04",
               "title": "장 초반 강세 출발",
-              "text": "로보택시 상용 서비스 개시 소식 등 긍정적 뉴스 흐름 속에 상승 출발함"
+              "text": "개장과 함께 매수세가 유입되며 상승한 채로 거래를 시작함"
             },
             {
               "time": "10:30AM",
@@ -672,8 +672,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 280000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "상승폭 소폭 축소",
-              "text": "장 초반 오름세가 오전 중반까지 이어졌으나 상승폭은 다소 줄어듦"
+              "title": "상승폭 소폭 둔화",
+              "text": "오전 중반 들어 상승폭이 다소 줄어들며 숨 고르기 양상을 보임"
             },
             {
               "time": "1:00PM",
@@ -682,8 +682,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 280000.0,
               "is_close": false,
               "date": "2026-12-04",
-              "title": "상승분 반납, 하락 전환",
-              "text": "오전까지의 상승분을 모두 반납하고 오후 들어 하락 전환하며 약세로 돌아섬"
+              "title": "상승분 반납하고 하락 전환",
+              "text": "리콜 소식이 전해진 이후 오전 상승분을 모두 반납하고 하락세로 돌아섬"
             },
             {
               "time": "마감",
@@ -692,8 +692,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 280000.0,
               "is_close": true,
               "date": "2026-12-04",
-              "title": "낙폭 확대 마감",
-              "text": "휴머노이드 생산 투자 소식에도 매수세가 이어지지 못하며 하락폭이 커진 채 마감함"
+              "title": "낙폭 확대로 유지",
+              "text": "오후 들어서도 매수세가 회복되지 못하며 하락폭이 더 커진 채로 유지 중"
             }
           ],
           "slot_total": 4,
@@ -723,7 +723,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-04-kr.md",
-      "refreshed_at": "2026-12-04 23:20:44 KST"
+      "refreshed_at": "2026-12-04 23:20:44 KST",
+      "slots_refreshed_at": "2026-12-06 12:52:17 KST"
     }
   }
 };
