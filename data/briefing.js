@@ -1,15 +1,15 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-08 00:02:20 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-08 07:00:58 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 12. 5. 7:01AM",
+      "label": "미국 증시 요약 2026. 12. 8. 7:00AM",
       "chips": [
         "전체",
         "IBM",
@@ -22,27 +22,27 @@ window.NOTEFOLIO_BRIEFING = {
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 0종목 상승, 5종목 하락 — IBM이 -1.48%로 낙폭이 가장 작았고 아이온큐가 -10.54%로 가장 부진했습니다.",
-      "market_headline": "엔비디아發 AI 회의론에 나스닥 2.4% 급락",
+      "headline": "해외 5종목 중 2종목 상승, 3종목 하락 — 마이크로소프트가 +1.90%로 가장 많이 올랐고 엔비디아가 -5.72%로 가장 부진했습니다.",
+      "market_headline": "엔비디아·테슬라 동반 급락에 뉴욕증시 이틀째 하락",
       "market_card": {
-        "title": "3대 지수 동반 하락 마감...나스닥 2.4% 급락세",
+        "title": "3대 지수 동반 하락 마감...나스닥 1.49% 내리며 이틀 연속 약세",
         "bullets": [
-          "엔비디아 7.8% 폭락에 반도체주 패닉",
-          "美 고용 쇼크에 국채금리·달러 동반 하락",
-          "엔비디아 공시 지연·오픈AI 매출 부진 겹악재"
+          "반도체주 4% 급락·테슬라 11%대 폭락",
+          "달러 21개월래 최고치 찍고 숨고르기",
+          "연준 0.25%p 인상 유력...내년 점도표 주목"
         ]
       },
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - 양자내성암호 기회 주목, 목표가 유지",
-          "body": "IBM은 Evercore ISI가 양자내성암호 전환을 기회로 보고 목표주가 275달러를 유지했음에도 -1.48% 내린 <b>270.61달러</b> 마감. NSA의 양자내성암호 전환 가속 지지와 연분수 신경망 코드 공개 등 기술 행보가 이어졌지만 주가 흐름에는 반영되지 못한 모습이다.",
-          "pct": -1.48,
-          "price": 270.6099853515625,
-          "prev_close": 274.6700134277344,
+          "title": "IBM - BoA 목표가 300달러 상향",
+          "body": "IBM은 뱅크오브아메리카가 목표주가를 300달러로 상향했음에도 -0.93% 내린 <b>268.08달러</b> 마감. 2027년 AI 토큰 지출이 49% 증가할 것이라는 전망과 양자컴퓨터가 암호를 해독하는 'Q-day'가 2035년 올 것이라는 경고가 함께 제시되며 투자자들의 관심이 엇갈린 모습이다.",
+          "pct": -0.93,
+          "price": 268.0799865722656,
+          "prev_close": 270.6099853515625,
           "currency": "USD",
-          "as_of": "2026-12-04",
+          "as_of": "2026-12-07",
           "slots": [
             {
               "time": "11:30PM",
@@ -51,45 +51,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.6099853515625,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "양자주 수혜 부각",
-              "text": "양자 컴퓨팅 관련주로 재조명받으며 상승세를 이어가는 중, 주요 비교 기사들이 연이어 등장함"
+              "title": "목표가 상향에 강세",
+              "text": "뱅크오브아메리카가 목표주가를 300달러로 올리며 매수세가 유입돼 큰 폭 상승 흐름을 탔다"
+            },
+            {
+              "time": "마감",
+              "price": 268.0799865722656,
+              "pct": -0.93,
+              "prev_close": 270.6099853515625,
+              "is_close": true,
+              "date": "2026-12-07",
+              "title": "상승폭 일부 반납",
+              "text": "장중 강세를 이어가지 못하고 오후 들어 상승분을 상당 부분 반납하며 하락 전환 마감"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "아이비엠($IBM), NSA 양자내성암호 전환 가속 지지",
-              "original": "아이비엠($IBM), NSA 양자내성암호 전환 가속 지지",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85ZThpMy11UVl1Y3NIMUdZY0dfWEg4WTBhcENBWFVMc1hPU0w2YVAwd2g0YmM4UEtUS1Jud2lRaUtEbFp0aW84aFJtTUhvN2EyQW5N0gFYQVVfeXFMTklINl8yZmY2eHUyQWpUR19DOXE3YlFwTk8xbEM0cUt0MEhaQ0lyRHZyTV92SF9rVGhlcUdqX1hNVGNxQUJOczY5bjNSeWRRWEhNRkVackJ6SQ?oc=5",
-              "published": "2026-12-05T04:51:26+09:00"
+              "title": "2027년 AI 토큰 지출 49% 증가 전망: IBM",
+              "original": "AI token spending to rise 49% in 2027: IBM",
+              "source": "CFO Dive",
+              "url": "https://www.cfodive.com/news/ai-token-spending-rise-49percent-2027-ibm/876607/",
+              "published": "2026-12-08T05:20:16+09:00"
             },
             {
-              "title": "IBM, 연분수 신경망 코드 공개…생성형 모델 예제 담아",
-              "original": "IBM, 연분수 신경망 코드 공개…생성형 모델 예제 담아",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wUkkwQ1BvWG1melEtNHVaaEhRc2xQWnZqdk0zdUM5Ull1Mi1YQnpibzQzWm5YZ2hsdlduWlVnd0F0dGdLQWxjek80UkxRNy1F0gFWQVVfeXFMTzRHU1ZwV29KdXhvbVVCVlhzVFVKMUx4QlhSd3RzOXM1NlJKSmQ3Q2h1YnE0aWpPdUtQNTNuVDRQaHZMMEM3Sk5hSG1QaGdfYkhZRU5tckE?oc=5",
-              "published": "2026-12-05T04:36:51+09:00"
+              "title": "IBM의 경고 “양자컴이 암호 푸는 Q-day, 2035년 온다”",
+              "original": "IBM의 경고 “양자컴이 암호 푸는 Q-day, 2035년 온다”",
+              "source": "미주중앙일보",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QaEFFbFR1NVZRbVIyRy1lTWd0d09EWWI1WjgtamhaeEQ3dndJbVNOT2o1eTFhc1RsSldxLTNnLVVaemRmZUQwT29WcUpoR2NvNjhPYTZJRldTcjZhcWV3YklR?oc=5",
+              "published": "2026-12-08T05:00:00+09:00"
             },
             {
-              "title": "IBM 목표주가 275달러 유지…Evercore ISI, 양자내성암호 기회 주목",
-              "original": "IBM 목표주가 275달러 유지…Evercore ISI, 양자내성암호 기회 주목",
-              "source": "Investing.com 한국어",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1aFYyXzdEb3JiaHNxa3NWTnU4ZVRtVmN3YVJxQ1BwMUhGWVduYTNQd21nQU1MU09NVDFNMjNPSU9xNkZ2bElRTEdQc0pYbXZZWlBfa2RfNU44ZGpIekpmSGI5Y3A4RHBfc0RhYVkyXzJmZjZS?oc=5",
-              "published": "2026-12-05T04:06:00+09:00"
+              "title": "뱅크오브아메리카, 아이비엠($IBM) 목표주가 300달러로 상향",
+              "original": "뱅크오브아메리카, 아이비엠($IBM) 목표주가 300달러로 상향",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Yd0M4RU02RnNtb2E2Z2lqWU9NcEo5V05sMXRxTThKMG9BaXZPcVIxM1l6Y2plSG1lblBycmNkQzZDZ0QyRXJ2ZnhiLVlHSzlNZFJYbXR30gFbQVVfeXFMTUNmcFFYekZfczE1eGhWR284TE9NZUlRYmJMclVmREQwZi1UQmhKZ0pKRnZOTXpSOWZhb3dLNFVUVmY0Y2pyOGZMS2pHQVVMY3p3eUpKeUozMHVaTQ?oc=5",
+              "published": "2026-12-08T02:47:08+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 오픈AI 매출 목표 미달 우려",
-          "body": "마이크로소프트는 오픈AI 매출 목표 미달 우려가 부각되며 -3.66% 내린 <b>450.00달러</b> 마감. 2027년 클라우드 모멘텀이 이미 주가에 반영됐다는 분석도 나오며 투자심리가 위축된 모습이다.",
-          "pct": -3.66,
-          "price": 450.0,
-          "prev_close": 467.1099853515625,
+          "title": "마이크로소프트 - AI 컨소시엄 구성 참여",
+          "body": "마이크로소프트는 460달러 부근 저항에 막혀 하방 위험이 재부각됐다는 분석이 있었음에도 +1.90% 오른 <b>458.57달러</b> 마감. 엔비디아, 오픈AI와 함께 AI 에이전트 간 상호운용성 확보를 위한 컨소시엄을 구성했다는 소식이 투자심리를 뒷받침한 모습이다.",
+          "pct": 1.9,
+          "price": 458.57000732421875,
+          "prev_close": 450.0,
           "currency": "USD",
-          "as_of": "2026-12-04",
+          "as_of": "2026-12-07",
           "slots": [
             {
               "time": "11:30PM",
@@ -98,45 +108,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 450.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "하락 뒤 반등 시도",
-              "text": "주간 약세 흐름 속에서도 OpenAI 의존도 관련 전략 발언이 나오며 저가 매수세가 유입되는 모습"
+              "title": "저항선 부근 등락",
+              "text": "460달러 부근 저항이 부각되며 하방 위험이 거론됐지만 장중 변동 속에서도 강세 흐름 유지"
+            },
+            {
+              "time": "마감",
+              "price": 458.57000732421875,
+              "pct": 1.9,
+              "prev_close": 450.0,
+              "is_close": true,
+              "date": "2026-12-07",
+              "title": "상승폭 확대 마감",
+              "text": "저항 부담 언급에도 매수세가 꾸준히 유입되며 장 후반 들어 상승폭을 더 키우는 모습"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "마이크로소프트(MSFT), 2027년 클라우드 모멘텀 이미 주가에 반영된 듯",
-              "original": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
-              "source": "TipRanks",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html",
-              "published": "2026-12-05T06:16:00+09:00"
+              "title": "엔비디아, 오픈AI, 마이크로소프트, AI 에이전트 간 상호운용성 확보를 위한 컨소시엄 구성",
+              "original": "엔비디아, 오픈AI, 마이크로소프트, AI 에이전트 간 상호운용성 확보를 위한 컨소시엄 구성",
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xaTYwQ0lTS1RtUnJVWkNGUzVXQnZzbkliVFhLLVo0QzBydlZSRlZOaXRTSU5ZQVVTcmJPQnA2OWFEc0FLMU84RmxTcXR3THJET19kNnBpdkR6cUNiZFdId2RpVThELTBIS0k1TDl3Wi1IejR0dkRvdQ?oc=5",
+              "published": "2026-12-08T03:39:46+09:00"
             },
             {
-              "title": "[美특징주]마이크로소프트, 오픈AI 매출 목표 미달 우려에 주가 4%↓",
-              "original": "[美특징주]마이크로소프트, 오픈AI 매출 목표 미달 우려에 주가 4%↓",
-              "source": "이데일리",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNW13bGJ5Wm1nXzVhMnFxUm9MNHBNZXdPbmxFQkxjQlp2UWZCUkVkUmVVNm9idUFxME05S09jN2V5dW1INmZPaHhwWUVRX2FCNXRmNnFoQXdhZ01URkFLd1RkaW81N0gxSnBuN2w3dUxfTWJLeUUxVFY5M3hQUlhkNg?oc=5",
-              "published": "2026-12-05T03:59:51+09:00"
+              "title": "Microsoft는 ARTEX 에이전트를 GitHub 시크릿에서 Key Vault까지 5분 만에 추적했습니다",
+              "original": "Microsoft는 ARTEX 에이전트를 GitHub 시크릿에서 Key Vault까지 5분 만에 추적했습니다",
+              "source": "OrcaRouter",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzl5OGRta3VOS1FELTJUX2NDYk1OLWZFNmJmbG1MbjJEenNhTWxNMHBGQ0ctOC1VVFRscXJBZU1za0ZacVhNNnhOT2RHaEJUTFhKSkt0VURDOEtfQzhXZElvYlAwazdJN3JzY2NISXZNd2o3M2h4X01ZSkQ3WVd1OTJHOG9oZVZSeGZDNnYyd1F6ZFk?oc=5",
+              "published": "2026-12-08T02:23:34+09:00"
             },
             {
-              "title": "Microsoft Corp (MSFT) 주식 움직였습니다 하락 3.08%에 12월4일: 변동을 뒷받침하는 사실",
-              "original": "Microsoft Corp (MSFT) 주식 움직였습니다 하락 3.08%에 12월4일: 변동을 뒷받침하는 사실",
-              "source": "TradingKey",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2owM2xSQ2FPRVZsQ2VoRXNCQVdKSXVMZDg2dTRiXzJDcHJHRW1kRHBTajR2YzJMQVZYOFFEelhtRWZpQUNveXh1aFMyS0J5Zi13aGZRcVE2X0RyYVczM2FOcXhVZHRwaURNRmpfY0w5N0w1REZpZnNxa2FCclBaQkhPUU1GVk1kYU40UTZKZw?oc=5",
-              "published": "2026-12-05T01:17:40+09:00"
+              "title": "마이크로소프트, 460달러 부근 저항에 막혀 하방 위험 재부각",
+              "original": "마이크로소프트, 460달러 부근 저항에 막혀 하방 위험 재부각",
+              "source": "Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYW1MRWpQa0xwS1dQN3l2d01nTkVsVWRKTFoyQi10c2tPRlBwd0ZGbDdiZ3MzVlc4Y0F2cmxpR3Q5bTBwYVptamVGT255MDdWcUlOVmluam85YTAtcWhJVHhzMk01VHNObGt0aEdzWjVhNkdjV241RWJKZC1JQjdBWWtFek9icHZaZTVKWWRMeTBPUQ?oc=5",
+              "published": "2026-12-08T01:43:44+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - 가상자산주 추락 속 큰 폭 하락",
-          "body": "아이온큐는 가상자산주들이 추락하는 흐름 속에 -10.54% 내린 <b>30.99달러</b> 마감. 전날 20% 급등했다는 보도와 대비되는 변동성 속에서도 장기 보유 관점의 매수 의견이 꾸준히 제기되는 모습이다.",
-          "pct": -10.54,
-          "price": 30.989999771118164,
-          "prev_close": 34.63999938964844,
+          "title": "아이온큐 - 영국 수주 소식에 매수세",
+          "body": "아이온큐는 영국 정부 양자컴퓨터 사업 수주 소식에 매수세가 유입되며 +0.71% 오른 <b>31.21달러</b> 마감. 유타주에서 노치컴퓨트와 1억 달러 이상 규모의 양자 기술 계약을 체결한 데 이어 CEO의 '한 분기 늦으면 존립이 걸린 문제'라는 발언 이후 일주일 새 27% 급등했다는 분석도 나오며 시장의 관심이 집중된 모습이다.",
+          "pct": 0.71,
+          "price": 31.209999084472656,
+          "prev_close": 30.989999771118164,
           "currency": "USD",
-          "as_of": "2026-12-04",
+          "as_of": "2026-12-07",
           "slots": [
             {
               "time": "11:30PM",
@@ -145,45 +165,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 30.989999771118164,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "영국 계약 호재 반영",
-              "text": "영국向 양자 계약 소식에 힘입어 동종 경쟁사들과 비교되며 완만한 상승 흐름을 유지 중"
+              "title": "양자 계약 소식 호재",
+              "text": "유타주 대규모 양자 기술 계약과 영국 사업 수주 소식에 매수세가 유입되며 상승 흐름 지속"
+            },
+            {
+              "time": "마감",
+              "price": 31.209999084472656,
+              "pct": 0.71,
+              "prev_close": 30.989999771118164,
+              "is_close": true,
+              "date": "2026-12-07",
+              "title": "상승폭 다소 둔화",
+              "text": "CEO의 강경 발언과 호재성 뉴스에도 장 후반 들어 상승 탄력이 다소 둔화되며 마감"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "리제티 컴퓨팅 vs. 아이온큐 vs. D웨이브 퀀텀: 향후 5년간 보유하기 더 나은 양자컴퓨팅 종목은?",
-              "original": "Rigetti Computing vs. IonQ vs. D-Wave Quantum: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
-              "source": "Motley Fool",
-              "url": "https://www.fool.com/investing/2026/12/04/rigetti-computing-vs-ionq-vs-d-wave-quantum-which-is-the-better-quantum-computing-stock-to-own-for-the-next-5-years/",
-              "published": "2026-12-05T02:55:02+09:00"
+              "title": "IonQ, Notch Compute와 유타주에서 1억 달러 이상 양자 기술 계약",
+              "original": "IonQ, Notch Compute와 유타주에서 1억 달러 이상 양자 기술 계약",
+              "source": "Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ONVUwYkJhV3p6RHVyZWRmWHAtNUx5OVViVWl3b1l1TmtBVHpYTGg1RDJDWXQ3RXdFaFpDYXF2Q1JnR054d0JlNkF1MUJiS1V2cE5zeHMtTEItODUxZkVkUU42MzB4YzlkYWlrUGxNQ3A?oc=5",
+              "published": "2026-12-08T06:13:00+09:00"
             },
             {
-              "title": "지난달 아이온큐를 매수한 이유, 내가 가장 선호하는 퀀텀 순수주",
-              "original": "Why I Bought IonQ Last Month, the Quantum Pure Play I Like Best",
-              "source": "Motley Fool",
-              "url": "https://www.fool.com/investing/2026/12/04/why-i-bought-ionq-last-month-the-quantum-pure-play-i-like-best/",
-              "published": "2026-12-05T02:33:25+09:00"
+              "title": "아이온큐 CEO 니콜로 데 마시 '한 분기 늦으면 치명적이고 존립이 걸린 문제' 발언, 주가는 일주일 새 27% 상승. 아이온큐에 10만 달러를 투자한 65세 투자자에게 의미하는 것",
+              "original": "‘A Quarter Late Is Catastrophic and Existential,’ Says IonQ CEO Niccolo de Masi. The Stock Is Up 27% in a Week. Here’s What It Means for a 65-Year-Old With $100,000 in IonQ",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/07/a-quarter-late-is-catastrophic-and-existential-says-ionq-ceo-niccolo-de-masi-the-stock-is-up-27-in-a-week-heres-what-it-means-for-a-65-year-old-with-100000-in-ionq/",
+              "published": "2026-12-07T23:58:42+09:00"
             },
             {
-              "title": "‘양자컴’ 아이온큐 20% 급등, 가상자산주는 추락",
-              "original": "‘양자컴’ 아이온큐 20% 급등, 가상자산주는 추락",
-              "source": "동아일보",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDOHp1MlFydlJMd3JtZFVpdk5ZVTRRSzNjQ1NuR0hfVGlHSHJwTGU0dk9kZ0xBVXl4NXZWV0dQRkV5Y0dZWmV2ZFE4ekFKUUZXSG00QXRFcE41SzhwNXJLLWIzMmczMFhSOXUzQmNTX01uNTVI0gFmQVVfeXFMUHEteEZheHpwdnFiZTRsd0hpbTM4S21tRVFsMFRkWkh1ZjQzeTZIeERpcTdRU3BqXzVXVzEtYTRSVzZLcThkT2YwaDhDNjhid3Y4SUtRSjM1djZJNGJJSE9GZmcxaDhn?oc=5",
-              "published": "2026-12-05T01:40:00+09:00"
+              "title": "아이온큐(IONQ) 주가 반등…영국 정부 양자컴퓨터 사업 수주에 매수세 유입",
+              "original": "아이온큐(IONQ) 주가 반등…영국 정부 양자컴퓨터 사업 수주에 매수세 유입",
+              "source": "제민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VTQzYTN2bWlUc3Y3SXV3RlZXMTJFNDhKTVFZZ2drNDR0R1pjZjVnbnc3M1lVa0JfMmVWRFg1bm5iU3hxR3hqRExDc1hTME5GRjhKYjctTi1KWklBZlFfb2tsajNZUQ?oc=5",
+              "published": "2026-12-07T23:58:38+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - 반도체주 급락 속 동반 하락",
-          "body": "엔비디아는 반도체주가 일제히 급락하며 공포지수가 18% 치솟은 가운데 -7.81% 내린 <b>138.81달러</b> 마감. 오픈AI와의 겹악재로 나스닥이 2.37% 급락했다는 소식까지 겹치며 투자심리가 크게 얼어붙은 모습이다.",
-          "pct": -7.81,
-          "price": 138.80999755859375,
-          "prev_close": 150.57000732421875,
+          "title": "엔비디아 - 법무총괄 증언 엇갈려 하락",
+          "body": "엔비디아는 젠슨 황 CEO와 법무총괄의 증언이 엇갈리며 내부 갈등이 불거진 가운데 -5.72% 내린 <b>130.87달러</b> 마감. 창사 33년 만에 첫 준법감시책임자를 물색 중이라는 소식까지 겹치며 뉴욕증시 전체가 엔비디아발 불안과 테슬라 쇼크 속에 일제히 하락한 모습이다.",
+          "pct": -5.72,
+          "price": 130.8699951171875,
+          "prev_close": 138.80999755859375,
           "currency": "USD",
-          "as_of": "2026-12-04",
+          "as_of": "2026-12-07",
           "slots": [
             {
               "time": "11:30PM",
@@ -192,45 +222,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 138.80999755859375,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "낙폭 확대 지속",
-              "text": "SEC 제출 지연과 법무부 조사 소식이 겹치며 기술주 전반 약세 속 낙폭이 두드러지게 벌어짐"
+              "title": "준법감시 이슈 부담",
+              "text": "첫 준법감시책임자 선임 추진과 경영진 증언 논란이 부각되며 장중 낙폭이 크게 확대됐다"
+            },
+            {
+              "time": "마감",
+              "price": 130.8699951171875,
+              "pct": -5.72,
+              "prev_close": 138.80999755859375,
+              "is_close": true,
+              "date": "2026-12-07",
+              "title": "낙폭 소폭 축소",
+              "text": "뉴욕증시 전반의 약세 속 테슬라발 불안까지 겹쳤으나 장 후반 들어 낙폭은 다소 줄어드는 흐름"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "뉴욕증시, 엔비디아발 충격에 반도체주 '와르르'⋯공포지수 18% 급등",
-              "original": "뉴욕증시, 엔비디아발 충격에 반도체주 '와르르'⋯공포지수 18% 급등",
-              "source": "뉴스투데이",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xVTFicHFHSk01aVhSUUk0MUtlaS1zUVBvSE5lRnJ6WHBDSFRwS2FMMmxWM2JIcWY5U2E3Wng1cl96V19jamRDdlJBbzRvYXllbHBwSkJWUWloa21NaUE?oc=5",
-              "published": "2026-12-05T06:57:00+09:00"
+              "title": "엔비디아, 창사 33년 만에 첫 준법감시책임자 물색",
+              "original": "엔비디아, 창사 33년 만에 첫 준법감시책임자 물색",
+              "source": "아주경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVTdVaUVLblZjblY0aXl4d0VTeTd2cXludGszTEZ0TVU2VHVjMXp5QWxBdFJHOVFkY2RtY0VWYWlGWUNUNkV6ZWpYc1JyWkJEVDI0SjBrQmdFd9IBWEFVX3lxTE1Yb3ljbjBqU2lNZ1R3RmFoc0JaOXI3WGUwOGlNaFBHTlBUMWFKaE9VSEJKZnliOGhxbnA0WFVETU1fT05aNC1yZTVQelY3d0d0c0F3Q2ZfUmE?oc=5",
+              "published": "2026-12-08T06:55:03+09:00"
             },
             {
-              "title": "“엔비디아칩으로 훈련한 中위성, 이란 美기지 공격에 활용돼”",
-              "original": "“엔비디아칩으로 훈련한 中위성, 이란 美기지 공격에 활용돼”",
-              "source": "문화일보",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBocG5aSzl4ZUFYRVdNN2hXal84QjFhYTlvS1BHYU94el9pa2lRUlZTTEZFaWo4U0QtRWliN204WGsxX2g2OHJPNUtuSmg0b0Jk?oc=5",
-              "published": "2026-12-05T06:54:59+09:00"
+              "title": "\"젠슨 무슨 생각인지 모르겠다\" 엔비디아 법무총괄 vs 황, 증언 엇갈려",
+              "original": "\"젠슨 무슨 생각인지 모르겠다\" 엔비디아 법무총괄 vs 황, 증언 엇갈려",
+              "source": "이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT0pqY1Qtbjh5TTBNNmNUaGcwU21NbzROUnlBWFE3MDNsUmsxVlpjSndONU9kdDRGS0RVVmVHbGZGSjk4d2JoUms5VmtxT01YbENDaXhheFBqSndpUGd2VW5sbHJ3UjZ3c0h6X2dKcnFoSXRKZ2tXRGpzVVZ2ZWxWUQ?oc=5",
+              "published": "2026-12-08T06:54:40+09:00"
             },
             {
-              "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-              "original": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-              "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5",
-              "published": "2026-12-05T06:54:13+09:00"
+              "title": "뉴욕증시, 엔비디아發 불안·테슬라 쇼크 속 일제히 하락 마감",
+              "original": "뉴욕증시, 엔비디아發 불안·테슬라 쇼크 속 일제히 하락 마감",
+              "source": "Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RxT1F5eHFPQU9TR2FFTkZnVWM5Sng2Q3lmRjVaZVN6REpQV1BuVG5DY21VSTFfN1hHSVF3djE2MFNHSjJXQ1NnZkFjQkZFaDFXM1NmbnNJRy1mTERYSUE3TmxqbHA3TDNRR244YXZwYi1jU2w5Zm5xaEVFT3A0UUFHMmVuMGlXb2c3dVc5NXdGOG5iTnpkR3IzQ0k5UdIBsgFBVV95cUxOYmZhSi1vV2FWZktyQ1dXV3Ewa2JLV25yOEt2SGpLSzA4cmxDS0RJM3hDQXhuTTBlYXl5OFBLdndFcUpWLXZQZTg4QWpCcVJnVk1mNWRheGM5dnNEMVFLcUZ2TnVSN3ljWnNvZW1yZUJwMFF0NzZ3eU4xelhjTTJwZDI5TVNvWXk2UEJTVV9IbmQtTkVCRzdhNTFVTkQzSDhOeVFKUmRFT1dTNk8za3g4ZUNR?oc=5",
+              "published": "2026-12-08T06:52:00+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - 매도 압력 속 추가 하락",
-          "body": "소파이테크놀로지는 지속되는 매도 압력 속에 -4.01% 내린 <b>12.94달러</b> 마감.",
-          "pct": -4.01,
-          "price": 12.9399995803833,
-          "prev_close": 13.479999542236328,
+          "title": "소파이테크놀로지 - FICO 우대 프로그램 합류",
+          "body": "소파이테크놀로지는 FICO 우대 프로그램에 합류해 주택담보대출 확대 발판을 마련했다는 소식에도 -1.93% 내린 <b>12.69달러</b> 마감. 개인대출 핵심 수익률이 12.8%에 달하는 가운데 트럼프 행정부가 카드 금리 10% 상한을 추진하고 있어 금리 규제 이슈가 부담으로 작용한 것으로 해석된다.",
+          "pct": -1.93,
+          "price": 12.6899995803833,
+          "prev_close": 12.9399995803833,
           "currency": "USD",
-          "as_of": "2026-12-04",
+          "as_of": "2026-12-07",
           "slots": [
             {
               "time": "11:30PM",
@@ -239,25 +279,41 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.9399995803833,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "약세 흐름 이어감",
-              "text": "금리 결정을 앞둔 경계감과 암호화폐 불안이 겹치며 야간 거래에서도 하락세를 지속하는 중"
+              "title": "약세 흐름 지속",
+              "text": "FICO 우대 프로그램 합류 소식에도 매수세가 크게 붙지 못하며 하락세가 이어지는 모습"
+            },
+            {
+              "time": "마감",
+              "price": 12.6899995803833,
+              "pct": -1.93,
+              "prev_close": 12.9399995803833,
+              "is_close": true,
+              "date": "2026-12-07",
+              "title": "낙폭 소폭 확대",
+              "text": "개인대출 수익률 호조가 전해졌지만 금리 상한 추진 이슈가 부담으로 작용하며 낙폭이 소폭 커짐"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "지속되는 매도 압력 속에서 SoFi 주가는 추가 하락을 피할 수 있을까요?",
-              "original": "지속되는 매도 압력 속에서 SoFi 주가는 추가 하락을 피할 수 있을까요?",
-              "source": "Traders Union",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWNwUW1GbHJaMVQ3RjMtTjRVMXhXdGo3VDdDd19Wd18zYUpKN2xDUklHeW5VNmktalVFT0U0cEJFQ3htTlg2b1lnbEhLXzdvQkMzQTVoWVFRM1VWM0Uza0xfTWZlYVVZZHNjZ01QOTBUU0R1WU1LUkY1MW5GSUlzVjR0TVQydDdsUnY5cEw2S0JmZw?oc=5",
-              "published": "2026-12-05T02:11:56+09:00"
+              "title": "소파이, FICO 우대 프로그램 합류... 주택담보대출 확대 발판 마련할까",
+              "original": "SOFI Joins FICO's Preferred Program: Can It Boost Mortgage Lending?",
+              "source": "Zacks",
+              "url": "https://finance.yahoo.com/real-estate/articles/sofi-joins-ficos-preferred-program-172200192.html",
+              "published": "2026-12-08T02:22:00+09:00"
+            },
+            {
+              "title": "소파이 개인대출 핵심 수익률 12.8%, 트럼프는 카드 금리 10% 상한 추진",
+              "original": "SoFi’s Core Personal Loan Yields 12.8%. Trump Wants Card Rates Capped at 10%",
+              "source": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFhIQTM0ZWp4R2JjaXgwcGdiQWtUd1hNYmw0c3poSnNqb3RDUGlPaHRDSTBRMk9CVmpKdzBjcWdHMk1GLVlFWERsNlJlSC02WlNKbXlrMWZLbDRMTWM4Vi04SG50NU5EcldzWkRLR090QVhOQjRZMUpxeUpHMDRPWlItLUJkRFQ5b2lPcGpic2FINFZWZkh4SHBrNmRrTVJVM0hj?oc=5",
+              "published": "2026-12-07T19:27:04+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-05-us.md",
-      "refreshed_at": "2026-12-05 07:01:00 KST",
-      "slots_refreshed_at": "2026-12-08 00:02:20 KST"
+      "markdown": "briefings/2026-12-08-us.md",
+      "refreshed_at": "2026-12-08 07:00:58 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
