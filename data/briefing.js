@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-07 09:20:47 KST",
+  "generated_at": "2026-12-07 10:40:48 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -348,14 +348,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-04",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1281000.0,
-              "pct": 2.23,
+              "time": "9:10AM",
+              "price": 1261000.0,
+              "pct": 0.64,
               "prev_close": 1253000.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "장 초반 상승 출발",
-              "text": "개장 직후 상승폭을 키우는 가운데 미국발 반도체 업황 우려는 이미 선반영됐다는 평가가 나오며 투자심리를 지지하는 중"
+              "title": "장 초반 강세 출발",
+              "text": "오전 초반 완만한 상승으로 출발했으나 거래가 이어지며 상승분이 빠르게 줄어듦"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1219000.0,
+              "pct": -2.71,
+              "prev_close": 1253000.0,
+              "is_close": false,
+              "date": "2026-12-07",
+              "title": "낙폭 확대 전환",
+              "text": "마이크론 목표주가 격차 우려와 美 AI주 불확실성 여파로 상승분을 모두 반납하고 약세로 돌아섬"
             }
           ],
           "slot_total": 4,
@@ -395,14 +405,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-04",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 192800.0,
-              "pct": 2.12,
+              "time": "9:10AM",
+              "price": 191400.0,
+              "pct": 1.38,
               "prev_close": 188800.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "장 초반 동반 강세",
-              "text": "개장과 함께 오름세로 출발했으며 반도체 업황 우려가 선반영됐다는 분석 속에 휴머노이드 등 신사업 기대감도 함께 부각되는 분위기"
+              "title": "장 초반 상승 출발",
+              "text": "오전 초반 상승세로 출발했으나 시간이 지나며 상승분을 지키지 못하고 밀림"
+            },
+            {
+              "time": "10:20AM",
+              "price": 184600.0,
+              "pct": -2.22,
+              "prev_close": 188800.0,
+              "is_close": false,
+              "date": "2026-12-07",
+              "title": "코스피와 동반 약세",
+              "text": "지수 상승폭 반납과 함께 낙폭이 커지며 오전 중 가장 약한 흐름을 보이는 중"
             }
           ],
           "slot_total": 4,
@@ -442,14 +462,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-04",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 727000.0,
-              "pct": 0.83,
+              "time": "9:10AM",
+              "price": 733000.0,
+              "pct": 1.66,
               "prev_close": 721000.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "장 초반 완만한 상승",
-              "text": "개장 초반 소폭 오름세를 보이는 가운데 우주·AI를 접목한 미래 전장 솔루션 공개 소식이 잇따라 전해지며 기대감이 형성되는 모습"
+              "title": "장 초반 상승 출발",
+              "text": "오전 초반 상승세로 출발했으나 이후 매수세가 이어지지 못하며 흐름이 꺾임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 703000.0,
+              "pct": -2.5,
+              "prev_close": 721000.0,
+              "is_close": false,
+              "date": "2026-12-07",
+              "title": "상승분 반납 전환",
+              "text": "우주·방산 관련 소식이 잇따랐음에도 상승 흐름을 지키지 못하고 약세로 돌아선 모습"
             }
           ],
           "slot_total": 4,
@@ -489,14 +519,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-04",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 159800.0,
-              "pct": 4.79,
+              "time": "9:10AM",
+              "price": 159200.0,
+              "pct": 4.39,
               "prev_close": 152500.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "장 초반 강한 상승",
-              "text": "개장 직후 오름폭을 크게 키우는 중으로 AI 투자 확대에 따른 전자제품주 강세 분위기 속에 매수세가 몰리는 흐름이 뚜렷하게 나타남"
+              "title": "장 초반 급등 출발",
+              "text": "CES 관련 AI 신기술 소식 속 오전 초반 큰 폭으로 상승하며 거래를 시작함"
+            },
+            {
+              "time": "10:20AM",
+              "price": 150600.0,
+              "pct": -1.25,
+              "prev_close": 152500.0,
+              "is_close": false,
+              "date": "2026-12-07",
+              "title": "상승폭 대부분 반납",
+              "text": "온스파이어 상표 출원 등 호재성 소식에도 초반 급등분이 빠르게 줄며 약세로 돌아섬"
             }
           ],
           "slot_total": 4,
@@ -536,14 +576,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-04",
           "slots": [
             {
-              "time": "9:00AM",
+              "time": "9:10AM",
               "price": 270000.0,
               "pct": 0.19,
               "prev_close": 269500.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "장 초반 보합권 등락",
-              "text": "개장 이후 소폭의 오름세를 유지하며 큰 변동 없이 움직이는 가운데 정몽구 재단의 인재 육성 교류 소식이 잇따라 전해지는 중"
+              "title": "장 초반 보합 출발",
+              "text": "오전 초반 소폭 상승하며 출발했으나 큰 탄력을 받지 못하는 모습을 보임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 265000.0,
+              "pct": -1.67,
+              "prev_close": 269500.0,
+              "is_close": false,
+              "date": "2026-12-07",
+              "title": "오전 중 약세 전환",
+              "text": "공공브랜드 대상 수상 소식이 이어졌음에도 주가는 상승분을 반납하고 하락 전환함"
             }
           ],
           "slot_total": 4,
@@ -574,7 +624,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-04-kr.md",
       "refreshed_at": "2026-12-04 23:20:44 KST",
-      "slots_refreshed_at": "2026-12-07 09:20:47 KST"
+      "slots_refreshed_at": "2026-12-07 10:40:48 KST"
     }
   }
 };
