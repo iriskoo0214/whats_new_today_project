@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-08 18:01:04 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-08 23:10:52 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.6099853515625,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "목표가 상향에 강세",
-              "text": "뱅크오브아메리카가 목표주가를 300달러로 올리며 매수세가 유입돼 큰 폭 상승 흐름을 탔다"
+              "title": "퀀텀 보안 기대감 급등",
+              "text": "양자컴퓨터 시대 보안시장 선점 소식과 저평가 분석이 겹치며 상승폭이 크게 확대됨"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.6099853515625,
               "is_close": true,
               "date": "2026-12-07",
-              "title": "상승폭 일부 반납",
-              "text": "장중 강세를 이어가지 못하고 오후 들어 상승분을 상당 부분 반납하며 하락 전환 마감"
+              "title": "목표주가 상향에 상승폭 축소",
+              "text": "목표주가 상향 소식에도 장 후반 들어 오름폭을 상당 부분 반납하며 상승세가 꺾임"
             }
           ],
           "slot_total": 2,
@@ -108,8 +108,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 450.0,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "저항선 부근 등락",
-              "text": "460달러 부근 저항이 부각되며 하방 위험이 거론됐지만 장중 변동 속에서도 강세 흐름 유지"
+              "title": "AI 안전 발언 속 강세 유지",
+              "text": "AI 모델 규제 필요성을 강조한 경영진 발언이 나온 가운데 완만한 상승세를 이어감"
             },
             {
               "time": "마감",
@@ -118,8 +118,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 450.0,
               "is_close": true,
               "date": "2026-12-07",
-              "title": "상승폭 확대 마감",
-              "text": "저항 부담 언급에도 매수세가 꾸준히 유입되며 장 후반 들어 상승폭을 더 키우는 모습"
+              "title": "상승폭 확대하며 마무리",
+              "text": "장 후반 들어 오름폭이 더 커지며 하루 중 가장 높은 수준에서 흐름을 이어감"
             }
           ],
           "slot_total": 2,
@@ -165,8 +165,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 30.989999771118164,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "양자 계약 소식 호재",
-              "text": "유타주 대규모 양자 기술 계약과 영국 사업 수주 소식에 매수세가 유입되며 상승 흐름 지속"
+              "title": "영국 사업 소식에 강세",
+              "text": "대형 정부 사업 참여 가능성과 매수 의견 유지 소식이 맞물리며 상승세를 보임"
             },
             {
               "time": "마감",
@@ -175,8 +175,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 30.989999771118164,
               "is_close": true,
               "date": "2026-12-07",
-              "title": "상승폭 다소 둔화",
-              "text": "CEO의 강경 발언과 호재성 뉴스에도 장 후반 들어 상승 탄력이 다소 둔화되며 마감"
+              "title": "상승폭 다소 줄며 유지",
+              "text": "손실 확대 우려가 제기된 가운데 장 후반 들어 오름폭이 일부 줄어든 채 흐름 유지"
             }
           ],
           "slot_total": 2,
@@ -222,8 +222,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 138.80999755859375,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "준법감시 이슈 부담",
-              "text": "첫 준법감시책임자 선임 추진과 경영진 증언 논란이 부각되며 장중 낙폭이 크게 확대됐다"
+              "title": "급락 속 반등 시도",
+              "text": "큰 폭의 하락세가 이어지는 가운데 중국 칩 주문 관련 소식이 전해지며 낙폭 변동성 확대"
             },
             {
               "time": "마감",
@@ -232,8 +232,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 138.80999755859375,
               "is_close": true,
               "date": "2026-12-07",
-              "title": "낙폭 소폭 축소",
-              "text": "뉴욕증시 전반의 약세 속 테슬라발 불안까지 겹쳤으나 장 후반 들어 낙폭은 다소 줄어드는 흐름"
+              "title": "낙폭 다소 줄이며 마감",
+              "text": "젠슨 황 복귀 소식과 선물 상승 전환에 힘입어 장중 저점 대비 낙폭을 일부 줄임"
             }
           ],
           "slot_total": 2,
@@ -279,8 +279,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.9399995803833,
               "is_close": false,
               "date": "2026-12-07",
-              "title": "약세 흐름 지속",
-              "text": "FICO 우대 프로그램 합류 소식에도 매수세가 크게 붙지 못하며 하락세가 이어지는 모습"
+              "title": "약세 흐름 이어가는 중",
+              "text": "모기지 프로그램 합류 소식에도 매수세가 붙지 못하며 하락세가 꾸준히 이어짐"
             },
             {
               "time": "마감",
@@ -289,8 +289,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.9399995803833,
               "is_close": true,
               "date": "2026-12-07",
-              "title": "낙폭 소폭 확대",
-              "text": "개인대출 수익률 호조가 전해졌지만 금리 상한 추진 이슈가 부담으로 작용하며 낙폭이 소폭 커짐"
+              "title": "낙폭 소폭 확대로 마무리",
+              "text": "장 후반 들어 하락폭이 다소 더 벌어지며 하루 중 약세 흐름을 그대로 마무리함"
             }
           ],
           "slot_total": 2,
@@ -313,7 +313,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-08-us.md",
-      "refreshed_at": "2026-12-08 07:00:58 KST"
+      "refreshed_at": "2026-12-08 07:00:58 KST",
+      "slots_refreshed_at": "2026-12-08 23:10:52 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
