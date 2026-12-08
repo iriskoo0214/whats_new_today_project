@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-08 09:20:43 KST",
+  "generated_at": "2026-12-08 10:40:40 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -354,14 +354,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-07",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1188000.0,
-              "pct": -3.73,
+              "time": "9:10AM",
+              "price": 1210000.0,
+              "pct": -1.94,
               "prev_close": 1234000.0,
               "is_close": false,
               "date": "2026-12-08",
-              "title": "장 초반 낙폭 확대",
-              "text": "메모리값 정점 우려와 AI주 투자심리 위축 소식이 겹치며 장 초반부터 낙폭이 커지는 모습"
+              "title": "장 초반 약세 출발",
+              "text": "개장 직후부터 하락세로 시작해 낙폭을 키우며 코스피 전반의 반도체 약세 흐름에 동참함"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1205000.0,
+              "pct": -2.35,
+              "prev_close": 1234000.0,
+              "is_close": false,
+              "date": "2026-12-08",
+              "title": "반도체주 동반 부진",
+              "text": "미중 반도체 규제 공조 소식까지 겹치며 삼성전자와 함께 약세를 보이고 낙폭이 소폭 확대됨"
             }
           ],
           "slot_total": 4,
@@ -401,14 +411,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-07",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 180700.0,
-              "pct": -2.59,
+              "time": "9:10AM",
+              "price": 182700.0,
+              "pct": -1.51,
               "prev_close": 185500.0,
               "is_close": false,
               "date": "2026-12-08",
-              "title": "약세 속 장 시작",
-              "text": "삼성 월렛 연간 결제액 100조 돌파 소식에도 매수세로 이어지지 못하며 장 초반 약세로 출발"
+              "title": "장 초반 약세 유지",
+              "text": "개장 직후 하락 출발한 뒤 큰 변동 없이 낙폭을 거의 그대로 유지하며 보합권 흐름을 이어감"
+            },
+            {
+              "time": "10:20AM",
+              "price": 182800.0,
+              "pct": -1.46,
+              "prev_close": 185500.0,
+              "is_close": false,
+              "date": "2026-12-08",
+              "title": "반도체 공급 호재 주목",
+              "text": "마이크론의 낸드 사업 축소로 공급 확대 기대감이 제기됐으나 하락세는 쉽게 돌아서지 않음"
             }
           ],
           "slot_total": 4,
@@ -448,14 +468,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-07",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 700000.0,
-              "pct": -1.27,
+              "time": "9:10AM",
+              "price": 692000.0,
+              "pct": -2.4,
               "prev_close": 709000.0,
               "is_close": false,
               "date": "2026-12-08",
-              "title": "장 초반 소폭 약세",
-              "text": "남미 해양방산 시장 진출 소식에도 반등으로 이어지지 못하고 장 초반 약세권에서 출발"
+              "title": "낙폭 일부 축소",
+              "text": "장 초반 낙폭을 다소 줄이며 방산·전장 관련 사업 확장 소식 속에서도 약세권에 머무름"
+            },
+            {
+              "time": "10:20AM",
+              "price": 695000.0,
+              "pct": -1.97,
+              "prev_close": 709000.0,
+              "is_close": false,
+              "date": "2026-12-08",
+              "title": "방산 신사업 부각",
+              "text": "무인차량 장착과 위성·AI 전장 구상 보도가 이어졌으나 주가는 아직 반등으로 이어지지 못함"
             }
           ],
           "slot_total": 4,
@@ -473,14 +503,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-07",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 146400.0,
-              "pct": -2.47,
+              "time": "9:10AM",
+              "price": 146100.0,
+              "pct": -2.66,
               "prev_close": 150100.0,
               "is_close": false,
               "date": "2026-12-08",
-              "title": "장 초반 약세 출발",
-              "text": "CES 신제품 공개 소식과 중국 디스플레이 의존 우려가 교차하는 가운데 장 초반 약세로 시작"
+              "title": "낙폭 절반 가까이 축소",
+              "text": "개장 초 크게 밀렸던 흐름이 오전 중반 들어 완화되며 낙폭을 눈에 띄게 줄여나가는 모습"
+            },
+            {
+              "time": "10:20AM",
+              "price": 147800.0,
+              "pct": -1.53,
+              "prev_close": 150100.0,
+              "is_close": false,
+              "date": "2026-12-08",
+              "title": "CES 신제품 소식 지속",
+              "text": "사운드 스위트 신제품 공개 소식이 잇따라 전해지는 가운데 하락폭이 점차 줄어드는 흐름"
             }
           ],
           "slot_total": 4,
@@ -520,14 +560,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-07",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 265000.0,
-              "pct": -1.12,
+              "time": "9:10AM",
+              "price": 266000.0,
+              "pct": -0.75,
               "prev_close": 268000.0,
               "is_close": false,
               "date": "2026-12-08",
-              "title": "장 초반 소폭 약세",
-              "text": "자율주행 평가 부적합 논란과 수출 감소 전망이 겹치며 장 초반 소폭 약세로 출발"
+              "title": "약세에서 강세로 전환",
+              "text": "장 초반 하락 출발했으나 오전 중반 들어 상승 전환에 성공하며 하루 중 고점 부근에 위치함"
+            },
+            {
+              "time": "10:20AM",
+              "price": 269250.0,
+              "pct": 0.47,
+              "prev_close": 268000.0,
+              "is_close": false,
+              "date": "2026-12-08",
+              "title": "공공·투자 호재 겹쳐",
+              "text": "공공브랜드 대상 수상과 새만금 투자 지원 소식이 전해지며 상승 전환 흐름이 이어지는 중"
             }
           ],
           "slot_total": 4,
@@ -558,7 +608,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-07-kr.md",
       "refreshed_at": "2026-12-07 18:01:02 KST",
-      "slots_refreshed_at": "2026-12-08 09:20:43 KST"
+      "slots_refreshed_at": "2026-12-08 10:40:40 KST"
     }
   }
 };
