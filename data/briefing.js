@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-09 10:40:54 KST",
+  "generated_at": "2026-12-09 11:29:45 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -354,17 +354,17 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후 낙폭이 크게 벌어진 채 거래가 시작되며 약세 흐름을 보임"
+              "text": "개장 직후 약세로 시작해 낙폭이 적지 않은 상태로 오전장이 흘러감"
             },
             {
-              "time": "10:20AM",
-              "price": 1237000.0,
-              "pct": -2.6,
+              "time": "10:30AM",
+              "price": 1239000.0,
+              "pct": -2.44,
               "prev_close": 1270000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 소폭 줄어듦",
-              "text": "딥테크 협업 및 호남팹 투자 윤곽 관련 소식 속에 낙폭을 다소 줄이며 하락세 유지 중"
+              "title": "낙폭 소폭 축소",
+              "text": "R&D센터 건축허가 완료 소식이 전해졌으나 낙폭을 일부 줄이는 데 그치며 약세 유지 중"
             }
           ],
           "slot_total": 4,
@@ -388,18 +388,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 187000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "장 초반 약세 지속",
-              "text": "개장 초반부터 큰 폭의 하락세로 출발하며 약세 흐름을 이어감"
+              "title": "장 초반 큰 폭 하락",
+              "text": "개장 직후 큰 폭으로 밀리며 약세 흐름으로 오전장을 시작함"
             },
             {
-              "time": "10:20AM",
+              "time": "10:30AM",
               "price": 182400.0,
               "pct": -2.46,
               "prev_close": 187000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 다소 축소",
-              "text": "역대 최대 규모 AI 냉각 M&A 소식이 전해진 뒤 낙폭을 일부 만회하며 하락폭이 줄어드는 모습"
+              "title": "낙폭 다소 줄어",
+              "text": "모덱서스 인수 소식이 전해진 뒤 관련주가 들썩였지만 정작 낙폭은 소폭 줄이는 데 그침"
             }
           ],
           "slot_total": 4,
@@ -445,18 +445,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "장 초반 강세 출발",
-              "text": "개장 직후 상승세로 출발하며 우주·드론 신사업 관련 보도 속에 강세를 보임"
+              "title": "상승 반납하며 보합",
+              "text": "장 초반 상승 출발했으나 오전 중 상승분을 반납하며 전일 수준으로 내려옴"
             },
             {
-              "time": "10:20AM",
-              "price": 720000.0,
-              "pct": 0.56,
+              "time": "10:30AM",
+              "price": 716000.0,
+              "pct": 0.0,
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "상승폭 다소 둔화",
-              "text": "장 초반 강세를 이어가던 흐름이 유럽 방산 협력 소식 이후 오름폭이 다소 줄어드는 양상"
+              "title": "보합권서 등락 지속",
+              "text": "다연장체계 협력과 유럽 공장 검토 소식이 이어졌지만 가격은 보합권에서 큰 움직임 없이 유지 중"
             }
           ],
           "slot_total": 4,
@@ -503,17 +503,17 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "장 초반 약세 출발",
-              "text": "개장 초반 하락세로 출발하며 약세 흐름을 보임"
+              "text": "개장 직후 약세로 시작하며 하루 중 낮은 구간에서 흐름이 이어짐"
             },
             {
-              "time": "10:20AM",
-              "price": 149700.0,
-              "pct": -1.58,
+              "time": "10:30AM",
+              "price": 150000.0,
+              "pct": -1.38,
               "prev_close": 152100.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 일부 회복",
-              "text": "퓨로텍 기술력 관련 수상 소식이 전해진 가운데 장 초반 낙폭을 일부 만회하며 하락폭이 줄어드는 중"
+              "title": "낙폭 다소 줄어",
+              "text": "오픈AI 한국대표 선임 소식 등이 전해진 가운데 오전 들어 낙폭을 다소 줄이며 반등 시도 중"
             }
           ],
           "slot_total": 4,
@@ -559,18 +559,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "",
-              "text": ""
+              "title": "보합 출발 후 상승 전환",
+              "text": "장 초반 보합권에서 출발해 오전 들어 서서히 상승 흐름으로 방향을 잡아감"
             },
             {
-              "time": "10:20AM",
-              "price": 275000.0,
-              "pct": 1.66,
+              "time": "10:30AM",
+              "price": 274500.0,
+              "pct": 1.48,
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "",
-              "text": ""
+              "title": "상승폭 키우며 강세",
+              "text": "PBV 신기술 공개 소식이 이어진 가운데 오전 중 상승폭을 키우며 하루 중 높은 구간을 유지 중"
             }
           ],
           "slot_total": 4,
@@ -579,7 +579,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-08-kr.md",
       "refreshed_at": "2026-12-08 18:01:04 KST",
-      "slots_refreshed_at": "2026-12-09 10:40:54 KST"
+      "slots_refreshed_at": "2026-12-09 11:29:45 KST"
     }
   }
 };
