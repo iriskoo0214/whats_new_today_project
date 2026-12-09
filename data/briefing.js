@@ -1,15 +1,15 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-10 01:24:55 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-10 07:00:59 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 12. 9. 7:01AM",
+      "label": "미국 증시 요약 2026. 12. 10. 7:00AM",
       "chips": [
         "전체",
         "IBM",
@@ -22,27 +22,27 @@ window.NOTEFOLIO_BRIEFING = {
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 3종목 상승, 2종목 하락 — IBM이 +6.76%로 가장 많이 올랐고 엔비디아가 -0.77%로 가장 부진했습니다.",
-      "market_headline": "FOMC 하루 앞두고 기술주 반등에 나스닥 2만4000선 회복",
+      "headline": "해외 5종목 중 3종목 상승, 2종목 하락 — 아이온큐가 +3.61%로 가장 많이 올랐고 마이크로소프트가 -3.98%로 가장 부진했습니다.",
+      "market_headline": "연준 금리 인상·추가 긴축 예고에도 워시 발언에 낙폭 만회",
       "market_card": {
-        "title": "3대 지수 동반 상승 마감...나스닥 0.8%↑ 2만4000선 회복",
+        "title": "3대 지수 보합권 마감...나스닥 0.16% 상승, 장 막판 낙폭 만회",
         "bullets": [
-          "보안주 급반등에 IBM 7% 세일포인트 11%↑",
-          "달러 21개월래 최고치 부근서 국채금리 혼조",
-          "연준 FOMC 금리 결정 하루 앞두고 관망세"
+          "반도체 강세에 엔비디아 2.4% 상승",
+          "연준 인상에도 국채금리·달러 하락, 금값 상승",
+          "연준 추가 인상 시사에도 워시 발언에 진정"
         ]
       },
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - 암호화 개편에 6%대 급등",
-          "body": "IBM은 암호화 전면 개편 소식에 애널리스트들이 \"기업들이 가장 먼저 전화할 곳\"이라 평가하며 +6.76% 오른 <b>286.19달러</b> 마감. CEO가 비밀번호와 지갑 보안을 직접 경고하고 나선 점도 보안 사업 강화 행보로 함께 주목받는 모습이다.",
-          "pct": 6.76,
-          "price": 286.19000244140625,
-          "prev_close": 268.0799865722656,
+          "title": "IBM - 양자 매출 전망 앞당겨져",
+          "body": "IBM은 뱅크오브아메리카가 퀀텀 사업 매출 시점이 1년 앞당겨질 수 있다고 전망했지만 -0.91% 내린 <b>283.59달러</b> 마감. 긍정적 전망에도 주가는 약세를 보이며 투자심리와는 다소 엇갈린 모습이다.",
+          "pct": -0.91,
+          "price": 283.5899963378906,
+          "prev_close": 286.19000244140625,
           "currency": "USD",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "11:30PM",
@@ -51,45 +51,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 286.19000244140625,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "급등 흐름 속 숨고르기",
-              "text": "목표가 상향에 일주일 새 급등한 뒤 양자·AI 협력 소식에도 소폭 밀리며 쉬어가는 흐름"
+              "title": "퀀텀 기대감에 상승",
+              "text": "뱅크오브아메리카가 퀀텀 매출 조기화 전망을 내놓으며 주가 상승 흐름이 나타남"
+            },
+            {
+              "time": "마감",
+              "price": 283.5899963378906,
+              "pct": -0.91,
+              "prev_close": 286.19000244140625,
+              "is_close": true,
+              "date": "2026-12-09",
+              "title": "상승폭 일부 반납",
+              "text": "장 후반 들어 오름폭이 줄어들며 전 저점 대비로는 여전히 낮은 수준에서 흐름 이어가는 중"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "5년 전 102달러에 IBM 주식 1,000주를 산 65세 투자자, 하루 만에 6% 급등하는 걸 지켜봤다. 그의 수익은 얼마나 늘었을까",
-              "original": "A 65-Year-Old Who Bought 1,000 IBM Shares at $102 Five Years Ago Just Watched It Rise 6% in a Day. Here’s How Much His Gain Has Grown",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/08/a-65-year-old-who-bought-1000-ibm-shares-at-102-five-years-ago-just-watched-it-rise-6-in-a-day-heres-how-much-his-gain-has-grown/",
-              "published": "2026-12-09T04:56:33+09:00"
+              "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
+              "original": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
+              "source": "메디칼타임즈",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sOC1SeVFOYm8wVmJXTU1fRnRlVWxmendFdGVubmZObzUyN2I5U2JROVZSemV6Q0tZVWtCVkdSVmE0TEtiX1VnMmpRYm5GdEF6YVhBQ2g3Q1dhZ0dOdmtpUXJQQ1M3Vk9JdDZlc0dlVFpVSjQ?oc=5",
+              "published": "2026-12-10T05:20:00+09:00"
             },
             {
-              "title": "IBM, 암호화 전면 개편에 6% 급등…애널리스트 \"기업들이 가장 먼저 전화할 곳은 IBM\"",
-              "original": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst",
-              "source": "TIKR",
-              "url": "https://www.tikr.com/blog/ibm-soars-6-on-encryption-overhaul-the-first-call-enterprises-will-make-is-to-ibm-per-analyst?ref=yahoofinance&tlnk=yf-261208-79prmc69",
-              "published": "2026-12-09T04:50:42+09:00"
+              "title": "IBM 주가는 왜 오르는가?",
+              "original": "Why Is IBM Stock Going Up?",
+              "source": "Trefis",
+              "url": "https://www.trefis.com/stock/ibm/articles/632548/why-is-ibm-stock-going-up/2026-12-09",
+              "published": "2026-12-10T04:31:01+09:00"
             },
             {
-              "title": "IBM CEO, 당신의 비밀번호와 지갑에 대해 직설적으로 경고하다",
-              "original": "IBM's CEO has a blunt warning about your passwords and wallets",
-              "source": "TheStreet",
-              "url": "https://www.thestreet.com/technology/ibm-ceo-blunt-warning-passwords-wallets-encryption",
-              "published": "2026-12-09T01:10:39+09:00"
+              "title": "뱅크오브아메리카, IBM 퀀텀 매출 1년 앞당겨질 수 있다고 전망",
+              "original": "IBM could bring forward quantum revenue by a year, says Bank of America",
+              "source": "Proactive",
+              "url": "https://www.proactiveinvestors.com/companies/news/1103266/ibm-could-bring-forward-quantum-revenue-by-a-year-says-bank-of-america-1103266.html",
+              "published": "2026-12-10T03:30:00+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 팔란티어 동반 강세",
-          "body": "마이크로소프트는 팔란티어와 함께 강세를 보이며 3대 지수 상승을 이끈 가운데 +3.99% 오른 <b>476.88달러</b> 마감. 다만 AI 사고 발생 가능성이 커지고 있다는 사장의 발언도 나오며 성장과 리스크가 동시에 부각된 모습이다.",
-          "pct": 3.99,
-          "price": 476.8800048828125,
-          "prev_close": 458.57000732421875,
+          "title": "마이크로소프트 - 의장·CEO 분리안 부결",
+          "body": "마이크로소프트는 의장·CEO 분리안이 주주총회에서 부결되고 사티아 나델라 등 이사 11인이 재선임된 가운데 -3.98% 내린 <b>457.89달러</b> 마감. 테슬라 등 다른 기술주와 함께 약세를 보이며 시장 전반의 조정 분위기에 동참한 모습이다.",
+          "pct": -3.98,
+          "price": 457.8900146484375,
+          "prev_close": 476.8800048828125,
           "currency": "USD",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "11:30PM",
@@ -98,45 +108,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 476.8800048828125,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 확대",
-              "text": "목표가 상향 소식에도 하락세를 벗어나지 못하며 장중 내내 약세가 이어지는 모습"
+              "title": "주총 앞두고 약세",
+              "text": "테슬라와 함께 시장 전반 약세 속에 주가가 눌리며 하락 압력을 받는 모습이 나타남"
+            },
+            {
+              "time": "마감",
+              "price": 457.8900146484375,
+              "pct": -3.98,
+              "prev_close": 476.8800048828125,
+              "is_close": true,
+              "date": "2026-12-09",
+              "title": "낙폭 더 커짐",
+              "text": "의장·CEO 분리안이 부결되고 이사진이 재선임된 가운데 하락폭이 장중 더 확대되며 저점 마감"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "AI 사고 발생 가능성 '커지고 있다', 마이크로소프트 사장이 설명하다",
-              "original": "Chance of an AI accident 'is growing,' Microsoft president explains",
-              "source": "Yahoo Finance Video",
-              "url": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html",
-              "published": "2026-12-09T06:45:50+09:00"
+              "title": "마이크로소프트, 의장·CEO 분리안 주총서 부결",
+              "original": "마이크로소프트, 의장·CEO 분리안 주총서 부결",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5neEV1LU1pR1oyTDJKR1M4eGtYM1QwcElPN2xSV2dMRWtOd2ZfOTU5X1NNYVNKdnhKaFJtSGlFeDI1Vk1wMEwzblRhMlJzdFFWblROWG5n0gFbQVVfeXFMTzhoaVRtbTZ5cVZJaUJVLU1GOUJKbm8zZU0yZVNYOXlnalN3VXhmQVZlSER5R2tLclBiajVlUmp5aFZicWxoa2VNYVQtcmJRdFVnanZabng3NDhUTQ?oc=5",
+              "published": "2026-12-10T06:37:42+09:00"
             },
             {
-              "title": "[시세] 마이크로소프트 4.0%·팔란티어 3.9% 상승 마감",
-              "original": "[시세] 마이크로소프트 4.0%·팔란티어 3.9% 상승 마감",
+              "title": "[시세] 테슬라 -4.3%·마이크로소프트 -4.0% 약세",
+              "original": "[시세] 테슬라 -4.3%·마이크로소프트 -4.0% 약세",
               "source": "코인리더스",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hZk5sd2J3RzRxY2RuUWxwd1NBTzRqTmlaZjRKcW9TWnRHYmxmZmh0Yk5IbklCOS1uN0t0UXhjNFptb2VKVWYxREtR?oc=5",
-              "published": "2026-12-09T06:32:05+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WdVI4ZWRfcExtalVlbUU3QmdSd1lHQ045Q2FPaGJRa3V5QVBHR0ZzR25YdlJ1QjNKRTBwWENwTkNteEI2V3U5MmJ3?oc=5",
+              "published": "2026-12-10T06:32:09+09:00"
             },
             {
-              "title": "[뉴욕증시] 팔란티어·마이크로소프트 강세에 3대 지수 일제히 상승 마감",
-              "original": "[뉴욕증시] 팔란티어·마이크로소프트 강세에 3대 지수 일제히 상승 마감",
-              "source": "글로벌이코노믹",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVzRRUXY4cVc0NGJ3bjJSY3V6SFc3ZUFxcGI0Z000TUdWczVuek8xUFdrWmpBMDlRWTFTRDVhNzY4ZV9qc0VOSnhTZFg1M2NzY2tXb2FBb0xBUzFYNGduTFlBUlIzR05SYmNfZVo4Q24wRnVOY1BGcGwwTzZwQm5JeDlHLWk?oc=5",
-              "published": "2026-12-09T06:30:37+09:00"
+              "title": "마이크로소프트 정기 주총서 사티아 나델라 등 이사 11인 선임",
+              "original": "마이크로소프트 정기 주총서 사티아 나델라 등 이사 11인 선임",
+              "source": "데이터투자",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vNUhsenNkZGpXWW52NVpQT2VNeGRqUjRpUFFzOEx5X3RXbXdvRXMyWjlZWDA1U0Y5cl9Nc0dOb0t5WGtrNU0zeC1mLUdqSndLVU5YLWo5bGwwSkpnbmJnWFNkSU0yaFhLeFdyVDJLcmhxX2s?oc=5",
+              "published": "2026-12-10T06:15:21+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - 재료 없이 소폭 하락",
-          "body": "아이온큐는 뚜렷한 악재 없이 -0.51% 내린 <b>31.05달러</b> 마감. 100큐비트 유타 퀀텀 허브 구축과 CEO의 \"세계에서 가장 강력한 양자 시스템\" 발언 속에 최근 한 주간 17% 급등했다는 분석도 나오며 투자자 관심이 이어지는 모습이다.",
-          "pct": -0.51,
-          "price": 31.049999237060547,
-          "prev_close": 31.209999084472656,
+          "title": "아이온큐 - 캐나코드 매수 개시, 목표가 $50",
+          "body": "아이온큐는 캐나코드가 매수 의견을 개시하며 목표주가 50달러를 제시한 영향으로 +3.61% 오른 <b>32.17달러</b> 마감. 5월 고점 대비 57% 하락한 상태에서 니덤이 여전히 55% 상승 여력을 제시하는 등 저가 매수 기대가 반영된 모습이다.",
+          "pct": 3.61,
+          "price": 32.16999816894531,
+          "prev_close": 31.049999237060547,
           "currency": "USD",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "11:30PM",
@@ -145,45 +165,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 31.049999237060547,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "반등 모멘텀 기대 속 약세",
-              "text": "영국 사업 선정과 상승 여력 전망에도 고점 대비 낙폭을 메우지 못한 채 소폭 밀리는 중"
+              "title": "목표가 상향에 반등",
+              "text": "캐나코드의 매수 의견과 목표주가 제시로 저점 대비 반등하며 상승 전환에 성공함"
+            },
+            {
+              "time": "마감",
+              "price": 32.16999816894531,
+              "pct": 3.61,
+              "prev_close": 31.049999237060547,
+              "is_close": true,
+              "date": "2026-12-09",
+              "title": "상승폭 다소 축소",
+              "text": "영국 양자컴퓨팅 사업 선정 소식 이후 상승세를 이어갔으나 장 막판 오름폭이 다소 줄어듦"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "아이온큐, 2027년을 위한 백만장자 제조기 주식일까",
-              "original": "Is IonQ a Millionaire-Maker Stock for 2027?",
-              "source": "Motley Fool",
-              "url": "https://www.fool.com/investing/2026/12/08/is-ionq-a-millionaire-maker-stock-for-2027/",
-              "published": "2026-12-09T06:50:02+09:00"
+              "title": "아이온큐, 캐나코드 매수 의견 개시에 목표주가 $50 제시하며 3% 상승",
+              "original": "IonQ Rises 3% as Canaccord Initiates at Buy With $50 Target",
+              "source": "TIKR",
+              "url": "https://www.tikr.com/blog/ionq-rises-3-as-canaccord-initiates-at-buy-with-50-target?ref=yahoofinance&tlnk=yf-261209-qgxp3mhf",
+              "published": "2026-12-10T01:20:31+09:00"
             },
             {
-              "title": "아이온큐(IONQ), 새로운 100큐비트 유타 퀀텀 허브로 무엇을 짓고 있나",
-              "original": "What Is IonQ (IONQ) Building With Its New 100 Qubit Utah Quantum Hub?",
-              "source": "Simply Wall St.",
-              "url": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-building-100-qubit-171655263.html",
-              "published": "2026-12-09T02:16:55+09:00"
+              "title": "아이온큐, 5월 고점 대비 57% 하락...니덤은 여전히 55% 상승 여력 전망",
+              "original": "IonQ Is Down 57% From Its May High. Needham Still Sees 55% Upside",
+              "source": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDNuMUUwWWFrTjlmOXl1NHFCYklBV1FGU3VfZTgwNElMUG9zQkJwSlk5ekZNaC11M0V5ZnZCT1pyZmZ1b19NWEVocW5tVzJnRHlVN3hLTXNpWW1CbmViZnQxSHZlMHFsN0RYY3c5cjgwQXE5R0x5QWcxTnJsWm5wLV9QRkJaOXNUZkVXWkVrRDE3dnFSS1E?oc=5",
+              "published": "2026-12-09T23:56:15+09:00"
             },
             {
-              "title": "아이온큐 CEO 니콜로 데 마시 \"세계에서 가장 강력한 양자 시스템\"...주가 일주일 새 17% 급등. 10만 달러를 아이온큐에 투자한 65세 투자자에게 의미하는 것",
-              "original": "‘The World’s Most Capable Quantum Systems,’ Says IonQ CEO Niccolo de Masi. The Stock Has Jumped 17% in a Week. Here’s What It Means for a 65-Year-Old With $100,000 in IonQ",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/08/the-worlds-most-capable-quantum-systems-says-ionq-ceo-niccolo-de-masi-the-stock-has-jumped-17-in-a-week-heres-what-it-means-for-a-65-year-old-with-100000-in-ionq/",
-              "published": "2026-12-09T00:52:10+09:00"
+              "title": "아이온큐·리게티, 영국 양자컴퓨팅 사업 선정…256큐비트 개발 추진",
+              "original": "아이온큐·리게티, 영국 양자컴퓨팅 사업 선정…256큐비트 개발 추진",
+              "source": "제민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kaEs5Y1Z1V1ZtMGU3RnFVV3ZUekJXaGt0V21sRlk5UmpJaVA3V3BXU1pzSC1yMmJSRm9yclNtSjlJS0Mxd3FkQXV0NUtxUEw1emJBRmdJRks2QlRvazdPazM5M2NKQXc?oc=5",
+              "published": "2026-12-09T22:54:52+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - 법적 리스크 부각, 소폭 하락",
-          "body": "엔비디아는 칩 밀반출 사건으로 중국인 임원이 기소되고 AI 규제 압박이 커지는 가운데 -0.77% 내린 <b>129.86달러</b> 마감. 법적 골칫거리가 이제 시작일 수 있다는 전문가 평가도 나오며 투자심리가 다소 위축된 모습이다.",
-          "pct": -0.77,
-          "price": 129.86000061035156,
-          "prev_close": 130.8699951171875,
+          "title": "엔비디아 - 지연된 10-Q 제출 완료",
+          "body": "엔비디아는 지연됐던 분기보고서(10-Q) 제출을 완료하며 +2.28% 오른 <b>132.82달러</b> 마감. 다만 해당 보고서에서 젠슨 황 CEO와 메가스피드 관련 다수의 증권 소송이 공개돼 눈길을 끌었다.",
+          "pct": 2.28,
+          "price": 132.82000732421875,
+          "prev_close": 129.86000061035156,
           "currency": "USD",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "11:30PM",
@@ -192,45 +222,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 129.86000061035156,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "보합권 등락",
-              "text": "중국 관련 의혹 보도에도 낙폭을 거의 모두 되돌리며 보합권에서 눈치보기 장세 지속"
+              "title": "보고서 제출에 안도",
+              "text": "지연됐던 분기보고서 제출 완료 소식에 시간외 거래에서 소폭 상승하며 분위기 전환"
+            },
+            {
+              "time": "마감",
+              "price": 132.82000732421875,
+              "pct": 2.28,
+              "prev_close": 129.86000061035156,
+              "is_close": true,
+              "date": "2026-12-09",
+              "title": "소송 이슈에도 상승",
+              "text": "CEO 관련 증권 소송 공개에도 불구하고 상승 흐름이 유지되며 장중 오름폭을 키워감"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "엔비디아의 법적 골칫거리, 이제 시작일 수도 있다: 전문가",
-              "original": "Nvidia's legal headache may only be beginning: Expert",
+              "title": "엔비디아, 지연된 10-Q 제출...CEO 젠슨 황과 메가스피드 관련 '다수의 증권 소송' 공개",
+              "original": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
               "source": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
-              "published": "2026-12-09T04:37:26+09:00"
+              "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-ceo-jensen-huang-and-megaspeed-215706620.html",
+              "published": "2026-12-10T06:57:06+09:00"
             },
             {
-              "title": "AI 규제 압박 커지는 가운데, 12월 연준 금리 결정 임박, 엔비디아 내부 균열",
-              "original": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
-              "source": "Yahoo Finance Video",
-              "url": "https://finance.yahoo.com/video/pressure-building-for-ai-limitations-december-fed-rate-decision-looms-divergence-inside-nvidia-185308589.html",
-              "published": "2026-12-09T03:53:08+09:00"
+              "title": "[美특징주]엔비디아, 분기보고서 제출 완료…시간외 1%↑",
+              "original": "[美특징주]엔비디아, 분기보고서 제출 완료…시간외 1%↑",
+              "source": "이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjgta1pzb1ZSZktWSjlFbFU1M2FCaHZCWHJtc1BBbmlQM2U5S3NGZDNvNVpteWppMWZfODBuS1owVHM0UXpmVEhVZG9ualA2bkpsbV8ySzdUX3FYYS1ZVXZ6ZXFNenZCQ2FJOWZqSFhIbzFwM18xWG15dUZ6VVFIVw?oc=5",
+              "published": "2026-12-10T06:51:43+09:00"
             },
             {
-              "title": "법무부, 엔비디아 칩 밀반출 사건으로 중국인 임원 기소",
-              "original": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-              "source": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
-              "published": "2026-12-09T02:45:33+09:00"
+              "title": "[뉴욕 증시] 연준 금리인상 영향 촉각...엔비디아 효과 보합권 마감",
+              "original": "[뉴욕 증시] 연준 금리인상 영향 촉각...엔비디아 효과 보합권 마감",
+              "source": "파이낸셜포스트",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZEx5dy16Ny0tSW5Qb0dJbWd3MDR0ZndwNmlDb0xvNnNVN1ZPM282NGRoVmhMcEt3aVB5aXBNMU5JNEdJaHE4OHJJLWtmLVNBc1dYcm9sWGFkLVB2X0g0XzhjM2l5dVZvbkpoYVVQd0NjLXdr?oc=5",
+              "published": "2026-12-10T06:51:12+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - 회원 급증에 상승",
-          "body": "소파이테크놀로지는 분기 만에 회원이 120만명 늘며 페이팔과 대비되는 성장세를 보인 가운데 +3.07% 오른 <b>13.08달러</b> 마감. 성장이 밸류에이션 부담을 압도했다는 평가가 나오는 모습이다.",
-          "pct": 3.07,
-          "price": 13.079999923706055,
-          "prev_close": 12.6899995803833,
+          "title": "소파이테크놀로지 - 재료 없이 소폭 상승",
+          "body": "소파이테크놀로지는 뚜렷한 자체 재료 없이 +1.91% 오른 <b>13.33달러</b> 마감.",
+          "pct": 1.91,
+          "price": 13.329999923706055,
+          "prev_close": 13.079999923706055,
           "currency": "USD",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "11:30PM",
@@ -239,25 +279,48 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.079999923706055,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "동종업계 급락 속 반등",
-              "text": "업스타트 급락 소식에도 영향받지 않고 은행 헌장 효과 부각되며 상승세를 이어가는 중"
+              "title": "핀테크 비교 속 강세",
+              "text": "경쟁 핀테크 종목들과 비교 분석 기사가 잇따르는 가운데 완만한 상승 흐름을 이어감"
+            },
+            {
+              "time": "마감",
+              "price": 13.329999923706055,
+              "pct": 1.91,
+              "prev_close": 13.079999923706055,
+              "is_close": true,
+              "date": "2026-12-09",
+              "title": "상승폭 더 확대",
+              "text": "장 후반 들어 오름폭이 커지며 하루 중 가장 높은 수준에서 강세를 유지 중"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "소파이, 분기 만에 회원 120만명 늘렸는데 페이팔은 정체…성장이 가치 함정을 압도하다",
-              "original": "SoFi Added 1.2M Members in One Quarter While PayPal Stagnates—Growth Crushes Value Traps",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/08/sofi-added-1-2m-members-in-one-quarter-while-paypal-stagnates-growth-crushes-value-traps/",
-              "published": "2026-12-09T02:45:53+09:00"
+              "title": "누 홀딩스 vs. 소파이 테크놀로지스: 2027년 더 나은 매수 종목은?",
+              "original": "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
+              "source": "Motley Fool",
+              "url": "https://www.fool.com/coverage/better-buy/2026/12/09/nu-vs-sofi-technologies-which-stock-is-a-better-buy-for-2027/",
+              "published": "2026-12-10T06:02:02+09:00"
+            },
+            {
+              "title": "CME vs. 소파이 테크놀로지스: 2027년 더 나은 매수 종목은?",
+              "original": "CME vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
+              "source": "Motley Fool",
+              "url": "https://www.fool.com/coverage/better-buy/2026/12/09/cme-vs-sofi-technologies-which-stock-is-a-better-buy-for-2027/",
+              "published": "2026-12-10T05:20:02+09:00"
+            },
+            {
+              "title": "소파이, 누 홀딩스, 로빈후드? 2027년까지 내 돈을 맡길 핀테크 종목은 단 하나",
+              "original": "SoFi, Nu Holdings or Robinhood? Only One Fintech Stock Gets My Money Through 2027",
+              "source": "TIKR",
+              "url": "https://www.tikr.com/blog/sofi-nu-holdings-or-robinhood-only-one-fintech-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-wrfq6834",
+              "published": "2026-12-10T04:29:23+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-09-us.md",
-      "refreshed_at": "2026-12-09 07:01:05 KST",
-      "slots_refreshed_at": "2026-12-10 01:24:55 KST"
+      "markdown": "briefings/2026-12-10-us.md",
+      "refreshed_at": "2026-12-10 07:00:59 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
