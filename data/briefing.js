@@ -1,11 +1,11 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-09 15:40:49 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-09 18:00:58 KST",
+  "refreshed": [
     "kr"
   ],
-  "default": "us",
+  "slots_refreshed": [],
+  "default": "kr",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
@@ -310,7 +310,7 @@ window.NOTEFOLIO_BRIEFING = {
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 12. 8. 6:01PM",
+      "label": "한국 증시 요약 2026. 12. 9. 6:00PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -324,27 +324,27 @@ window.NOTEFOLIO_BRIEFING = {
         "다시 찾아올게요."
       ],
       "next": "us",
-      "headline": "국내 5종목 중 5종목 상승 — SK하이닉스가 +2.92%로 가장 많이 올랐고 삼성전자가 +0.81%로 상승폭이 가장 작았습니다.",
-      "market_headline": "외인 1조 매도에도 코스피 2% 반등, 5300선 회복",
+      "headline": "국내 5종목 중 1종목 상승, 3종목 하락 — 현대차가 +1.48%로 가장 많이 올랐고 SK하이닉스가 -3.23%로 가장 부진했습니다.",
+      "market_headline": "美 FOMC 경계감에 코스피 5300선 하루 만에 붕괴",
       "market_card": {
-        "title": "코스피 2% 급등 마감...장 초반 하락 딛고 5328선 회복, 코스닥도 3%대 강세",
+        "title": "코스피 1%대 하락 마감...하루 만에 5300선 내주며 5260대로 후퇴",
         "bullets": [
-          "기관·기타법인 순매수에 지수 반등",
-          "비반도체 순환매 속 이차전지·철강 강세",
-          "FOMC 앞두고 원달러 환율 1320원대 복귀"
+          "외국인 4거래일 연속 순매도 지속",
+          "삼성전자·SK하이닉스 동반 하락세",
+          "美 FOMC 앞두고 원달러 1319원대 마감"
         ]
       },
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - 재료 없이 2%대 상승",
-          "body": "SK하이닉스는 특별한 재료 없이 +2.92% 오른 <b>1,270,000원</b> 마감.",
-          "pct": 2.92,
-          "price": 1270000.0,
-          "prev_close": 1234000.0,
+          "title": "SK하이닉스 - 美 중국 규제 압박에 하락",
+          "body": "SK하이닉스는 미국의 중국 내 공장 규제와 현지 투자 압박이 고민거리로 부각되며 -3.23% 내린 <b>1,229,000원</b> 마감. 한편 한미일에 중국까지 포함한 메모리 국가대표 ETF가 출시되며 업계 관심이 이어지는 모습이다.",
+          "pct": -3.23,
+          "price": 1229000.0,
+          "prev_close": 1270000.0,
           "currency": "KRW",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "9:10AM",
@@ -353,8 +353,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1270000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "장 초반 약세 출발",
-              "text": "개장 직후부터 낙폭이 크게 벌어지며 2%대 중반 하락으로 하루를 시작함"
+              "title": "장 초반 큰 폭 하락",
+              "text": "개장 직후 약세로 출발하며 낙폭이 3%에 가깝게 벌어진 채 거래 시작"
             },
             {
               "time": "10:30AM",
@@ -364,7 +364,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "낙폭 소폭 축소",
-              "text": "오전 중 저가 매수세가 유입되며 하락폭이 다소 줄어드는 흐름이 이어짐"
+              "text": "오전 중 저가 매수세가 유입되며 하락폭이 장 초반보다 다소 줄어드는 모습"
             },
             {
               "time": "1:00PM",
@@ -373,33 +373,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1270000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "오후 들어 반등 시도",
-              "text": "낮 시간대 들어 하락폭을 더 줄이며 장중 최고 수준까지 가격을 끌어올림"
+              "title": "오후 들어 반등 지속",
+              "text": "점심 무렵까지 낙폭을 계속 줄여나가며 하루 중 가장 양호한 수준까지 올라섬"
             },
             {
               "time": "마감",
-              "price": 1228000.0,
-              "pct": -3.31,
+              "price": 1229000.0,
+              "pct": -3.23,
               "prev_close": 1270000.0,
               "is_close": true,
               "date": "2026-12-09",
-              "title": "낙폭 재확대 마감",
-              "text": "장 막판 매물이 쏟아지며 오후 반등분을 반납하고 하루 중 가장 큰 낙폭으로 마감"
+              "title": "막판 낙폭 재확대",
+              "text": "오후 들어 회복세가 꺾이며 낙폭이 다시 커져 하루 중 가장 큰 폭의 하락으로 거래 종료"
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "美, 中 공장 규제·현지 투자 압박⋯삼성·SK 깊어지는 고민[종합]",
+              "original": "美, 中 공장 규제·현지 투자 압박⋯삼성·SK 깊어지는 고민[종합]",
+              "source": "아이뉴스24",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jNE03NmEtX044M0lrbVQ3Y1p5RU8xYzFMTWRSZXlJekJoNXNuUE5DMnAwUDVpcDVFZTIzdDhXSERvZm9KYTZ6Ymd0aw?oc=5",
+              "published": "2026-12-09T17:40:10+09:00"
+            },
+            {
+              "title": "韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF",
+              "original": "韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF",
+              "source": "매일경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ta3d3aFpfZVFOdkg3NTNlbXlfUEt0MnRjeXlhQU9fMldMRXctQnY4NkdXTDNxbEVMRE5OcWtGSTRaYzNPZjE5cnc4NFpZajBUU1E?oc=5",
+              "published": "2026-12-09T17:37:36+09:00"
+            },
+            {
+              "title": "80% 상승 가능한 반도체 주식, SK하이닉스, 삼성전자 투자자도 꼭 보세요.",
+              "original": "80% 상승 가능한 반도체 주식, SK하이닉스, 삼성전자 투자자도 꼭 보세요.",
+              "source": "네이버 프리미엄콘텐츠",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXM0dGRyZjVTT3FwTklIQkFzXzJjUlVjYk1OaWFxWnp3VWRxclZ4QnhNc3ZQaWdkMEdnWXh2TE1hV0RhNmpRMEhxcXJONGhpLWNlTXFwb2duWXdZaU5sRjhERl9oaDA4NFpyT0NlTEJqeHM5UnBHMHdsLUVCQUpfWExmTmhlV3c5M0ZJ?oc=5",
+              "published": "2026-12-09T17:19:00+09:00"
+            }
+          ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 삼성월렛 결제액 100조 돌파",
-          "body": "삼성전자는 삼성월렛 연간 결제액이 간편결제 사상 최초로 100조원을 돌파했다는 소식 속에 +0.81% 오른 <b>187,000원</b> 마감. 소형 사운드바 등 고객 편의·혜택 확대 전략도 함께 부각된 모습이다.",
-          "pct": 0.81,
-          "price": 187000.0,
-          "prev_close": 185500.0,
+          "title": "삼성전자 - 19조 모덱서스 인수에도 하락",
+          "body": "삼성전자는 하만 인수의 2배 규모인 19조원대 모덱서스 인수로 AI 냉각 시장 승부수를 던졌음에도 -2.46% 내린 <b>182,400원</b> 마감. 역대 최대 M&A 소식에도 주가는 힘을 받지 못한 모습이다.",
+          "pct": -2.46,
+          "price": 182400.0,
+          "prev_close": 187000.0,
           "currency": "KRW",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "9:10AM",
@@ -409,7 +431,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "장 초반 약세 출발",
-              "text": "개장과 동시에 2%대 후반 하락으로 출발하며 약세 분위기 속에 거래가 시작됨"
+              "text": "개장 직후 하락세로 시작하며 낙폭이 3%에 육박한 채 거래가 시작됨"
             },
             {
               "time": "10:30AM",
@@ -418,8 +440,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 187000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 다소 둔화",
-              "text": "오전 중 하락폭이 소폭 줄어들며 전저점 대비 완만한 회복 흐름을 보임"
+              "title": "낙폭 다소 완화",
+              "text": "오전 중 하락폭이 장 초반보다 소폭 줄어들며 약세 흐름이 이어지는 중"
             },
             {
               "time": "1:00PM",
@@ -428,55 +450,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 187000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "보합권 횡보 지속",
-              "text": "점심 무렵까지 낙폭을 더 줄이지 못한 채 비슷한 수준에서 등락을 거듭함"
+              "title": "오후까지 보합권 유지",
+              "text": "점심 무렵까지 낙폭이 더 줄지 않고 비슷한 수준에서 등락을 반복하는 모습"
             },
             {
               "time": "마감",
-              "price": 182200.0,
-              "pct": -2.57,
+              "price": 182400.0,
+              "pct": -2.46,
               "prev_close": 187000.0,
               "is_close": true,
               "date": "2026-12-09",
-              "title": "낙폭 다시 확대 마감",
-              "text": "오후 들어 상승분을 지키지 못하고 밀리며 하루 중 낙폭이 재차 커진 채 마감"
+              "title": "약세 흐름 이어가는 중",
+              "text": "오후 들어서도 낙폭을 크게 만회하지 못하고 하락세를 유지한 채 거래 마감"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "[전자 레이더] LG전자·삼성전자, 고객 편의·혜택 확대…소형 사운드바·월렛 100조",
-              "original": "[전자 레이더] LG전자·삼성전자, 고객 편의·혜택 확대…소형 사운드바·월렛 100조",
-              "source": "더밸류뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwUDhubDVNYzJRT2Y1ZElVYXRUZlFueENRbVFDT1ZSQVktckhIV0EzM0M2UTVucnRBWk1PNVA0eUVmN1ZEQUNhb25BSG5mT2tIM2Nv?oc=5",
-              "published": "2026-12-08T17:57:01+09:00"
+              "title": "삼성전자, 美 모덱서스 19조 빅딜…AI 냉각 시장 승부수",
+              "original": "삼성전자, 美 모덱서스 19조 빅딜…AI 냉각 시장 승부수",
+              "source": "서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wcE8weEx1dURaMGlxOUp0UXh0SkduaG1BbGI2MGdSc3FHUFVOeDk5YjFxeU1SREtOYi03SUhfM1VYOW9HNzQ1aWNaaHgxQ0dIejRBdU1fd25YaWhXci1BOWpoSTk?oc=5",
+              "published": "2026-12-09T17:52:19+09:00"
             },
             {
-              "title": "삼성월렛, 연간 결제액 100조 돌파…간편결제 사상 최초",
-              "original": "삼성월렛, 연간 결제액 100조 돌파…간편결제 사상 최초",
-              "source": "뉴스톱",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRFRHN3hFT0hCSHZRMDJ3TV9kM1I4UXpJdHBsaHJBd3N1elgxQ21DbUJnc1lqQ05Ta3hFSllsWHBKdE1uN0FaaERRcmxkNFFjSFVpOTB0ZUk5VlhEUFE?oc=5",
-              "published": "2026-12-08T17:41:05+09:00"
+              "title": "하만의 2배…삼성전자 19조 역대 최대 M&A",
+              "original": "하만의 2배…삼성전자 19조 역대 최대 M&A",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILTY2UlduQ3RWSTVRcmxPR1JYM2xKZm9UcV92LWdxNWFkVE9ZVEJEZWNRWVR6dVpnWE9IWkJOQy1NY2xuSDhCZV9rRW5mS1dRM3ZGUFRiQ2JyUQ?oc=5",
+              "published": "2026-12-09T17:45:43+09:00"
             },
             {
-              "title": "[단독] 삼성전자 협력사 연합노조 만든다…공정 보상체계 요구",
-              "original": "[단독] 삼성전자 협력사 연합노조 만든다…공정 보상체계 요구",
-              "source": "MTN 머니투데이방송",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTWRrZFo5ZV9ocGpHUFVOVk5PMEVyN1FuN1RSNzNYT3g3Nl9faXVEMzRFLWZWX0s5eUxUNU5BVjktWXJKU1JxZlZOWjlTU3lfeVpFSnJON0xHakRsVkhF?oc=5",
-              "published": "2026-12-08T17:39:35+09:00"
+              "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\"",
+              "original": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\"",
+              "source": "머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
+              "published": "2026-12-09T17:33:22+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 佛 방산사와 유럽 정밀타격…",
-          "body": "한화에어로스페이스는 프랑스 방산기업과 손잡고 EU 장거리 정밀타격 시장 공략에 나섰다는 소식에 +0.99% 오른 <b>716,000원</b> 마감. 위성·AI데이터센터·저궤도통신 등 우주 인프라 사업과 드론·대드론 통합 솔루션도 함께 제시되며 사업 확장 기대가 반영된 모습이다.",
-          "pct": 0.99,
+          "title": "한화에어로스페이스 - 오스탈USA 인수 협상 중",
+          "body": "한화에어로스페이스는 오스탈USA 인수 실사를 마무리하고 계약 조건 협상을 진행 중인 가운데 보합인 <b>716,000원</b> 마감. K-방산 수주잔고가 100조원 밑으로 내려간 상황에서 새로운 돌파구로 해외 M&A가 주목받는 모습이다.",
+          "pct": 0.0,
           "price": 716000.0,
-          "prev_close": 709000.0,
+          "prev_close": 716000.0,
           "currency": "KRW",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "9:10AM",
@@ -485,8 +507,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "장 초반 소폭 상승",
-              "text": "개장 직후 완만한 오름세로 출발하며 1%대 초반 상승을 기록함"
+              "title": "장 초반 소폭 강세",
+              "text": "개장 직후 상승 출발하며 수주잔고 관련 업계 소식 속에 거래가 시작됨"
             },
             {
               "time": "10:30AM",
@@ -495,8 +517,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "상승분 반납, 보합권",
-              "text": "오전 중 오름폭을 모두 반납하며 전일 종가 수준인 보합권까지 내려옴"
+              "title": "상승폭 반납하며 보합",
+              "text": "오전 중 오름폭을 모두 내주며 전일 수준으로 되돌아온 채 등락 지속"
             },
             {
               "time": "1:00PM",
@@ -505,8 +527,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 소폭 확대",
-              "text": "점심 무렵 들어 소폭 하락세로 전환되며 하루 중 가장 낮은 수준까지 내려감"
+              "title": "오후 들어 약세 전환",
+              "text": "오스탈USA 인수 협상 소식에도 매수세가 붙지 않으며 소폭 하락 전환"
             },
             {
               "time": "마감",
@@ -515,45 +537,45 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": true,
               "date": "2026-12-09",
-              "title": "보합권 회복 마감",
-              "text": "오후 들어 낙폭을 다시 만회하며 전일 종가 수준인 보합권으로 올라선 채 하루를 마무리"
+              "title": "낙폭 만회하며 보합 마감",
+              "text": "오후 약세를 딛고 낙폭을 만회하며 전일 수준에서 하루 거래를 마무리"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "금호타이어, 한화에어로스페이스 아리온스멧에 에어리스 타이어 공급",
-              "original": "금호타이어, 한화에어로스페이스 아리온스멧에 에어리스 타이어 공급",
-              "source": "모터그래프",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oZ2V0QXpWeXpuMm9fUk1HVXJGQzFreFVhRkhuY0d5dlRDUHAtX3hwRG9qc0J5OWFoYVhHejZxS0ZtT0owUTd3ZGcxS2gtREhVUDdQMEZ5SVNVcEVFS1VOMlc2aXJpX1hpdEV3?oc=5",
-              "published": "2026-12-08T17:51:53+09:00"
+              "title": "[르포] K-방산 빅4, 수주잔고 100조원 밑으로...‘K-DEX’서 찾는 3대 돌파구",
+              "original": "[르포] K-방산 빅4, 수주잔고 100조원 밑으로...‘K-DEX’서 찾는 3대 돌파구",
+              "source": "코리아리포트",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxaktjbzN2NVQxcFZBRWFwYkRTdWJudHhEaGFUV3BENTctYW15WFJwc3ZIREdybm1vOTR6ZS1rXzZGN29RZE1MblZmWXltZW83SzNURHkxeGsxczdiUUVtYWtNa3ZOUHVwMnd0ZnE4cVk?oc=5",
+              "published": "2026-12-09T17:29:14+09:00"
             },
             {
-              "title": "한화에어로, 佛 방산기업과 맞손…EU 장거리 정밀타격 시장 공략",
-              "original": "한화에어로, 佛 방산기업과 맞손…EU 장거리 정밀타격 시장 공략",
-              "source": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56cW9CTHluZkp5RG5FbzVfZ2JUUnhrUEg3Q2dTM2FFS2U2NXVWdHA3YTF6WDBCTEh6QTFmU1VCdVpBU0hMZ0tuN3lFb3BWZ2QzUlBjbDZkM2pXZDJnWnpKdkIyOGE?oc=5",
-              "published": "2026-12-08T17:45:41+09:00"
+              "title": "한화에어로스페이스, 오스탈USA 인수 실사 마무리·협상 진행",
+              "original": "한화에어로스페이스, 오스탈USA 인수 실사 마무리·협상 진행",
+              "source": "데일리바이트",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0d5Y0F5c1lkVFY0ZERVYkY1YUxDZTFRYTNBdEhucV9La25ERFZYYjg1NzZ0YmcxdHlHVWRhcmFmZlpmRU5fTzJkZXgxMk91TllfMHVVWVY0Q2x4OXJyZ1lvRjlGV3lmbkhxMXliY1htc0tQXzlQWFlDUXdOYzMtZl9wSDRZSE5sREFRUGI1Sll3aXAtOEE?oc=5",
+              "published": "2026-12-09T17:24:53+09:00"
             },
             {
-              "title": "[현장] 한화, 위성·AI DC·저궤도통신 '우주 인프라' 전면에…드론·대드론 통합 솔루션 제시",
-              "original": "[현장] 한화, 위성·AI DC·저궤도통신 '우주 인프라' 전면에…드론·대드론 통합 솔루션 제시",
-              "source": "한국금융신문",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlNnlhWU04T1BIdjhuRkFzcE43d0hCeGkxRzNSalZad3IzZkd0Z1Y3aVhLdGdRbXVGZGRjLVlJQi1Yd2xfendINEctdWJfWmx2RnJaMEd1TjIwOEJJZDhRRXh0WXJDRmE2MV95eGxkT25EemxQa2tvT3lSM3k?oc=5",
-              "published": "2026-12-08T17:43:02+09:00"
+              "title": "한화에어로, 오스탈USA 인수 실사 마무리…계약 조건 협상 중",
+              "original": "한화에어로, 오스탈USA 인수 실사 마무리…계약 조건 협상 중",
+              "source": "뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0aUNIVVM3VkN2QW9xTzFVZWJNMUZLdmktTm0yT1ZJM3NsaUJQWGRycTNCYTg0RUhEbjhxWkJ6M2hXV3lCbnJjaDJpN2t5dmNEMzlhemozNDM5SXNi?oc=5",
+              "published": "2026-12-09T17:24:00+09:00"
             }
           ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - CES 신기술·사운드바 공개 예고",
-          "body": "LG전자는 CES 2027에서 가로 950mm 사운드바와 모니터 한 대를 여러 대처럼 쓰는 신기술을 공개할 것이라는 소식 속에 +1.33% 오른 <b>152,100원</b> 마감. 고객 편의·혜택 확대 전략도 함께 부각되며 투자심리가 개선된 모습이다.",
-          "pct": 1.33,
-          "price": 152100.0,
-          "prev_close": 150100.0,
+          "title": "LG전자 - 삼성 모덱서스 인수에 밀려 하락",
+          "body": "LG전자는 삼성전자가 19조원 규모 모덱서스 인수로 AIDC 냉각 패권경쟁에 불을 지피며 경쟁 구도가 부각된 가운데 -2.04% 내린 <b>149,000원</b> 마감.",
+          "pct": -2.04,
+          "price": 149000.0,
+          "prev_close": 152100.0,
           "currency": "KRW",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "9:10AM",
@@ -563,7 +585,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후 2%대 초반 하락으로 출발하며 약세 흐름 속에 거래가 시작됨"
+              "text": "개장 직후 하락세로 시작하며 낙폭이 2%를 웃돈 채 거래가 시작됨"
             },
             {
               "time": "10:30AM",
@@ -572,8 +594,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 152100.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 점차 축소",
-              "text": "오전 중 저가 매수세가 유입되며 하락폭이 서서히 줄어드는 모습을 보임"
+              "title": "낙폭 축소되며 반등",
+              "text": "오전 중 하락폭이 점차 줄어들며 낙폭을 상당 부분 만회하는 흐름"
             },
             {
               "time": "1:00PM",
@@ -582,55 +604,55 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 152100.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 축소 지속",
-              "text": "점심 시간대까지 하락폭을 더 줄이며 하루 중 가장 높은 수준까지 접근함"
+              "title": "오후 들어 낙폭 최소화",
+              "text": "점심 무렵까지 반등세가 이어지며 하루 중 가장 양호한 수준까지 회복"
             },
             {
               "time": "마감",
-              "price": 148800.0,
-              "pct": -2.17,
+              "price": 149000.0,
+              "pct": -2.04,
               "prev_close": 152100.0,
               "is_close": true,
               "date": "2026-12-09",
-              "title": "낙폭 재확대 마감",
-              "text": "오후 들어 반등분을 모두 반납하며 하루 중 가장 큰 낙폭으로 마감함"
+              "title": "막판 낙폭 재확대",
+              "text": ""
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "[전자 레이더] LG전자·삼성전자, 고객 편의·혜택 확대…소형 사운드바·월렛 100조",
-              "original": "[전자 레이더] LG전자·삼성전자, 고객 편의·혜택 확대…소형 사운드바·월렛 100조",
-              "source": "더밸류뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwUDhubDVNYzJRT2Y1ZElVYXRUZlFueENRbVFDT1ZSQVktckhIV0EzM0M2UTVucnRBWk1PNVA0eUVmN1ZEQUNhb25BSG5mT2tIM2Nv?oc=5",
-              "published": "2026-12-08T17:57:01+09:00"
+              "title": "이재용, 美 모덱서스 19조 인수 ‘빅딜’… 삼성 vs LG, AIDC 냉각 ‘패권경쟁’ 점화",
+              "original": "이재용, 美 모덱서스 19조 인수 ‘빅딜’… 삼성 vs LG, AIDC 냉각 ‘패권경쟁’ 점화",
+              "source": "CEO스코어데일리",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5INXZRel9NWHBSajdvazJVNk91ZEE1ZWJEMzcxMThnSTIta2h6YlduUGhTWGoxdEs3b0dkNlh3VFFId3BSekRZY1luam5CT3I3dXZBNXR3N3dIbXJIV29kRGotbUo4T0M3?oc=5",
+              "published": "2026-12-09T17:37:49+09:00"
             },
             {
-              "title": "[기업 소식] LG전자, CES 2027서 가로 950mm 사운드바 공개한다…영원무역은 인도 '패션시티' MOU 外",
-              "original": "[기업 소식] LG전자, CES 2027서 가로 950mm 사운드바 공개한다…영원무역은 인도 '패션시티' MOU 外",
-              "source": "데일리팝",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SU5wc2V2ak53R3ZTY0ZlcExta0R0bUFXdjgzdmZYakxPaWZnOW5yZ3ktc2N1WldETVdKRkhWbkVwV011ekJVUy0zM051NUwxYzdaZlN6TEl4YjFKN1VXZndoUmhhcGtL?oc=5",
-              "published": "2026-12-08T17:51:00+09:00"
+              "title": "LG전자, ‘스위치 룸’으로 연애 리얼리티 신작 첫 공개…“새로운 K-콘텐츠 유통 전면에”",
+              "original": "LG전자, ‘스위치 룸’으로 연애 리얼리티 신작 첫 공개…“새로운 K-콘텐츠 유통 전면에”",
+              "source": "https://www.ppss.kr/",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNEktTHRDaDVabzQ3NUxXN1NmRTFQRW9mUlhvY01vMWljbFNvUzl0c0kxS0F4TVhCdWVLNnk2WVdTYS13eG1TLWdWdDR2UXV4TjZ6Q0lrSThiM1Eyd1FEOHJGa3A?oc=5",
+              "published": "2026-12-09T17:26:22+09:00"
             },
             {
-              "title": "[단독]LG전자, 모니터 한 대를 여러 대처럼…CES서 신기술 선보이나",
-              "original": "[단독]LG전자, 모니터 한 대를 여러 대처럼…CES서 신기술 선보이나",
-              "source": "이데일리",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVdXQTN2SEQzT1BJWkRWSVdHV2dGMWtzMTRRZkpXcHpCWWNNOS1JQ0t0d1BHMmJhQklRU3otNWE0aTg0b3oxMTMxa1MyakVlMDVnQmZCelVaLXBxdDR5bHJnTVFpaURuMVI1U1lFbGFCUGZmTU1ld2VKcGhLTndhMw?oc=5",
-              "published": "2026-12-08T17:46:40+09:00"
+              "title": "LG유플러스, 6G 통신망에 AI 심는다…LG전자·엔비디아와 지능형 인프라 구축",
+              "original": "LG유플러스, 6G 통신망에 AI 심는다…LG전자·엔비디아와 지능형 인프라 구축",
+              "source": "더트래커",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIY3NlajFtSkE3VFRlSV94Sy1nWUtHN3VQRjJWSTdGYXJlVXF1aDVtMGVRb2JtSmN4NHd3MnlCaXFTRHUzdEFuTVVicDlYX0xvZkV0Ym9MbHE?oc=5",
+              "published": "2026-12-09T17:24:25+09:00"
             }
           ]
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - 재료 없이 소폭 상승",
-          "body": "현대차는 특별한 재료 없이 +0.93% 오른 <b>270,500원</b> 마감.",
-          "pct": 0.93,
-          "price": 270500.0,
-          "prev_close": 268000.0,
+          "title": "현대차 - 넥쏘 주행거리 기네스 신기록",
+          "body": "현대차는 넥쏘가 1회 충전으로 1,469㎞를 주행해 수소차 기네스 기록을 경신했다는 소식 속에 +1.48% 오른 <b>274,500원</b> 마감. 더 뉴 싼타페 공개도 맞물리며 신차 모멘텀이 부각되는 모습이다.",
+          "pct": 1.48,
+          "price": 274500.0,
+          "prev_close": 270500.0,
           "currency": "KRW",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "slots": [
             {
               "time": "9:10AM",
@@ -639,8 +661,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "보합권 장 초반",
-              "text": "개장 시점에는 전일 종가와 같은 보합 수준에서 거래가 시작됨"
+              "title": "장 초반 보합 출발",
+              "text": "개장 직후 전일과 비슷한 수준에서 거래가 시작되며 큰 변동 없이 출발"
             },
             {
               "time": "10:30AM",
@@ -649,8 +671,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "상승 전환, 오름폭 확대",
-              "text": "오전 들어 상승세로 전환되며 1%대 중반까지 오름폭이 점차 커짐"
+              "title": "오전 들어 상승 전환",
+              "text": "오전 중 매수세가 유입되며 상승폭을 키워 1%대 오름세로 올라섬"
             },
             {
               "time": "1:00PM",
@@ -659,27 +681,48 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "오름폭 추가 확대",
-              "text": "낮 시간대 PBV 신기술 공개 소식 속에 오름폭이 더 커지며 장중 고점에 근접함"
+              "title": "오후 들어 상승폭 확대",
+              "text": "넥쏘 기네스 기록 소식 등이 전해지며 점심 무렵 하루 중 최고 상승폭 기록"
             },
             {
               "time": "마감",
-              "price": 275000.0,
-              "pct": 1.66,
+              "price": 274500.0,
+              "pct": 1.48,
               "prev_close": 270500.0,
               "is_close": true,
               "date": "2026-12-09",
-              "title": "상승폭 다소 축소 마감",
-              "text": "장 막판 상승분 일부를 반납했으나 1%대 중반 오름세를 유지한 채 마감함"
+              "title": "상승폭 일부 반납",
+              "text": "장 후반 들어 오름폭이 다소 줄었으나 강세 흐름을 유지한 채 거래 마감"
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "현대차 넥쏘, 1회 충전 1468.95㎞ 주행… 수소차 기네스 기록 경신",
+              "original": "현대차 넥쏘, 1회 충전 1468.95㎞ 주행… 수소차 기네스 기록 경신",
+              "source": "IT조선",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaXFhSDhERXBrU1ZBaVV3c2dlYTFLdzRVQzN6dEpXVGx5YTh5MExvVHFUa3VfcUdvaE5RT3ZKT0d2R05PTjFLRUpQcnJta1BxMlBxNl8zMXF0aHJyZTloaGhERDYxaHBzVzRLallnM1bSAXRBVV95cUxORndkczE2bjliaW1WcTVULTZLTkhCSzFHcE5ldmYzUUNsQk5QbnhDZGYtcXRka3pabDJRTzR4ZUpRX2FWLUVnNDVXVWdGZVEzTWFrcWM3enczeEZ4c3NaV1JiMnpBaXo2cWxVVmlnVEtaeE5hNA?oc=5",
+              "published": "2026-12-09T17:48:08+09:00"
+            },
+            {
+              "title": "현대차 넥쏘, 1회 충전으로 1469㎞ 달렸다…기네스 신기록",
+              "original": "현대차 넥쏘, 1회 충전으로 1469㎞ 달렸다…기네스 신기록",
+              "source": "매일일보",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JTUVhcHlYdTkyS0xScm4tN2ttM1pQbmY1TkdhQWpoOTVOaV9kcGpvUXJySmFLbEZ1TFoyOUxCbXUyc1lmMzdES0VLSUhzSHJxSHVSY1lKMzNaNnBzY3EwcklvWFU?oc=5",
+              "published": "2026-12-09T17:32:14+09:00"
+            },
+            {
+              "title": "현대차, '더 뉴 싼타페' 공개…외관·실내 확 달라졌다",
+              "original": "현대차, '더 뉴 싼타페' 공개…외관·실내 확 달라졌다",
+              "source": "뉴스저널리즘",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPb29GRm8yV0NnVVFhck1NWUNvUGkxZl9va2k3dC1UVHZQejgzTFNyZFd5bTNTZk4zNVlNTlFwSkNnX2dLU2d5QVJsdHRDX0JSeGtDck1waTRWbkc1OHlUWFpMQ2RLcVA1OEtz?oc=5",
+              "published": "2026-12-09T17:28:10+09:00"
+            }
+          ]
         }
       ],
-      "markdown": "briefings/2026-12-08-kr.md",
-      "refreshed_at": "2026-12-08 18:01:04 KST",
-      "slots_refreshed_at": "2026-12-09 15:40:49 KST"
+      "markdown": "briefings/2026-12-09-kr.md",
+      "refreshed_at": "2026-12-09 18:00:58 KST"
     }
   }
 };
