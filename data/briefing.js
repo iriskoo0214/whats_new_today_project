@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-09 11:29:45 KST",
+  "generated_at": "2026-12-09 13:10:45 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -354,17 +354,27 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후 약세로 시작해 낙폭이 적지 않은 상태로 오전장이 흘러감"
+              "text": "특별한 재료 없이 장 시작과 함께 하락 출발하며 2%대 중반 낙폭을 기록함"
             },
             {
               "time": "10:30AM",
-              "price": 1239000.0,
-              "pct": -2.44,
+              "price": 1240000.0,
+              "pct": -2.36,
               "prev_close": 1270000.0,
               "is_close": false,
               "date": "2026-12-09",
               "title": "낙폭 소폭 축소",
-              "text": "R&D센터 건축허가 완료 소식이 전해졌으나 낙폭을 일부 줄이는 데 그치며 약세 유지 중"
+              "text": "오전 중반 들어 하락폭이 다소 줄어들며 낙폭을 소폭 만회하는 흐름이 이어짐"
+            },
+            {
+              "time": "12:50PM",
+              "price": 1241000.0,
+              "pct": -2.28,
+              "prev_close": 1270000.0,
+              "is_close": false,
+              "date": "2026-12-09",
+              "title": "보합권 등락 지속",
+              "text": "점심 무렵까지 큰 변동 없이 비슷한 낙폭 수준에서 등락을 거듭하며 횡보 중"
             }
           ],
           "slot_total": 4,
@@ -383,13 +393,13 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "9:10AM",
-              "price": 181900.0,
-              "pct": -2.73,
+              "price": 181800.0,
+              "pct": -2.78,
               "prev_close": 187000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "장 초반 큰 폭 하락",
-              "text": "개장 직후 큰 폭으로 밀리며 약세 흐름으로 오전장을 시작함"
+              "title": "장 초반 약세 출발",
+              "text": "특별한 호재 없이 장이 시작되며 2%대 후반 하락폭으로 출발해 약세 흐름 보임"
             },
             {
               "time": "10:30AM",
@@ -398,8 +408,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 187000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 다소 줄어",
-              "text": "모덱서스 인수 소식이 전해진 뒤 관련주가 들썩였지만 정작 낙폭은 소폭 줄이는 데 그침"
+              "title": "낙폭 다소 만회",
+              "text": "오전 중반 들어 하락폭이 다소 줄어들며 장 초반 대비 낙폭을 일부 회복함"
+            },
+            {
+              "time": "12:50PM",
+              "price": 182200.0,
+              "pct": -2.57,
+              "prev_close": 187000.0,
+              "is_close": false,
+              "date": "2026-12-09",
+              "title": "美 모덱서스 인수 소식",
+              "text": "미국 냉각 기업 모덱서스 인수 소식이 전해졌으나 낙폭 축소세가 다시 소폭 둔화됨"
             }
           ],
           "slot_total": 4,
@@ -445,8 +465,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "상승 반납하며 보합",
-              "text": "장 초반 상승 출발했으나 오전 중 상승분을 반납하며 전일 수준으로 내려옴"
+              "title": "장 초반 소폭 상승",
+              "text": "장 시작 후 1%대 초반 상승하며 강세로 출발했으나 상승폭은 크지 않았음"
             },
             {
               "time": "10:30AM",
@@ -455,8 +475,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "보합권서 등락 지속",
-              "text": "다연장체계 협력과 유럽 공장 검토 소식이 이어졌지만 가격은 보합권에서 큰 움직임 없이 유지 중"
+              "title": "상승분 반납하며 보합",
+              "text": "오전 중반 들어 상승분을 모두 반납하고 전일 수준에서 보합 흐름으로 전환됨"
+            },
+            {
+              "time": "12:50PM",
+              "price": 712000.0,
+              "pct": -0.56,
+              "prev_close": 716000.0,
+              "is_close": false,
+              "date": "2026-12-09",
+              "title": "약보합으로 전환",
+              "text": "유럽 방산 협력 관련 현장 발언이 전해진 가운데 소폭 하락 전환하며 약세 이어감"
             }
           ],
           "slot_total": 4,
@@ -503,7 +533,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-09",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후 약세로 시작하며 하루 중 낮은 구간에서 흐름이 이어짐"
+              "text": "특별한 재료 없이 장 시작과 함께 2%대 초반 하락하며 약세로 출발함"
             },
             {
               "time": "10:30AM",
@@ -512,8 +542,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 152100.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "낙폭 다소 줄어",
-              "text": "오픈AI 한국대표 선임 소식 등이 전해진 가운데 오전 들어 낙폭을 다소 줄이며 반등 시도 중"
+              "title": "낙폭 점차 축소",
+              "text": "오전 중반 들어 하락폭이 눈에 띄게 줄어들며 낙폭 축소 흐름이 이어짐"
+            },
+            {
+              "time": "12:50PM",
+              "price": 150900.0,
+              "pct": -0.79,
+              "prev_close": 152100.0,
+              "is_close": false,
+              "date": "2026-12-09",
+              "title": "오픈AI 대표 선임 소식",
+              "text": "전 부사장의 오픈AI 한국 대표 선임 소식이 전해진 뒤 낙폭이 더욱 줄어드는 모습"
             }
           ],
           "slot_total": 4,
@@ -559,8 +599,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "보합 출발 후 상승 전환",
-              "text": "장 초반 보합권에서 출발해 오전 들어 서서히 상승 흐름으로 방향을 잡아감"
+              "title": "장 초반 보합 출발",
+              "text": "전일 대비 큰 변화 없이 보합권에서 장을 시작하며 눈에 띄는 움직임 없었음"
             },
             {
               "time": "10:30AM",
@@ -569,8 +609,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270500.0,
               "is_close": false,
               "date": "2026-12-09",
-              "title": "상승폭 키우며 강세",
-              "text": "PBV 신기술 공개 소식이 이어진 가운데 오전 중 상승폭을 키우며 하루 중 높은 구간을 유지 중"
+              "title": "오전 중 상승 전환",
+              "text": "오전 들어 상승폭을 키우며 보합권에서 벗어나 뚜렷한 강세로 전환됨"
+            },
+            {
+              "time": "12:50PM",
+              "price": 277000.0,
+              "pct": 2.4,
+              "prev_close": 270500.0,
+              "is_close": false,
+              "date": "2026-12-09",
+              "title": "상승폭 확대 지속",
+              "text": "미래차 기술 공개 및 PBV 전시 소식이 이어지는 가운데 상승폭이 하루 중 가장 크게 벌어짐"
             }
           ],
           "slot_total": 4,
@@ -579,7 +629,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-08-kr.md",
       "refreshed_at": "2026-12-08 18:01:04 KST",
-      "slots_refreshed_at": "2026-12-09 11:29:45 KST"
+      "slots_refreshed_at": "2026-12-09 13:10:45 KST"
     }
   }
 };
