@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-10 09:20:54 KST",
+  "generated_at": "2026-12-10 10:40:39 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -361,14 +361,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-09",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1300000.0,
-              "pct": 5.78,
+              "time": "9:10AM",
+              "price": 1311000.0,
+              "pct": 6.67,
               "prev_close": 1229000.0,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "장 초반 급등 출발",
-              "text": "美 긴축 우려를 딛고 엔비디아·브로드컴發 호재에 힘입어 장 초반부터 큰 폭으로 뛰어오름"
+              "title": "급등 출발 후 숨고르기",
+              "text": "장 초반 큰 폭으로 뛰어오른 뒤 상승폭이 눈에 띄게 줄어드는 흐름이 이어짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1269000.0,
+              "pct": 3.25,
+              "prev_close": 1229000.0,
+              "is_close": false,
+              "date": "2026-12-10",
+              "title": "상승폭 축소 지속",
+              "text": "코스피 동반 강세 속에서도 자사주 매입 막바지 우려가 전해지며 오름폭이 절반 가까이 줄어듦"
             }
           ],
           "slot_total": 4,
@@ -408,14 +418,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-09",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 190100.0,
-              "pct": 4.22,
+              "time": "9:10AM",
+              "price": 191200.0,
+              "pct": 4.82,
               "prev_close": 182400.0,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "장 초반 강세 출발",
-              "text": "19조원 규모 역대 최대 인수 소식과 美 반도체 훈풍이 겹치며 장 초반부터 상승폭을 키움"
+              "title": "강세 출발 후 상승폭 둔화",
+              "text": "장 초반 가파르게 오르던 흐름이 시간이 지나며 상승폭을 상당 부분 반납하는 모습"
+            },
+            {
+              "time": "10:20AM",
+              "price": 185650.0,
+              "pct": 1.78,
+              "prev_close": 182400.0,
+              "is_close": false,
+              "date": "2026-12-10",
+              "title": "빅딜 소식에도 오름폭 축소",
+              "text": "19조원대 투자 소식이 전해졌지만 상승세를 지키지 못하고 오전 중 상승폭이 크게 줄어듦"
             }
           ],
           "slot_total": 4,
@@ -455,14 +475,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-09",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 730000.0,
-              "pct": 1.96,
+              "time": "9:10AM",
+              "price": 726000.0,
+              "pct": 1.4,
               "prev_close": 716000.0,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "장 초반 완만한 상승",
-              "text": "에어리스 타이어 공급 소식과 방산 솔루션 공개 소식이 나온 가운데 장 초반 완만하게 오름세"
+              "title": "완만한 강세 유지 중",
+              "text": "장 초반부터 꾸준한 오름세를 이어가며 소폭이지만 상승폭을 유지하는 흐름"
+            },
+            {
+              "time": "10:20AM",
+              "price": 729000.0,
+              "pct": 1.82,
+              "prev_close": 716000.0,
+              "is_close": false,
+              "date": "2026-12-10",
+              "title": "방산 수출 소식에 상승폭 확대",
+              "text": "노르웨이向 포탑 시뮬레이터 공급 소식이 잇따라 전해지며 오전 중 오름폭이 더 커짐"
             }
           ],
           "slot_total": 4,
@@ -502,14 +532,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-09",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 154300.0,
-              "pct": 3.56,
+              "time": "9:10AM",
+              "price": 158000.0,
+              "pct": 6.04,
               "prev_close": 149000.0,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "장 초반 상승세 지속",
-              "text": "AI 데이터센터 냉각 협력과 디스플레이 서비스 구축 소식이 이어지며 장 초반부터 상승세 유지 중"
+              "title": "급등 후 상승폭 반납",
+              "text": "장 초반 가파르게 뛰어올랐던 흐름이 시간이 지나며 상승폭을 상당 부분 줄여감"
+            },
+            {
+              "time": "10:20AM",
+              "price": 154800.0,
+              "pct": 3.89,
+              "prev_close": 149000.0,
+              "is_close": false,
+              "date": "2026-12-10",
+              "title": "냉각 경쟁 속 오름폭 둔화",
+              "text": "중국 TV 시장 침투 우려와 AI 냉각 경쟁 기사가 나온 가운데 상승세가 눈에 띄게 약해짐"
             }
           ],
           "slot_total": 4,
@@ -549,14 +589,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-09",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 280000.0,
-              "pct": 2.0,
+              "time": "9:10AM",
+              "price": 282000.0,
+              "pct": 2.73,
               "prev_close": 274500.0,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "장 초반 완만한 오름세",
-              "text": "디자인 전시 연장 소식이 나온 가운데 별다른 변수 없이 장 초반 완만한 오름세를 이어가는 중"
+              "title": "강세 출발 후 오름폭 축소",
+              "text": "장 초반 상승세로 출발했으나 시간이 지나며 오름폭이 점차 줄어드는 흐름을 보임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 277500.0,
+              "pct": 1.09,
+              "prev_close": 274500.0,
+              "is_close": false,
+              "date": "2026-12-10",
+              "title": "투자 소식에도 상승탄력 둔화",
+              "text": "새만금 대규모 투자 소식이 전해졌음에도 상승폭을 지키지 못하고 오전 중 더 축소됨"
             }
           ],
           "slot_total": 4,
@@ -587,7 +637,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-09-kr.md",
       "refreshed_at": "2026-12-09 18:00:58 KST",
-      "slots_refreshed_at": "2026-12-10 09:20:54 KST"
+      "slots_refreshed_at": "2026-12-10 10:40:39 KST"
     }
   }
 };
