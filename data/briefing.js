@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-11 09:20:52 KST",
+  "generated_at": "2026-12-11 10:40:51 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -361,14 +361,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-10",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1188000.0,
-              "pct": -6.31,
+              "time": "9:10AM",
+              "price": 1182000.0,
+              "pct": -6.78,
               "prev_close": 1268000.0,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "장 초반 급락, 사이드카",
-              "text": "AI 인프라 자금조달 우려가 확산되며 개장 직후부터 낙폭이 커졌고, 코스피 전체에 매도 사이드카가 발동될 정도로 시장 전반이 흔들림"
+              "title": "장 초반 급락 출발",
+              "text": "개장 직후 큰 폭으로 밀리며 하루 중 저점권에서 거래가 시작됨"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1191000.0,
+              "pct": -6.07,
+              "prev_close": 1268000.0,
+              "is_close": false,
+              "date": "2026-12-11",
+              "title": "낙폭 다소 축소",
+              "text": "미국 집단소송 관련 소식 속에서도 저가 매수세 유입되며 낙폭을 일부 줄여감"
             }
           ],
           "slot_total": 4,
@@ -408,14 +418,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-10",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 178200.0,
-              "pct": -4.65,
+              "time": "9:10AM",
+              "price": 177500.0,
+              "pct": -5.03,
               "prev_close": 186900.0,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "동반 급락 출발",
-              "text": "AI 자금난 우려가 다시 불거지며 개장과 동시에 낙폭이 커졌고, SK하이닉스와 함께 급락하며 코스피 매도 사이드카까지 촉발됨"
+              "title": "장 초반 약세 지속",
+              "text": "개장 초반부터 큰 폭 하락세로 출발하며 약세 흐름이 이어짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 178000.0,
+              "pct": -4.76,
+              "prev_close": 186900.0,
+              "is_close": false,
+              "date": "2026-12-11",
+              "title": "낙폭 소폭 회복",
+              "text": "특별배당 관련 ETF 소식이 전해진 가운데 저점 대비 낙폭을 소폭 만회하는 모습"
             }
           ],
           "slot_total": 4,
@@ -455,14 +475,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-10",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 725000.0,
-              "pct": 0.42,
+              "time": "9:10AM",
+              "price": 719000.0,
+              "pct": -0.42,
               "prev_close": 722000.0,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "수출 소식에 강보합",
-              "text": "노르웨이向 K9 포탑 시뮬레이터 수출과 지상무기체계 공개 소식이 장 초반부터 이어지며 보합권에서 소폭 오름세를 유지 중"
+              "title": "장 초반 보합권 유지",
+              "text": "개장 직후에는 전일 수준과 큰 차이 없이 보합권에서 움직임을 이어감"
+            },
+            {
+              "time": "10:20AM",
+              "price": 704000.0,
+              "pct": -2.49,
+              "prev_close": 722000.0,
+              "is_close": false,
+              "date": "2026-12-11",
+              "title": "오전 들어 낙폭 확대",
+              "text": "신무기 공개 소식에도 매수세가 붙지 않으며 오전 들어 하락폭이 점차 커짐"
             }
           ],
           "slot_total": 4,
@@ -502,14 +532,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-10",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 145200.0,
-              "pct": -6.32,
+              "time": "9:10AM",
+              "price": 144200.0,
+              "pct": -6.97,
               "prev_close": 155000.0,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "해킹 조사에 급락",
-              "text": "계열사 연쇄 해킹에 정부 합동조사단까지 꾸려졌다는 소식이 전해지며 장 초반부터 낙폭이 크게 벌어진 채 출발함"
+              "title": "장 초반 큰 폭 하락",
+              "text": "개장과 동시에 낙폭이 크게 벌어지며 하루 중 저점에서 거래가 시작됨"
+            },
+            {
+              "time": "10:20AM",
+              "price": 148100.0,
+              "pct": -4.45,
+              "prev_close": 155000.0,
+              "is_close": false,
+              "date": "2026-12-11",
+              "title": "낙폭 상당폭 축소",
+              "text": "침해사고 조사 소식이 나온 가운데서도 매수세가 유입되며 낙폭을 크게 줄여감"
             }
           ],
           "slot_total": 4,
@@ -549,14 +589,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-10",
           "slots": [
             {
-              "time": "9:00AM",
+              "time": "9:10AM",
               "price": 266000.0,
               "pct": -4.32,
               "prev_close": 278000.0,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "보안 우려 속 약세",
-              "text": "해킹 우려로 그룹 차원의 보안 투자 확대 소식이 전해진 가운데 장 초반부터 낙폭이 크게 벌어지며 약세로 출발함"
+              "title": "장 초반 약세 출발",
+              "text": "개장 직후 하락폭이 크게 벌어지며 하루 중 저점 부근에서 거래가 시작됨"
+            },
+            {
+              "time": "10:20AM",
+              "price": 273500.0,
+              "pct": -1.62,
+              "prev_close": 278000.0,
+              "is_close": false,
+              "date": "2026-12-11",
+              "title": "낙폭 빠르게 축소",
+              "text": "원전 비중 확대 기대 등 우호적 소식 속에 오전 중 낙폭을 상당 부분 만회함"
             }
           ],
           "slot_total": 4,
@@ -587,7 +637,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-10-kr.md",
       "refreshed_at": "2026-12-10 18:01:03 KST",
-      "slots_refreshed_at": "2026-12-11 09:20:52 KST"
+      "slots_refreshed_at": "2026-12-11 10:40:51 KST"
     }
   }
 };
