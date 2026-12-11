@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-11 18:00:59 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-11 23:10:58 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 283.5899963378906,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "양자사업 기대에도 약세",
-              "text": "2030년 양자사업 잔고 50억달러 전망에도 퀀텀 데이 당일 시장 매도세 속에 상승분을 지키지 못함"
+              "title": "장중 강세 흐름",
+              "text": "퀀텀 매출 기대감에 투자자 관심이 쏠리며 장중 상승세를 이어가는 모습이 포착됨"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 283.5899963378906,
               "is_close": true,
               "date": "2026-12-10",
-              "title": "하락폭 확대 마감",
-              "text": "300억 달러 퀀텀 목표 제시에도 디웨이브·IonQ 동반 약세 속 낙폭을 키우며 거래를 마침"
+              "title": "상승분 반납 마감",
+              "text": "퀀텀 사업성 부각 소식에도 막판 매도세가 몰리며 장중 오름폭을 모두 반납하고 약세로 전환"
             }
           ],
           "slot_total": 2,
@@ -109,7 +109,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-10",
               "title": "약세 흐름 지속",
-              "text": "특별한 악재성 헤드라인 없이 보안 업데이트, 게임 호환 소식 정도만 전해진 가운데 하락세가 이어짐"
+              "text": "AI 거래 둘러싼 엇갈린 전망과 보안 취약점 이슈가 겹치며 하락세가 이어지는 중"
             },
             {
               "time": "마감",
@@ -118,8 +118,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 457.8900146484375,
               "is_close": true,
               "date": "2026-12-10",
-              "title": "낙폭 키우며 마감",
-              "text": "장 초반 약세가 오후까지 이어지며 하루 중 가장 큰 폭의 하락으로 거래를 마무리함"
+              "title": "낙폭 확대 마감",
+              "text": "오픈AI 매출 목표 미달 우려까지 겹치며 장 후반 낙폭이 하루 중 가장 크게 벌어진 채 마무리"
             }
           ],
           "slot_total": 2,
@@ -165,8 +165,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 32.16999816894531,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "퀀텀 랠리 재조명",
-              "text": "CEO의 대담한 성능 발언과 장기 유망주로 꼽힌 소식이 있었으나 시장 전반 매도세에 눌림"
+              "title": "시장 전반 약세 동조",
+              "text": "양자주 전반의 조정 흐름 속에 고점 대비 큰 폭 하락한 상태가 장중 내내 이어지는 모습"
             },
             {
               "time": "마감",
@@ -175,8 +175,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 32.16999816894531,
               "is_close": true,
               "date": "2026-12-10",
-              "title": "낙폭 확대 마감",
-              "text": "IBM 퀀텀 데이 효과가 디웨이브와 함께 시장 매도세에 빛바래며 하락폭을 키워 거래를 마감"
+              "title": "낙폭 키우며 마감",
+              "text": "유타주 계약 체결 소식에도 반등 힘을 받지 못하고 장 후반 들어 하락폭이 더 커짐"
             }
           ],
           "slot_total": 2,
@@ -222,8 +222,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 132.82000732421875,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "매도세 속 낙폭 확대",
-              "text": "엔비디아發 매도세로 다우지수가 11월 초 이후 최악의 하루를 기록할 만큼 전반적 약세가 두드러짐"
+              "title": "약세 국면 지속",
+              "text": "황 CEO 복귀 이전 수준으로 되돌아갔다는 평가 속에 하락 흐름이 좀처럼 꺾이지 않음"
             },
             {
               "time": "마감",
@@ -232,8 +232,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 132.82000732421875,
               "is_close": true,
               "date": "2026-12-10",
-              "title": "하루 중 최대 낙폭",
-              "text": "오후장 특징주로 거론되는 가운데서도 반등 없이 하락폭을 키우며 장을 마무리함"
+              "title": "낙폭 확대 마감",
+              "text": "델 쇼크와 AI 거래 비관론까지 겹치며 장 후반 들어 하락폭이 하루 중 가장 크게 벌어짐"
             }
           ],
           "slot_total": 2,
@@ -279,8 +279,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.329999923706055,
               "is_close": false,
               "date": "2026-12-10",
-              "title": "BofA 선회에도 약세",
-              "text": "뱅크오브아메리카가 리스크 대비 보상 매력을 언급하며 입장을 선회했으나 낙폭은 줄지 못함"
+              "title": "하락세 이어짐",
+              "text": "약세론 완화 평가에도 투자심리가 살아나지 못하며 하락 흐름이 계속 이어지는 모습"
             },
             {
               "time": "마감",
@@ -289,8 +289,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.329999923706055,
               "is_close": true,
               "date": "2026-12-10",
-              "title": "저가 매수세 유입",
-              "text": "장중 큰 폭 하락 이후 저가 매수세가 유입되며 다음날 초반 반등하는 흐름으로 이어짐"
+              "title": "저점 찍고 반등",
+              "text": "장중 큰 폭 밀렸다가 투자자 관심이 몰리며 마감 무렵 낙폭을 상당폭 되돌리는 흐름"
             }
           ],
           "slot_total": 2,
@@ -320,7 +320,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-11-us.md",
-      "refreshed_at": "2026-12-11 07:00:59 KST"
+      "refreshed_at": "2026-12-11 07:00:59 KST",
+      "slots_refreshed_at": "2026-12-11 23:10:58 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
