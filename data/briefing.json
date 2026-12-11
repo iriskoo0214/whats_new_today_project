@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11 23:53:36 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-12 07:00:54 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 12. 11. 7:00AM",
+      "label": "미국 증시 요약 2026. 12. 12. 7:00AM",
       "chips": [
         "전체",
         "IBM",
@@ -21,27 +21,27 @@
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 0종목 상승, 5종목 하락 — IBM이 -1.84%로 낙폭이 가장 작았고 아이온큐가 -6.68%로 가장 부진했습니다.",
-      "market_headline": "AI 자금난·연준 긴축 공포에 다우 3.13% 급락",
+      "headline": "해외 5종목 중 2종목 상승, 3종목 하락 — 엔비디아가 +1.56%로 가장 많이 올랐고 아이온큐가 -3.40%로 가장 부진했습니다.",
+      "market_headline": "네타냐후 퇴진 소식에 국제유가 6% 급락…반도체주 반등에 나스닥 1.09%↑",
       "market_card": {
-        "title": "3대 지수 동반 급락 마감...다우 1586p 폭락, 나스닥도 3.03%↓",
+        "title": "뉴욕증시 혼조 마감...다우 약세에도 나스닥 1.09% 반등",
         "bullets": [
-          "브로드컴 8%대 급등에도 AI주 전반 투매",
-          "위험자산 투매에 달러·채권 동반 강세",
-          "CPI 둔화에도 연준 긴축 공포에 급락세"
+          "반도체주 저가 매수세에 기술주 반등 주도",
+          "국제유가 6% 급락에 국채금리·달러 동반 하락",
+          "연준, 8월래 첫 단기국채 매입 100억달러"
         ]
       },
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - 퀀텀 데이에도 3%대 하락",
-          "body": "IBM은 2030년 양자사업 잔고 약 50억달러, 300억 달러 퀀텀 목표 등 긍정적 전망을 내놓았음에도 -1.84% 내린 <b>278.38달러</b> 마감. 디웨이브, IonQ 등 양자 관련주 전반이 시장 매도세에 동반 하락하며 퀀텀 데이 행사 효과가 빛바랜 모습이다.",
-          "pct": -1.84,
-          "price": 278.3800048828125,
-          "prev_close": 283.5899963378906,
+          "title": "IBM - 퀀텀 300억달러 보수적 전망",
+          "body": "IBM은 CEO가 퀀텀 매출 전망치 300억 달러를 보수적인 수치라고 언급했음에도 -1.11% 내린 <b>275.30달러</b> 마감. 뱅크오브아메리카가 IBM 주식에 강력한 신호를 보냈다는 소식도 전해졌다.",
+          "pct": -1.11,
+          "price": 275.29998779296875,
+          "prev_close": 278.3800048828125,
           "currency": "USD",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "slots": [
             {
               "time": "11:30PM",
@@ -50,45 +50,55 @@
               "prev_close": 278.3800048828125,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "퀀텀 기대감에 강세",
-              "text": "퀀텀 컴퓨팅 매출 잠재력에 낙관론이 퍼지며 완만한 오름세를 이어가는 중, 장중 고점권 유지"
+              "title": "퀀텀 기대감에 상승",
+              "text": "CEO의 퀀텀 매출 낙관론과 BofA의 긍정적 신호 속에 장중 오름세를 이어감"
+            },
+            {
+              "time": "마감",
+              "price": 275.29998779296875,
+              "pct": -1.11,
+              "prev_close": 278.3800048828125,
+              "is_close": true,
+              "date": "2026-12-11",
+              "title": "상승분 반납하며 마감",
+              "text": "장중 강세를 지키지 못하고 막판 매물에 밀리며 결국 하락 전환해 거래를 마침"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "아이비엠($IBM), 2030년 양자사업 잔고 약 50억달러 전망",
-              "original": "아이비엠($IBM), 2030년 양자사업 잔고 약 50억달러 전망",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PTnQtMGpUMzFwNm5mMU1jNFVzNEtBcUlYd2ZpbmpmZ2VkX29abFRhazVJQzRjRDlLdnFHQkk5OE1WeWZfMWJhRTlaQ1BnblVab04w0gFYQVVfeXFMUEhNN19rMy1CbEdhTzV2c2NpcFpqc1JiMGRuTVY4UUZnM0l4LUJxTERva3Q5Ymt6aEtiTEhjTUVZc3lBbzNNSDVKRkQ0R19tZmhXQU9jMWFPRA?oc=5",
-              "published": "2026-12-11T06:05:38+09:00"
-            },
-            {
-              "title": "디웨이브 7% 급락, IonQ 6% 하락…시장 매도세에 IBM 퀀텀 데이의 날 빛바래",
-              "original": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM’s Quantum Day",
+              "title": "IBM CEO, 퀀텀 매출 300억 달러는 \"보수적인 수치일 가능성이 크다\"고 발언... 아이온큐와 리게티 주목해야",
+              "original": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note",
               "source": "TIKR",
-              "url": "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day?ref=yahoofinance&tlnk=yf-261210-hc96m5v6",
-              "published": "2026-12-11T05:27:36+09:00"
+              "url": "https://www.tikr.com/blog/ibms-ceo-calls-30-billion-of-quantum-revenue-likely-a-conservative-number-ionq-and-rigetti-should-take-note?ref=yahoofinance&tlnk=yf-261211-7v4g29wr",
+              "published": "2026-12-12T05:12:46+09:00"
             },
             {
-              "title": "IBM 주가, 300억 달러 퀀텀 목표에도 3% 하락",
-              "original": "IBM Stock Falls 3% Despite $30 Billion Quantum Target",
-              "source": "BeInCrypto",
-              "url": "https://beincrypto.com/ibm-stock-falls-quantum-revenue-target/",
-              "published": "2026-12-11T04:54:03+09:00"
+              "title": "아이온큐, 캐나코드의 신규 매수 등급과 IBM의 퀀텀 대중화 추진에도 4% 하락, 일주일간 17% 급락",
+              "original": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM’s Push to Make Quantum Mainstream",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/",
+              "published": "2026-12-12T05:06:12+09:00"
+            },
+            {
+              "title": "뱅크오브아메리카, IBM 주식 투자자들에게 강력한 신호 보내",
+              "original": "Bank of America sends strong signal to IBM stock investors",
+              "source": "TheStreet",
+              "url": "https://www.thestreet.com/investing/stocks/bank-of-america-sends-strong-signal-to-ibm-stock-investors",
+              "published": "2026-12-12T03:47:00+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 뚜렷한 재료 없이 하락",
-          "body": "마이크로소프트는 특별한 악재 없이 -3.56% 내린 <b>441.60달러</b> 마감.",
-          "pct": -3.56,
-          "price": 441.6000061035156,
-          "prev_close": 457.8900146484375,
+          "title": "마이크로소프트 - 고점 조정, 매수 기회 평가도",
+          "body": "마이크로소프트는 고점에서 조정을 받는 가운데 -0.38% 내린 <b>439.91달러</b> 마감. 일각에서는 이를 매수 기회로 보는 시각도 나오는 한편, 브래드 스미스는 AI 역량이 안전을 앞질렀다면서도 규제를 감당할 여력이 있다고 밝혔다.",
+          "pct": -0.38,
+          "price": 439.9100036621094,
+          "prev_close": 441.6000061035156,
           "currency": "USD",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "slots": [
             {
               "time": "11:30PM",
@@ -97,45 +107,55 @@
               "prev_close": 441.6000061035156,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "약세 흐름 지속",
-              "text": "오픈AI 매출 부진과 클라우드 전망치 하향 소식이 겹치며 하락폭을 키운 채 낙폭을 유지 중"
+              "title": "고점 조정 속 하락",
+              "text": "매수 기회라는 평가에도 고점 대비 조정 흐름이 이어지며 장중 낙폭이 커짐"
+            },
+            {
+              "time": "마감",
+              "price": 439.9100036621094,
+              "pct": -0.38,
+              "prev_close": 441.6000061035156,
+              "is_close": true,
+              "date": "2026-12-11",
+              "title": "낙폭 축소하며 마감",
+              "text": "장중 큰 폭의 하락세를 보였으나 후반 들어 매도세가 진정되며 낙폭을 다소 줄임"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "58세에 마이크로소프트 명예퇴직금을 받고 12월 31일 은퇴합니다. 401(k)에 40만 달러 상당의 회사 주식이 있는데, IRA로 옮겨야 할까요?",
-              "original": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/",
-              "published": "2026-12-11T05:17:00+09:00"
+              "title": "마이크로소프트(MSFT), 고점에서 조정... 매수 기회라고 생각한다",
+              "original": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It’s a Buying Opportunity",
+              "source": "TipRanks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-pulled-back-high-201730425.html",
+              "published": "2026-12-12T05:17:30+09:00"
             },
             {
-              "title": "마이크로소프트는 오리지널 Xbox 게임 3개를 하위 호환 목록에 추가했습니다. Windows 11",
-              "original": "마이크로소프트는 오리지널 Xbox 게임 3개를 하위 호환 목록에 추가했습니다. Windows 11",
-              "source": "GameGPU",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2NtTXRHRGJrQmhqTlpFanN3X1BtLWxtanA1YjBtNFVyUkRqYmtUMnlWclRyRWppQnlJQXlnUXE2SVVVYlBHdmF5QVNSTGxEd0hGR1ZzNUJ5RElsbWdPeVBwSFlNT1dMQTA4VlhLdl9sZjcwcWV3WmZreXpjY2xsWFBpOV9uSGowQjdlR2VLWDRKVGctUHZfcE1EanIwam9xN084R05DNktoVG16dXBmN3FrWHptemdu?oc=5",
-              "published": "2026-12-11T04:51:48+09:00"
+              "title": "사토시, 500억 달러 비트코인 미이동…코드 스타일 마이크로소프트",
+              "original": "사토시, 500억 달러 비트코인 미이동…코드 스타일 마이크로소프트",
+              "source": "BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lVHpCblJqZ1BCX1JUb18tUkNOS3N3TnY0MzR4ME5OMGxJRF82T19IU3hudGJ6VFFKS0N5SFZ4VEhHS2hGWUVlbHFWTnBIRlhGYy1ucUlIQVVuVmkxNmtEczR0Y0xRYkNhS0ZkTDVrSGJUQ1R1d2NfalpSRHc?oc=5",
+              "published": "2026-12-12T05:00:00+09:00"
             },
             {
-              "title": "마이크로소프트, IIS 보안 업데이트 정기 일정 외 배포",
-              "original": "마이크로소프트, IIS 보안 업데이트 정기 일정 외 배포",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81RGN5Z3BFMjFyZkZmTF9GTXM5TjZNcThqb3VyQTNOMHdqc1hueDgtT082aXFkdnh1ekZBM0lwQkNGY0JQRXhESUhSV2ZqZ2Z1VWY4M1VNdmpXWFVzaUHSAV5BVV95cUxPNURjeWdwRTIxcmZGZkxfRk1zOU42TXE4am91ckEzTjB3anNYbng4LU9PNmlxZHZ4dXpGQTNJcEJDRmNCUEV4RElIUldmamdmdVVmODNVTXZqV1hVc2lB?oc=5",
-              "published": "2026-12-11T04:31:01+09:00"
+              "title": "마이크로소프트 브래드 스미스 \"AI 역량이 안전을 앞질렀다\"... 마이크로소프트는 규제 감당할 여력 있어",
+              "original": "“AI Capabilities Have Run Ahead of Safety”, per Microsoft’s Brad Smith. Microsoft Can Afford the Rules",
+              "source": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVN0N1dnODh5RGxZam5xOFBOUGhIQnk4cWx4R2ZYZHNwZzIxb3dFRzU1UXhLQm5jOEVTUGtpQTNtY1RycERnejNFblBDMkYyYkdRVFByVFd6TmlFVks2YmY0MkpMLUpEYVhrV2tPWFVpZEljcEl2RGhFWVVRcUVYSjgxS2FKTGlnQ3hpNF9DOEpUMUpZX3E3bGQ0WEdyUQ?oc=5",
+              "published": "2026-12-12T04:58:28+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - 시장 매도세에 동반 급락",
-          "body": "아이온큐는 디웨이브 등 양자 컴퓨팅주 전반이 시장 매도세에 휩쓸리며 -6.68% 내린 <b>30.02달러</b> 마감. CEO가 알고리즘 속도를 100배에서 1만 배까지 끌어올렸다고 자신했지만 매출이 뒤따라야 한다는 지적도 함께 나왔다.",
-          "pct": -6.68,
-          "price": 30.020000457763672,
-          "prev_close": 32.16999816894531,
+          "title": "아이온큐 - 영국 계약에도 4% 급락",
+          "body": "아이온큐는 캐나코드의 신규 매수 등급과 IBM의 퀀텀 대중화 추진 소식에도 -3.40% 내린 <b>29.00달러</b> 마감. 영국에서 1290만 파운드 규모 계약을 체결했지만 22% 총마진이 더 큰 문제로 지적됐고, 일주일간 17% 급락했다는 분석도 나왔다.",
+          "pct": -3.4,
+          "price": 29.0,
+          "prev_close": 30.020000457763672,
           "currency": "USD",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "slots": [
             {
               "time": "11:30PM",
@@ -144,45 +164,55 @@
               "prev_close": 30.020000457763672,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "약세 속 낙폭 제한",
-              "text": "전날 급락 여파가 이어지는 가운데 유타주 신규 계약 소식에도 하락세를 완전히 떨치지 못하는 중"
+              "title": "계약 소식에도 약세",
+              "text": "영국 계약 체결 소식에도 낮은 마진 우려가 부각되며 하락세가 지속되는 모습"
+            },
+            {
+              "time": "마감",
+              "price": 29.0,
+              "pct": -3.4,
+              "prev_close": 30.020000457763672,
+              "is_close": true,
+              "date": "2026-12-11",
+              "title": "낙폭 확대로 마감",
+              "text": "IBM발 퀀텀 기대감에도 불구하고 반등하지 못하고 하루 중 낙폭이 가장 커짐"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "디웨이브 7% 급락, IonQ 6% 하락…시장 매도세에 IBM 퀀텀 데이의 날 빛바래",
-              "original": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM’s Quantum Day",
+              "title": "아이온큐, 영국서 1290만 파운드 규모 계약 체결... 22% 총마진이 더 큰 문제",
+              "original": "IonQ Lands a £12.9 Million UK Deal. A 22% Gross Margin Is the Bigger Problem",
               "source": "TIKR",
-              "url": "https://www.tikr.com/blog/d-wave-sinks-7-ionq-down-6-as-market-sell-off-swamps-ibms-quantum-day?ref=yahoofinance&tlnk=yf-261210-hc96m5v6",
-              "published": "2026-12-11T05:27:36+09:00"
+              "url": "https://www.tikr.com/blog/ionq-lands-a-12-9-million-uk-deal-a-22-gross-margin-is-the-bigger-problem?ref=yahoofinance&tlnk=yf-261211-8gh2w5w2",
+              "published": "2026-12-12T05:59:14+09:00"
             },
             {
-              "title": "향후 10년간 보유할 최고의 퀀텀 컴퓨팅 주식으로 IonQ를 꼽는 1가지 이유",
-              "original": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Own for the Next Decade",
-              "source": "Motley Fool",
-              "url": "https://www.fool.com/investing/2026/12/10/1-reason-ionq-could-be-the-best-quantum-computing-stock-to-own-for-the-next-decade/",
-              "published": "2026-12-11T02:35:02+09:00"
+              "title": "IBM CEO, 퀀텀 매출 300억 달러는 \"보수적인 수치일 가능성이 크다\"고 발언... 아이온큐와 리게티 주목해야",
+              "original": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note",
+              "source": "TIKR",
+              "url": "https://www.tikr.com/blog/ibms-ceo-calls-30-billion-of-quantum-revenue-likely-a-conservative-number-ionq-and-rigetti-should-take-note?ref=yahoofinance&tlnk=yf-261211-7v4g29wr",
+              "published": "2026-12-12T05:12:46+09:00"
             },
             {
-              "title": "IonQ CEO \"대부분 알고리즘에서 100배에서 1만 배 더 빠르다\"…대담하지만 매출이 뒤따라야",
-              "original": "“Between 100x and 10,000x Faster” for Most Algorithms, Says IonQ’s CEO. Bold, but Revenue Has to Follow",
-              "source": "TIKR",
-              "url": "https://www.tikr.com/blog/between-100x-and-10000x-faster-for-most-algorithms-says-ionqs-ceo-bold-but-revenue-has-to-follow?ref=yahoofinance&tlnk=yf-261210-wm69hgrq",
-              "published": "2026-12-10T22:10:39+09:00"
+              "title": "아이온큐, 캐나코드의 신규 매수 등급과 IBM의 퀀텀 대중화 추진에도 4% 하락, 일주일간 17% 급락",
+              "original": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM’s Push to Make Quantum Mainstream",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/11/ionq-falls-4-and-is-down-17-in-a-week-despite-a-new-buy-rating-from-canaccord-and-ibms-push-to-make-quantum-mainstream/",
+              "published": "2026-12-12T05:06:12+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - 매도세 주도, 다우 급락 견인",
-          "body": "엔비디아는 -5.46% 내린 <b>125.57달러</b> 마감했고 이 매도세가 다우지수를 11월 초 이후 최악의 하루로 이끌었다는 평가가 나왔다.",
-          "pct": -5.46,
-          "price": 125.56999969482422,
-          "prev_close": 132.82000732421875,
+          "title": "엔비디아 - 56% 상승여력 전망 속 강세",
+          "body": "엔비디아는 스톤엑스가 56% 상승 여력을 제시한 가운데 +1.56% 오른 <b>127.53달러</b> 마감. 다만 엔비디아와 앤트로픽이 얽힌 60조원 규모 엔스케일 데이터센터 프로젝트 중단 소식에 시장이 출렁이는 모습도 나타났다.",
+          "pct": 1.56,
+          "price": 127.52999877929688,
+          "prev_close": 125.56999969482422,
           "currency": "USD",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "slots": [
             {
               "time": "11:30PM",
@@ -191,45 +221,55 @@
               "prev_close": 125.56999969482422,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "52주 최저 찍고 반등",
-              "text": "장중 52주 최저치를 기록한 뒤 벌금 우려 속에서도 소폭 반등하며 보합권을 유지하는 중"
+              "title": "데이터센터 중단 소식",
+              "text": "앤트로픽 관련 대형 프로젝트 중단 소식에도 상승세를 유지하며 장중 강세 지속"
+            },
+            {
+              "time": "마감",
+              "price": 127.52999877929688,
+              "pct": 1.56,
+              "prev_close": 125.56999969482422,
+              "is_close": true,
+              "date": "2026-12-11",
+              "title": "상승폭 확대 마감",
+              "text": "장중 변동에도 불구하고 상승 여력 전망과 함께 오름폭을 키우며 거래를 마침"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "[NVIDIA ‘젠슨 황’ 미스터리 3] 연방하원의회 청문회 질문도 대답도‘요지경’",
-              "original": "[NVIDIA ‘젠슨 황’ 미스터리 3] 연방하원의회 청문회 질문도 대답도‘요지경’",
-              "source": "sundayjournalusa",
-              "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUnBzMzdwXzYzY0NVdUFrelhfZVVHaU1xblpNenloMFdQUndHSTNiS0RaTVprSFRoRV9IVTN3R21oZUpacmFnUkU2eFp6WS16aXI0VFRSdmt6RU0wT2RvekY2cjJhVkNJbkV5REw3eDJuaDExc0xKX3g1b3RpTmc3a2hhMnBEaENEdXdtUHNJVWxueTY4NUlQTzNQVGJJTTNXaHd5LXpvdDZSSWU4SUZUYl9tdWhja1dFS1U2OTdySFpQQmMzVkhYZ1ZEZER6aXJqdmFJQnk1LXdWS0trRWxYTlNmMnlod0tWdllncGdRT1FJM3ZtanNvNjlPZWFTYnRwSGF3UjRXcG5JUE9yQ0VCNFhqN09oeUI0ZGZTVU9ORTE2RU1LY1FVbXpsdmJHTUtaeWJnaG1kLXU4aDZmWHc?oc=5",
-              "published": "2026-12-11T06:59:29+09:00"
+              "title": "[시세] 엔비디아 1.4%·AMD 3.2% 올라",
+              "original": "[시세] 엔비디아 1.4%·AMD 3.2% 올라",
+              "source": "코인리더스",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ibm9Nc3Z6S0VqVUdRb2xWSlVENnRveXI2d1ljVWJwaGtIbXpZTDd0bnZ2dTA1REtzNjFhZmhnMUJ0cEhOd0JiQXl3?oc=5",
+              "published": "2026-12-12T06:32:07+09:00"
             },
             {
-              "title": "[오후장특징주]엔비디아, 애플, 브로드컴",
-              "original": "[오후장특징주]엔비디아, 애플, 브로드컴",
-              "source": "이데일리",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTR3dEM4WTcwRjJNQWNQY1RUOFNBd3h3WXdxQUYwLTQ1MjA3QjZIQmNCeFFFX2VndjZUdE0tNXBld090dXZ1SmgtRks4RUxWLVdXNUZkWW1jeFB0OFhRYjRaVnBnSV9qTU83TXVjMnZLNUt0T3QxMkttQXZfV1FCaA?oc=5",
-              "published": "2026-12-11T06:49:59+09:00"
+              "title": "엔비디아, 56% 상승 여력 있나? 스톤엑스의 전망과 그 근거",
+              "original": "56% Upside for NVIDIA? StoneX Thinks So, and Here’s How",
+              "source": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNzMxbEdWb0xrVFBNbVN6TzJSN1VHQ19JTC1LWGc4c0s5VXY5Y0RzN0ZnOVpReHk5eldVTy1IdEpYVktlVUFZTzVRb0F5VmhDUk1pNnNuN29FOEtWZlQ0U3lzTGhrS2R3aTlTZTVCc1pvcXhvVnNzVEpVMjJjOUZyS0FDMXZzU2M?oc=5",
+              "published": "2026-12-12T06:30:43+09:00"
             },
             {
-              "title": "업데이트: 엔비디아發 매도세에 다우지수 11월 초 이후 최악의 하루",
-              "original": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
-              "source": "MT Newswires",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sell-off-drag-dow-214553048.html",
-              "published": "2026-12-11T06:45:53+09:00"
+              "title": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’",
+              "original": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’",
+              "source": "한겨레",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUlpRZ2ZuN0hFQ3R0SXVEY085SUhzUGY4ZW1PeHRUZUxkbFdndlMwTWlzakV6NU9ZTVlic3VvZ1MyMnFWSXZOTHpKYjdTQzE1UkZ5ZktxVldvNlJmalVHVEtwejJIQQ?oc=5",
+              "published": "2026-12-12T06:26:53+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - BofA 호평에도 하락",
-          "body": "소파이테크놀로지는 뱅크오브아메리카가 리스크 대비 보상 프로필이 더 균형 잡혔다며 입장을 선회했음에도 -5.10% 내린 <b>12.65달러</b> 마감. 현재 수익률 기준으로는 적정 가치로 평가된다는 분석도 나왔다.",
-          "pct": -5.1,
-          "price": 12.649999618530273,
-          "prev_close": 13.329999923706055,
+          "title": "소파이테크놀로지 - 등급 상향에 예금 기반 강화",
+          "body": "소파이테크놀로지는 예금 기반을 강화하고 애널리스트 등급 상향 소식이 전해지며 +0.71% 오른 <b>12.74달러</b> 마감. 투자자들의 관심이 이어지는 모습이다.",
+          "pct": 0.71,
+          "price": 12.739999771118164,
+          "prev_close": 12.649999618530273,
           "currency": "USD",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "slots": [
             {
               "time": "11:30PM",
@@ -238,39 +278,48 @@
               "prev_close": 12.649999618530273,
               "is_close": false,
               "date": "2026-12-11",
-              "title": "관망 속 완만한 반등",
-              "text": "약세론 완화와 투자은행 입장 선회 소식 이후 소폭 반등세를 이어가며 하루 중 안정적 흐름 유지"
+              "title": "예금 강화 모멘텀",
+              "text": "예금 기반 강화와 등급 상향 소식이 주가 상승 모멘텀으로 이어지며 강세 지속"
+            },
+            {
+              "time": "마감",
+              "price": 12.739999771118164,
+              "pct": 0.71,
+              "prev_close": 12.649999618530273,
+              "is_close": true,
+              "date": "2026-12-11",
+              "title": "상승세 유지하며 마감",
+              "text": "투자자 관심이 이어지는 가운데 장 후반까지 완만한 오름세를 유지하며 거래를 마침"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "뱅크오브아메리카, 소파이 주식에 대해 깜짝 입장 선회",
-              "original": "Bank of America Makes Surprising U-Turn on SoFi Stock",
-              "source": "GuruFocus.com",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-makes-surprising-u-202301564.html",
-              "published": "2026-12-11T05:23:01+09:00"
+              "title": "소파이 테크놀로지스, 예금 기반 강화... 모멘텀 지속될까?",
+              "original": "SoFi Technologies Strengthens Deposits: Can Momentum Persist?",
+              "source": "Zacks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-strengthens-deposits-momentum-172500362.html",
+              "published": "2026-12-12T02:25:00+09:00"
             },
             {
-              "title": "소파이 테크놀로지스, 최근 매도세 이후 리스크 대비 보상 프로필 더 균형 잡혀…뱅크오브아메리카 분석",
-              "original": "SoFi Technologies Risk-Reward Profile More Balanced After Recent Selloff, BofA Says",
-              "source": "MT Newswires",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-risk-reward-profile-154200568.html",
-              "published": "2026-12-11T00:42:00+09:00"
-            },
-            {
-              "title": "현재 수익률을 기준으로 볼 때 SoFi(SOFI) 주식은 적정 가치로 평가된다",
-              "original": "현재 수익률을 기준으로 볼 때 SoFi(SOFI) 주식은 적정 가치로 평가된다",
+              "title": "SoFi 주식에 대한 애널리스트의 등급 상향이 주주들에게 어떤 의미를 갖는가",
+              "original": "SoFi 주식에 대한 애널리스트의 등급 상향이 주주들에게 어떤 의미를 갖는가",
               "source": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQTRjVkxmQVFFajNSWDVLYzRLTTBHVmtwdkZiZkdhaU1YUVBQQTZzZ0pxYlVNNl9vbUFTdmJYY3Z0RDlHNG1YN1plNGk1OEl5QXd2b1phNVpXTGpoSEUyakhwTzhkdjZlQTNsMWY4UW9TaDNaeDFrbDdSemw1LWlNc0Y2cGtrQUY2amdkSktzRGJJNU5XWTJqNlBxcGJaLVYzazFfb1Z1dG1zdFNUUmfSAbMBQVVfeXFMUDdWb3hHQVhMMGpjNTF4QVBhbWFxYVV2Q2lUUmNOMUljUDNiMmxqVDNWRXk3WnB3Y0hKV2Ewd2xuaEs3TkFTMldPN1BkcmZKWjZqYlJFUnFDQlZBaUpmWWJWUjN6ZnlqR3V3Zms4Vkp2MHhtNHpHYU16WDUyUjZlanBFLTIwaW5hOTNMeHpBSkdBb04tblFxNXdHYWhPbjQ4OU90Y1RPc3Z1WWVlRFgydXJ6VWc?oc=5",
-              "published": "2026-12-10T21:12:20+09:00"
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeW5HanRFM0w1RDZKbV9jVEJPNXlvVzc4V1c3YXlyQ1hvaFh5b3NXaGU1aFJDMDZ5R0dzTTZnMjk3RGhaWTdfZkxwekV0V29uXzRBMUtHNzVQVHppbjRlaXpqR1NKSU9MV2FmcWpZRlM5UFRTSF9xbExXUU4ydFhCT1ZJaFljMjdPMGZvNkRBRm03UE9qU2Z5clBkRlRfRFZwNlVvcFp1amVyaER6UUHSAbMBQVVfeXFMUEdBTUVHUFNzc2V1VGczOHBDYlNFbzl4QnFROHJXai1rYjhsOG9aTGxiR09uVWl3N1B5ZURHb2RhdDlINFo4a0JDN2xmNmo5bW5kUUpTX2diNmZvaDF3b1M2YWtnbXhrQUs2ZnRhWnI3NDRJNVhscmdpZ3hLMzhlcnhteDNOMGFjN3pGQ2xiWkFzMzN5ZVg5SlBCLUptRXRmZDUweTZEOFZ4ZFBCNHZhNDc2NWc?oc=5",
+              "published": "2026-12-12T02:13:47+09:00"
+            },
+            {
+              "title": "소파이 테크놀로지스(SOFI), 투자자들의 관심 끌어... 알아둬야 할 사항",
+              "original": "SoFi Technologies, Inc. (SOFI) is Attracting Investor Attention: Here is What You Should Know",
+              "source": "Zacks",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-attracting-130003392.html",
+              "published": "2026-12-11T22:00:03+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-11-us.md",
-      "refreshed_at": "2026-12-11 07:00:59 KST",
-      "slots_refreshed_at": "2026-12-11 23:53:36 KST"
+      "markdown": "briefings/2026-12-12-us.md",
+      "refreshed_at": "2026-12-12 07:00:54 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
