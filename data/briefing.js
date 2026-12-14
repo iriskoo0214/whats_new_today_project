@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-14 13:10:48 KST",
+  "generated_at": "2026-12-14 13:58:33 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -369,7 +369,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-14",
               "title": "장 초반 강세 출발",
-              "text": "개장 직후부터 큰 폭 상승 출발하며 투자심리가 양호한 흐름으로 시작됨"
+              "text": "개장 직후부터 큰 폭의 상승세로 시작하며 투자자들의 관심이 쏠림"
             },
             {
               "time": "10:30AM",
@@ -378,18 +378,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1165000.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "상승폭 소폭 조정",
-              "text": "오전 상승분을 거의 그대로 유지했으나 상승률이 소폭 둔화되며 숨고르기 양상"
+              "title": "상승폭 소폭 둔화",
+              "text": "오전 중 상승세가 살짝 주춤했으나 여전히 높은 수준의 오름세를 유지함"
             },
             {
-              "time": "12:50PM",
-              "price": 1216000.0,
-              "pct": 4.38,
+              "time": "1:00PM",
+              "price": 1213000.0,
+              "pct": 4.12,
               "prev_close": 1165000.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "반등하며 고점 근접",
-              "text": "HBM 주도권 경쟁과 아태 반도체 기업상 수상 소식이 전해진 가운데 상승폭을 다시 키우며 하루 중 고점 부근 유지"
+              "title": "오후 들어 재차 상승",
+              "text": "자사주 매입 막바지 소식 속에서도 낙폭을 메우며 오히려 상승폭을 소폭 키우는 중"
             }
           ],
           "slot_total": 4,
@@ -435,8 +435,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 175900.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "장 초반 상승 출발",
-              "text": "개장 직후 강한 상승세로 출발하며 투자심리가 비교적 우호적인 흐름을 보임"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 큰 폭으로 상승하며 거래를 시작, 시장 전반의 기대감이 반영됨"
             },
             {
               "time": "10:30AM",
@@ -445,18 +445,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 175900.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "오전 상승폭 축소",
-              "text": "오전 중 상승세가 다소 꺾이며 개장 초반보다 오름폭이 줄어드는 흐름 전개"
+              "title": "오전 중 상승폭 축소",
+              "text": "초반 상승분을 일부 반납하며 오름폭이 다소 줄어드는 흐름으로 전환됨"
             },
             {
-              "time": "12:50PM",
-              "price": 177500.0,
-              "pct": 0.91,
+              "time": "1:00PM",
+              "price": 177100.0,
+              "pct": 0.68,
               "prev_close": 175900.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "상승폭 더 줄어듦",
-              "text": "HBM 성장성은 긍정적으로 평가됐지만 목표가 하향 소식 속 상승폭이 하루 중 가장 작게 좁혀짐"
+              "title": "오후 들어 상승폭 더 줄어",
+              "text": "리벨리온 투자 소식에도 매수세가 강하게 붙지 않으며 오름폭이 하루 중 가장 작아짐"
             }
           ],
           "slot_total": 4,
@@ -502,8 +502,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 700000.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "강보합 출발",
-              "text": "장 초반에는 소폭 오름세로 출발하며 큰 변동 없이 거래가 이어짐"
+              "title": "장 초반 보합권 출발",
+              "text": "개장 직후 큰 변동 없이 소폭 오름세로 거래를 시작하며 잠잠한 분위기 연출"
             },
             {
               "time": "10:30AM",
@@ -512,18 +512,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 700000.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "상승폭 확대",
-              "text": "무인기 투자 및 방산 클러스터 관련 소식이 전해지며 오전 중 상승폭이 눈에 띄게 확대됨"
+              "title": "오전 중 상승폭 확대",
+              "text": "KAI의 국제평가 획득 소식이 전해지며 오전 한때 오름폭을 크게 키움"
             },
             {
-              "time": "12:50PM",
-              "price": 700000.0,
-              "pct": 0.0,
+              "time": "1:00PM",
+              "price": 701000.0,
+              "pct": 0.14,
               "prev_close": 700000.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "상승분 반납하며 보합",
-              "text": "오전 상승분을 모두 반납하고 전일 수준으로 되돌아오며 오후 들어 상승 동력이 약해짐"
+              "title": "오후 들어 상승폭 반납",
+              "text": "美전략 관련 보도가 나온 뒤 오전의 상승분을 대부분 반납하며 보합권으로 되돌아옴"
             }
           ],
           "slot_total": 4,
@@ -570,7 +570,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-14",
               "title": "장 초반 강세 출발",
-              "text": "개장 직후부터 큰 폭으로 상승하며 투자심리가 우호적으로 형성됨"
+              "text": "개장 직후부터 눈에 띄는 오름세로 거래를 시작하며 투자심리가 양호함을 보임"
             },
             {
               "time": "10:30AM",
@@ -579,18 +579,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 145700.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "상승폭 더 확대",
-              "text": "오전 중 상승세가 이어지며 하루 중 가장 높은 상승폭을 기록하는 흐름"
+              "title": "오전 중 상승폭 확대",
+              "text": "오전 들어 오름폭을 한층 더 키우며 하루 중 가장 강한 상승세를 기록함"
             },
             {
-              "time": "12:50PM",
-              "price": 149900.0,
-              "pct": 2.88,
+              "time": "1:00PM",
+              "price": 150000.0,
+              "pct": 2.95,
               "prev_close": 145700.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "상승폭 일부 축소",
-              "text": "로봇 안전 인증 획득과 AI 데이터센터 냉각솔루션 가치 부각 소식 속에서도 오전 고점 대비 상승폭이 다소 줄어듦"
+              "title": "상승폭 일부 반납",
+              "text": "영업익 성장 전망과 안전 인증 소식에도 오전 고점 대비 오름폭이 다소 줄어듦"
             }
           ],
           "slot_total": 4,
@@ -636,8 +636,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 271500.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "보합권 출발",
-              "text": "장 초반 큰 변동 없이 전일 수준에서 거래가 시작되며 보합권에 머묾"
+              "title": "장 초반 보합 출발",
+              "text": "개장 시점에는 전일 대비 변동 없이 거의 보합 수준에서 거래를 시작함"
             },
             {
               "time": "10:30AM",
@@ -646,18 +646,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 271500.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "소폭 상승 전환",
-              "text": "오전 중 완만한 상승세로 전환되며 전일 대비 소폭 오른 수준을 기록함"
+              "title": "오전 중 소폭 상승 전환",
+              "text": "오전 들어 완만한 오름세로 돌아서며 보합권을 벗어나 소폭 상승 흐름을 보임"
             },
             {
-              "time": "12:50PM",
-              "price": 271500.0,
-              "pct": 0.0,
+              "time": "1:00PM",
+              "price": 272000.0,
+              "pct": 0.18,
               "prev_close": 271500.0,
               "is_close": false,
               "date": "2026-12-14",
-              "title": "다시 보합 수준으로",
-              "text": "로보틱스랩 실증과 새만금 투자 지원 소식이 전해졌지만 오전 상승분을 반납하고 다시 보합권으로 되돌아옴"
+              "title": "상승폭 유지 중",
+              "text": "인도 판매 호조와 전기차 세액공제 협약 소식 속에 오전의 오름폭을 큰 변동 없이 이어가는 중"
             }
           ],
           "slot_total": 4,
@@ -688,7 +688,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-11-kr.md",
       "refreshed_at": "2026-12-11 18:00:59 KST",
-      "slots_refreshed_at": "2026-12-14 13:10:48 KST"
+      "slots_refreshed_at": "2026-12-14 13:58:33 KST"
     }
   }
 };
