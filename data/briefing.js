@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-15 09:20:41 KST",
+  "generated_at": "2026-12-15 10:40:52 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -361,14 +361,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-14",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1184000.0,
-              "pct": -0.59,
+              "time": "9:10AM",
+              "price": 1172000.0,
+              "pct": -1.6,
               "prev_close": 1191000.0,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "장 초반 소폭 약세",
-              "text": "오라클 호실적에 관련주로 거론됐지만 개장 직후부터 하락세를 보이며 약세로 출발한 모습"
+              "title": "장 초반 약세 출발",
+              "text": "개장 직후부터 하락세로 시작해 완만한 약세 흐름을 이어가며 장 초반을 보냄"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1135000.0,
+              "pct": -4.7,
+              "prev_close": 1191000.0,
+              "is_close": false,
+              "date": "2026-12-15",
+              "title": "낙폭 크게 확대",
+              "text": "코스피 5000선 붕괴와 함께 외인 매도세가 집중되며 하락폭이 장중 가장 크게 벌어짐"
             }
           ],
           "slot_total": 4,
@@ -408,14 +418,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-14",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 175000.0,
-              "pct": -0.28,
+              "time": "9:10AM",
+              "price": 173900.0,
+              "pct": -0.91,
               "prev_close": 175500.0,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "장 초반 동반 약세",
-              "text": "외국인 순매도에 코스피가 밀리는 가운데 대규모 공사 계약 소식에도 하락세로 장을 시작"
+              "title": "약보합권 출발",
+              "text": "장 초반 소폭 하락세로 시작해 완만한 내림세를 유지하며 거래가 이어짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 172800.0,
+              "pct": -1.54,
+              "prev_close": 175500.0,
+              "is_close": false,
+              "date": "2026-12-15",
+              "title": "낙폭 다소 확대",
+              "text": "평택 공장 수주와 선호기업 1위 소식에도 매수세는 붙지 않고 하락폭이 더 벌어짐"
             }
           ],
           "slot_total": 4,
@@ -455,14 +475,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-14",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 687000.0,
-              "pct": -1.58,
+              "time": "9:10AM",
+              "price": 678000.0,
+              "pct": -2.87,
               "prev_close": 698000.0,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "장 초반 하락 출발",
-              "text": "유럽 현지 양산 추진과 방산 성장 기대 소식이 이어졌지만 개장 직후 낙폭이 두드러지는 흐름"
+              "title": "장 초반부터 약세",
+              "text": "개장 직후부터 하락세로 출발해 오전 내내 약세 흐름이 이어지는 모습"
+            },
+            {
+              "time": "10:20AM",
+              "price": 665000.0,
+              "pct": -4.73,
+              "prev_close": 698000.0,
+              "is_close": false,
+              "date": "2026-12-15",
+              "title": "낙폭 뚜렷이 확대",
+              "text": "폴란드 공장 관련 우려가 제기되는 가운데 하락폭이 장 초반보다 크게 벌어짐"
             }
           ],
           "slot_total": 4,
@@ -502,14 +532,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-14",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 151700.0,
-              "pct": 0.07,
+              "time": "9:10AM",
+              "price": 149500.0,
+              "pct": -1.39,
               "prev_close": 151600.0,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "장 초반 보합권",
-              "text": "CES 신제품과 로봇 인증 소식에도 큰 움직임 없이 보합 수준에서 등락하며 출발"
+              "title": "약세로 장 시작",
+              "text": "개장과 함께 하락세로 출발해 오전 내내 완만한 내림세를 이어가는 흐름"
+            },
+            {
+              "time": "10:20AM",
+              "price": 146750.0,
+              "pct": -3.2,
+              "prev_close": 151600.0,
+              "is_close": false,
+              "date": "2026-12-15",
+              "title": "기술 호재에도 하락",
+              "text": "T모바일과의 실주행 성공 소식에도 매수세가 붙지 않으며 낙폭이 오히려 더 커짐"
             }
           ],
           "slot_total": 4,
@@ -549,14 +589,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-14",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 271000.0,
-              "pct": 0.0,
+              "time": "9:10AM",
+              "price": 269500.0,
+              "pct": -0.55,
               "prev_close": 271000.0,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "장 초반 보합 출발",
-              "text": "전기차 경쟁력 강화 협력 소식이 나온 가운데 별다른 변동 없이 전일 수준에서 거래 시작"
+              "title": "보합권 출발 후 약세",
+              "text": "장 초반 소폭 하락으로 시작해 완만한 내림세를 유지하며 거래되는 모습"
+            },
+            {
+              "time": "10:20AM",
+              "price": 265500.0,
+              "pct": -2.03,
+              "prev_close": 271000.0,
+              "is_close": false,
+              "date": "2026-12-15",
+              "title": "MOU 소식에도 낙폭 확대",
+              "text": "서울시와의 자율주행택시 MOU 체결 소식에도 하락폭이 장중 더 크게 벌어짐"
             }
           ],
           "slot_total": 4,
@@ -565,7 +615,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-14-kr.md",
       "refreshed_at": "2026-12-14 18:00:58 KST",
-      "slots_refreshed_at": "2026-12-15 09:20:41 KST"
+      "slots_refreshed_at": "2026-12-15 10:40:52 KST"
     }
   }
 };
