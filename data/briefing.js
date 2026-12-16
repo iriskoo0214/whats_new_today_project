@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-16 18:01:03 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-16 23:10:45 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -46,13 +46,13 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 271.0899963378906,
-              "pct": 0.13,
+              "price": 269.9549865722656,
+              "pct": -0.29,
               "prev_close": 270.75,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "수출 규제에 하락 전환",
-              "text": "양자 수출 통제 발효 소식이 전해지며 상승 흐름이 꺾이고 낙폭이 커짐"
+              "title": "양자 규제에 하락 출발",
+              "text": "미국의 양자 수출 규제 발효 소식이 전해지며 장 초반부터 약세로 돌아섬"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.75,
               "is_close": true,
               "date": "2026-12-15",
-              "title": "저가 매수에 반등 시도",
-              "text": "장 마감 뒤 시간외에서는 낙폭을 상당 부분 되돌리며 반등하는 모습 나타남"
+              "title": "낙폭 다소 줄이며 유지",
+              "text": "오전 급락 이후 낙폭을 일부 만회했으나 전 거래일 수준 회복에는 이르지 못한 채 약세 이어가는 중"
             }
           ],
           "slot_total": 2,
@@ -108,8 +108,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 428.19000244140625,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "서비스 장애 여파 지속",
-              "text": "코파일럿 이용자 급증 소식에도 서비스 장애 여진으로 하락세가 이어지며 하루 중 약세권 유지"
+              "title": "일주일째 약세 흐름",
+              "text": "Copilot 신뢰도 논란과 Azure 장애 이슈가 맞물리며 최근 며칠간 이어진 하락세가 이어지는 중"
             },
             {
               "time": "마감",
@@ -118,8 +118,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 428.19000244140625,
               "is_close": true,
               "date": "2026-12-15",
-              "title": "과매도 평가 속 반등",
-              "text": "장중 과매도 평가가 나온 가운데 마감 후 시간외에서는 낙폭을 크게 만회하며 상승 전환"
+              "title": "저점 찍고 반등 모색",
+              "text": "하루 중 약세로 저점을 낮췄다가 이후 낙폭을 상당폭 되돌리며 반등 흐름을 이어가는 중"
             }
           ],
           "slot_total": 2,
@@ -165,8 +165,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 28.399999618530273,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "양자 낙관론에 급등",
-              "text": "BofA의 낙관적 전망과 투자 제안 소식이 겹치며 장중 강한 상승세를 이어가며 마감"
+              "title": "장 초반 강세 출발",
+              "text": "인도과학원과의 양자컴퓨팅 센터 설립 협약 소식이 전해지며 매수세가 유입되기 시작"
             },
             {
               "time": "마감",
@@ -175,8 +175,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 28.399999618530273,
               "is_close": true,
               "date": "2026-12-15",
-              "title": "상승분 일부 반납",
-              "text": "정규장 급등 이후 시간외 거래에서는 상승 탄력이 꺾이며 소폭 밀리는 흐름 전환"
+              "title": "상승폭 확대 마감",
+              "text": "협약 소식에 이어 긍정적 전망 기사들이 잇따르며 상승폭을 키운 채 하루를 마감"
             }
           ],
           "slot_total": 2,
@@ -222,8 +222,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 123.62000274658203,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "연중 최저가로 추락",
-              "text": "증시 전반 약세 속에 올해 상승분을 반납하며 5월 이후 최저치까지 낙폭이 확대됨"
+              "title": "고점 논쟁 속 약세",
+              "text": "고점 대비 큰 폭 조정됐다는 평가와 저가 매수 기대가 엇갈리는 가운데 낙폭이 커짐"
             },
             {
               "time": "마감",
@@ -232,8 +232,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 123.62000274658203,
               "is_close": true,
               "date": "2026-12-15",
-              "title": "낙폭 일부 진정",
-              "text": "장 마감 후 시간외에서는 급락세가 다소 진정되며 소폭 반등하는 모습 나타남"
+              "title": "낙폭 유지한 채 마감",
+              "text": "젠슨 황의 결함 인정 발언까지 더해지며 투자 심리가 위축돼 약세로 하루를 마감"
             }
           ],
           "slot_total": 2,
@@ -279,8 +279,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.449999809265137,
               "is_close": false,
               "date": "2026-12-15",
-              "title": "수익 우려에 약세",
-              "text": "거래상대 한도로 인한 수익 감소 우려가 부각되며 하루 종일 하락 압력을 받음"
+              "title": "내부자 매도에 약세",
+              "text": "내부자들의 주식 매각 계획 공개 이후 오전부터 매물이 쏟아지며 낙폭이 커짐"
             },
             {
               "time": "마감",
@@ -289,8 +289,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.449999809265137,
               "is_close": true,
               "date": "2026-12-15",
-              "title": "저평가 평가에 반등",
-              "text": "저평가 논란 속 저가 매수세가 유입되며 시간외에서는 낙폭을 되돌리는 흐름 나타남"
+              "title": "저점 벗어나 반등 전환",
+              "text": "장중 낙폭이 컸던 흐름에서 벗어나 저가 매수세가 유입되며 상승 반전해 마감"
             }
           ],
           "slot_total": 2,
@@ -320,7 +320,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-16-us.md",
-      "refreshed_at": "2026-12-16 07:01:02 KST"
+      "refreshed_at": "2026-12-16 07:01:02 KST",
+      "slots_refreshed_at": "2026-12-16 23:10:45 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
