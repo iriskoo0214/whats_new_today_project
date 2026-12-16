@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-16 07:01:02 KST",
-  "refreshed": [
-    "us"
+  "generated_at": "2026-12-16 09:20:42 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "kr"
   ],
-  "slots_refreshed": [],
   "default": "us",
   "markets": {
     "us": {
@@ -361,44 +361,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-15",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 1172000.0,
-              "pct": -1.6,
-              "prev_close": 1191000.0,
+              "time": "9:00AM",
+              "price": 1108000.0,
+              "pct": -4.07,
+              "prev_close": 1155000.0,
               "is_close": false,
-              "date": "2026-12-15",
+              "date": "2026-12-16",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후부터 매도세가 유입되며 하락 출발, 낙폭이 점차 커지는 모습이 나타남"
-            },
-            {
-              "time": "10:30AM",
-              "price": 1136000.0,
-              "pct": -4.62,
-              "prev_close": 1191000.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "낙폭 크게 확대",
-              "text": "오전 중 하락폭이 급격히 벌어지며 장중 최저 수준까지 밀려 투자심리가 위축됨"
-            },
-            {
-              "time": "1:00PM",
-              "price": 1132500.0,
-              "pct": -4.91,
-              "prev_close": 1191000.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "저가권 머무름 지속",
-              "text": "점심 무렵까지도 반등 시도가 뚜렷하지 않아 오전 낙폭을 거의 그대로 유지하는 흐름"
-            },
-            {
-              "time": "마감",
-              "price": 1155000.0,
-              "pct": -3.02,
-              "prev_close": 1191000.0,
-              "is_close": true,
-              "date": "2026-12-15",
-              "title": "낙폭 일부 만회",
-              "text": "오후 들어 저가 매수세가 일부 유입되며 장중 저점 대비 낙폭을 다소 줄이며 이어가는 중"
+              "text": "엔비디아 신저가에 미중 반도체 규제 소식까지 겹치며 개장 직후부터 낙폭이 크게 벌어진 모습"
             }
           ],
           "slot_total": 4,
@@ -438,44 +408,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-15",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 173900.0,
-              "pct": -0.91,
-              "prev_close": 175500.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "약보합 출발",
-              "text": "개장 직후 소폭 하락세로 출발하며 시장 전반의 조심스러운 분위기를 반영하는 모습"
-            },
-            {
-              "time": "10:30AM",
-              "price": 172800.0,
-              "pct": -1.54,
-              "prev_close": 175500.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "하락폭 점차 확대",
-              "text": "오전 들어 매도 우위가 이어지며 낙폭이 전일 대비 더 커지는 흐름을 보임"
-            },
-            {
-              "time": "1:00PM",
-              "price": 170900.0,
+              "time": "9:00AM",
+              "price": 167200.0,
               "pct": -2.62,
-              "prev_close": 175500.0,
+              "prev_close": 171700.0,
               "is_close": false,
-              "date": "2026-12-15",
-              "title": "오후 들어 낙폭 심화",
-              "text": "점심 시간대 들어 하락세가 더욱 깊어지며 하루 중 가장 큰 낙폭을 기록함"
-            },
-            {
-              "time": "마감",
-              "price": 171700.0,
-              "pct": -2.17,
-              "prev_close": 175500.0,
-              "is_close": true,
-              "date": "2026-12-15",
-              "title": "저점 대비 소폭 회복",
-              "text": "마감까지 장중 최저가 대비 일부 낙폭을 되돌리며 약세 흐름을 이어가는 중"
+              "date": "2026-12-16",
+              "title": "호재 속 약세 출발",
+              "text": "美 건설사와 가전 독점 계약 소식에도 매수세가 받쳐주지 못하며 개장 초부터 약세로 출발"
             }
           ],
           "slot_total": 4,
@@ -515,44 +455,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-15",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 678000.0,
-              "pct": -2.87,
-              "prev_close": 698000.0,
+              "time": "9:00AM",
+              "price": 657000.0,
+              "pct": -2.67,
+              "prev_close": 675000.0,
               "is_close": false,
-              "date": "2026-12-15",
-              "title": "장 초반 약세",
-              "text": "개장과 함께 매도세가 강하게 유입되며 전일 대비 큰 폭의 하락으로 출발함"
-            },
-            {
-              "time": "10:30AM",
-              "price": 665000.0,
-              "pct": -4.73,
-              "prev_close": 698000.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "낙폭 뚜렷하게 확대",
-              "text": "오전 중 하락세가 가팔라지며 장중 낙폭이 눈에 띄게 커지는 모습을 보임"
-            },
-            {
-              "time": "1:00PM",
-              "price": 664000.0,
-              "pct": -4.87,
-              "prev_close": 698000.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "저가권 지속",
-              "text": "점심 무렵까지 낙폭이 좀처럼 줄지 않으며 하루 중 가장 낮은 수준에 머묾"
-            },
-            {
-              "time": "마감",
-              "price": 675000.0,
-              "pct": -3.3,
-              "prev_close": 698000.0,
-              "is_close": true,
-              "date": "2026-12-15",
-              "title": "낙폭 다소 축소 마감",
-              "text": "방산주 전반의 숨 고르기 속 오후 들어 저가 매수세 유입되며 낙폭을 일부 되돌리고 마감"
+              "date": "2026-12-16",
+              "title": "장 초반 하락 출발",
+              "text": "슬로바키아 투자 부각과 외국계 톱9 선정 소식에도 불구하고 개장 직후 약세로 시작"
             }
           ],
           "slot_total": 4,
@@ -592,44 +502,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-15",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 149500.0,
-              "pct": -1.39,
-              "prev_close": 151600.0,
+              "time": "9:00AM",
+              "price": 146200.0,
+              "pct": -3.43,
+              "prev_close": 151400.0,
               "is_close": false,
-              "date": "2026-12-15",
-              "title": "약세로 장 시작",
-              "text": "개장 직후 하락세로 출발하며 전일 대비 약세 흐름을 보이기 시작함"
-            },
-            {
-              "time": "10:30AM",
-              "price": 146900.0,
-              "pct": -3.1,
-              "prev_close": 151600.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "낙폭 확대 흐름",
-              "text": "오전 중 하락폭이 더 커지며 하루 중 가장 낮은 수준까지 밀리는 모습을 나타냄"
-            },
-            {
-              "time": "1:00PM",
-              "price": 148600.0,
-              "pct": -1.98,
-              "prev_close": 151600.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "낙폭 일부 회복",
-              "text": "점심 시간대 들어 저가 매수세가 유입되며 오전 낙폭의 상당 부분을 되돌림"
-            },
-            {
-              "time": "마감",
-              "price": 151400.0,
-              "pct": -0.13,
-              "prev_close": 151600.0,
-              "is_close": true,
-              "date": "2026-12-15",
-              "title": "강세 전환 마감",
-              "text": "차량용 안테나 기술 관련 소식이 전해지며 오후 들어 낙폭을 모두 만회하고 강보합으로 마감"
+              "date": "2026-12-16",
+              "title": "장 초반 약세 출발",
+              "text": "AI 데이터센터 냉각시장 공급망 재편 기대감이 나왔지만 개장 직후엔 하락세로 시작"
             }
           ],
           "slot_total": 4,
@@ -669,44 +549,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-15",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 269500.0,
-              "pct": -0.55,
-              "prev_close": 271000.0,
+              "time": "9:00AM",
+              "price": 262500.0,
+              "pct": -2.42,
+              "prev_close": 269000.0,
               "is_close": false,
-              "date": "2026-12-15",
-              "title": "소폭 약세 출발",
-              "text": "개장 직후 미세한 하락세로 시작하며 전일 대비 비교적 안정적인 흐름을 보임"
-            },
-            {
-              "time": "10:30AM",
-              "price": 266500.0,
-              "pct": -1.66,
-              "prev_close": 271000.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "낙폭 다소 확대",
-              "text": "오전 들어 하락폭이 조금씩 커지며 장중 약세 흐름이 이어지는 모습을 나타냄"
-            },
-            {
-              "time": "1:00PM",
-              "price": 266000.0,
-              "pct": -1.85,
-              "prev_close": 271000.0,
-              "is_close": false,
-              "date": "2026-12-15",
-              "title": "하루 중 저점 근접",
-              "text": "점심 무렵까지 낙폭이 소폭 더 벌어지며 장중 최저 수준에 가까운 흐름을 지속함"
-            },
-            {
-              "time": "마감",
-              "price": 269000.0,
-              "pct": -0.74,
-              "prev_close": 271000.0,
-              "is_close": true,
-              "date": "2026-12-15",
-              "title": "낙폭 축소하며 마감",
-              "text": "오후 들어 저가 매수세가 유입되며 낙폭을 상당 부분 되돌리고 약보합으로 마감함"
+              "date": "2026-12-16",
+              "title": "장 초반 약세 출발",
+              "text": "신차 공개와 충전 사업 확장 소식이 이어졌지만 개장 초반 매도세에 밀리는 모습"
             }
           ],
           "slot_total": 4,
@@ -736,7 +586,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-15-kr.md",
-      "refreshed_at": "2026-12-15 18:01:10 KST"
+      "refreshed_at": "2026-12-15 18:01:10 KST",
+      "slots_refreshed_at": "2026-12-16 09:20:42 KST"
     }
   }
 };
