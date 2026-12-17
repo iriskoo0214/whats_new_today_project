@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-17 23:10:48 KST",
+  "generated_at": "2026-12-17 23:14:00 KST",
   "refreshed": [],
   "slots_refreshed": [
     "us"
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 265.6400146484375,
               "is_close": false,
               "date": "2026-12-16",
-              "title": "완만한 강세 유지",
-              "text": "소폭 오름세로 출발해 큰 변동 없이 보합권에서 상승세를 이어가는 흐름이 계속됨"
+              "title": "소폭 상승 흐름",
+              "text": "야간 거래에서 완만한 오름세를 보이며 전일 대비 플러스권을 유지하는 모습이었음"
             },
             {
               "time": "마감",
@@ -62,7 +62,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-16",
               "title": "상승폭 확대 마감",
-              "text": "장 후반 들어 오름폭이 더 커지며 하루 중 가장 높은 수준에서 상승 흐름을 마무리함"
+              "text": "AI 중심 조직 재설계와 실행력을 강조하는 기사들이 이어진 가운데 오름폭을 키우며 하루를 마무리함"
             }
           ],
           "slot_total": 2,
@@ -108,8 +108,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 422.2799987792969,
               "is_close": false,
               "date": "2026-12-16",
-              "title": "소폭 상승세 지속",
-              "text": "매수 의견이 우세하다는 평가 속에 완만한 오름세를 유지하며 장 후반까지 흐름을 이어감"
+              "title": "소폭 상승세",
+              "text": "야간 거래에서 완만한 강세를 보이며 전일 대비 소폭 오른 수준을 유지하는 흐름이었음"
             },
             {
               "time": "마감",
@@ -119,7 +119,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-16",
               "title": "보합권 마감",
-              "text": "장 막판 들어 상승폭이 줄어들며 전일 수준과 거의 비슷한 자리에서 하루를 마무리함"
+              "text": "배당주 콜과 데이터센터 세금 이슈가 거론되는 가운데 상승분을 반납하며 변동 없이 하루를 마무리함"
             }
           ],
           "slot_total": 2,
@@ -165,8 +165,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 29.760000228881836,
               "is_close": false,
               "date": "2026-12-16",
-              "title": "완만한 반등 흐름",
-              "text": "인도 시장 진출 소식 이후 소폭 오름세를 보이며 하루 중 꾸준히 상승 기조를 유지함"
+              "title": "완만한 오름세",
+              "text": "인도 양자컴퓨팅 시장 진출 소식이 전해진 가운데 완만한 상승 흐름을 유지하는 모습이었음"
             },
             {
               "time": "마감",
@@ -176,7 +176,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-16",
               "title": "오름폭 소폭 확대",
-              "text": "장 후반 들어 상승폭이 조금 더 커지며 하루 중 고점 부근에서 흐름을 이어가는 모습"
+              "text": "CEO의 성장 기대 발언이 재조명되며 저가 매수 논의가 이어지는 가운데 상승폭을 살짝 더 키우며 마감함"
             }
           ],
           "slot_total": 2,
@@ -222,8 +222,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 119.22000122070312,
               "is_close": false,
               "date": "2026-12-16",
-              "title": "강한 상승세 지속",
-              "text": "반도체주 전반의 상승 분위기 속에 큰 폭의 오름세를 꾸준히 이어가는 흐름이 계속됨"
+              "title": "강한 상승 흐름",
+              "text": "반도체주 전반의 상승 기류 속에 임원 매도 이슈에도 불구하고 큰 폭의 오름세를 이어가던 모습이었음"
             },
             {
               "time": "마감",
@@ -232,8 +232,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 119.22000122070312,
               "is_close": true,
               "date": "2026-12-16",
-              "title": "상승폭 더 확대",
-              "text": "장 후반 들어 오름폭이 한층 더 커지며 하루 중 가장 높은 수준에서 상승 마감함"
+              "title": "상승폭 크게 확대",
+              "text": "마이크론 실적 기대와 청문회 주목 속에 상승 탄력이 더욱 강해지며 하루 중 가장 큰 오름폭으로 마감함"
             }
           ],
           "slot_total": 2,
@@ -280,7 +280,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-16",
               "title": "소폭 반등 시도",
-              "text": "52주 신저가 기록 이후 저가 매수 기대감 속에 완만한 반등 흐름을 보이는 중"
+              "text": "52주 신저가 기록 이후 저가 매수 기대감이 거론되며 완만한 반등을 시도하는 흐름이었음"
             },
             {
               "time": "마감",
@@ -289,8 +289,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.039999961853027,
               "is_close": true,
               "date": "2026-12-16",
-              "title": "상승 반납 하락 마감",
-              "text": "장중 반등 흐름이 후반 들어 꺾이며 결국 약보합권으로 내려앉아 하루를 마무리함"
+              "title": "상승분 반납 마감",
+              "text": "매수 시점 논쟁이 이어졌지만 장 후반 들어 반등폭을 지키지 못하고 결국 소폭 하락으로 돌아서며 마무리함"
             }
           ],
           "slot_total": 2,
@@ -321,7 +321,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-17-us.md",
       "refreshed_at": "2026-12-17 07:00:59 KST",
-      "slots_refreshed_at": "2026-12-17 23:10:48 KST"
+      "slots_refreshed_at": "2026-12-17 23:14:00 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
