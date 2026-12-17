@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-17 10:40:40 KST",
+  "generated_at": "2026-12-17 13:10:50 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -367,18 +367,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1176000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "장 초반 급등 출발",
-              "text": "AI 업황 기대감 속 삼성전자와 동반 강세로 출발하며 거래대금이 빠르게 불어남"
+              "title": "강세 출발",
+              "text": "장 초반부터 큰 폭으로 뛰며 거래를 시작해 상승세로 하루를 열었다"
             },
             {
-              "time": "10:20AM",
-              "price": 1213000.0,
-              "pct": 3.15,
+              "time": "10:30AM",
+              "price": 1215000.0,
+              "pct": 3.32,
               "prev_close": 1176000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "상승폭 다소 축소",
-              "text": "외국인이 반도체 ETF로 자금을 옮긴다는 소식 속 오전 상승폭을 일부 반납하는 흐름"
+              "title": "상승폭 둔화",
+              "text": "장 초반 급등세가 한풀 꺾이며 오름폭을 일부 반납하는 흐름으로 전환됐다"
+            },
+            {
+              "time": "12:50PM",
+              "price": 1214000.0,
+              "pct": 3.23,
+              "prev_close": 1176000.0,
+              "is_close": false,
+              "date": "2026-12-17",
+              "title": "오름폭 축소 지속",
+              "text": "오전 중 매도 전환 소식이 전해진 뒤 상승폭이 더 줄어들며 약세 흐름을 이어가는 중"
             }
           ],
           "slot_total": 4,
@@ -424,18 +434,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 174000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "장 초반 강세 출발",
-              "text": "텍사스 대규모 투자 소식과 함께 상승 출발하며 장 초반 강한 매수세 유입"
+              "title": "강세로 장 시작",
+              "text": "장 초반 큰 폭으로 오르며 상승 출발, 반도체 업종 전반 강세 속에 투자자 관심이 집중됐다"
             },
             {
-              "time": "10:20AM",
-              "price": 176600.0,
-              "pct": 1.49,
+              "time": "10:30AM",
+              "price": 176900.0,
+              "pct": 1.67,
               "prev_close": 174000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "오전 들어 상승폭 둔화",
-              "text": "실적 전망 하향 소식이 전해지며 초반 상승분을 일부 반납하고 오름폭이 눈에 띄게 줄어듦"
+              "title": "상승폭 다소 둔화",
+              "text": "초반 급등세가 가라앉으며 오름폭이 절반 가까이 줄어드는 흐름을 보였다"
+            },
+            {
+              "time": "12:50PM",
+              "price": 176550.0,
+              "pct": 1.47,
+              "prev_close": 174000.0,
+              "is_close": false,
+              "date": "2026-12-17",
+              "title": "오름세 약화 유지",
+              "text": "대규모 투자 발표와 엇갈린 매매 동향 소식에도 상승폭 축소가 이어지는 중"
             }
           ],
           "slot_total": 4,
@@ -459,18 +479,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 655000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "장 초반 약세 흐름",
-              "text": "뚜렷한 재료 없이 소폭 약세로 출발하며 오전 내내 하락세를 벗어나지 못함"
+              "title": "약보합 출발",
+              "text": "장 초반 소폭 하락하며 거래를 시작, 전일 대비 약세 흐름으로 하루를 열었다"
             },
             {
-              "time": "10:20AM",
-              "price": 640000.0,
-              "pct": -2.29,
+              "time": "10:30AM",
+              "price": 645000.0,
+              "pct": -1.53,
               "prev_close": 655000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "낙폭 확대되는 모습",
-              "text": "특별한 호재성 소식이 없는 가운데 오전 중반 들어 하락폭이 점차 커지는 양상"
+              "title": "낙폭 확대",
+              "text": "오전 중 하락폭이 점차 커지며 약세 흐름이 뚜렷해지는 모습을 보였다"
+            },
+            {
+              "time": "12:50PM",
+              "price": 631000.0,
+              "pct": -3.66,
+              "prev_close": 655000.0,
+              "is_close": false,
+              "date": "2026-12-17",
+              "title": "낙폭 더 커짐",
+              "text": "美 방산주 목표가 하향 소식이 전해진 뒤 하락폭이 하루 중 가장 크게 벌어지는 중"
             }
           ],
           "slot_total": 4,
@@ -516,18 +546,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 149800.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "장 초반 강세 출발",
-              "text": "CES 공개 소식을 앞두고 오전부터 상승세로 출발하며 분위기가 밝게 시작됨"
+              "title": "상승 출발",
+              "text": "장 초반부터 오름세로 시작하며 긍정적인 분위기 속에 거래가 이어졌다"
             },
             {
-              "time": "10:20AM",
-              "price": 155800.0,
-              "pct": 4.01,
+              "time": "10:30AM",
+              "price": 157400.0,
+              "pct": 5.07,
               "prev_close": 149800.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "상승폭 더 확대",
-              "text": "AI 탑재 게이밍 모니터 공개 소식이 이어지며 오전 들어 오름폭이 한층 커지는 중"
+              "title": "상승폭 확대",
+              "text": "오전 중반 들어 오름폭이 크게 늘어나며 강한 상승 흐름을 보였다"
+            },
+            {
+              "time": "12:50PM",
+              "price": 159000.0,
+              "pct": 6.14,
+              "prev_close": 149800.0,
+              "is_close": false,
+              "date": "2026-12-17",
+              "title": "상승세 더 강화",
+              "text": "CES 신제품 공개 소식이 이어지며 오름폭이 하루 중 가장 큰 수준까지 커지는 중"
             }
           ],
           "slot_total": 4,
@@ -551,18 +591,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 266000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "보합권 출발 뒤 하락",
-              "text": "장 초반 전일 수준에서 보합 출발했으나 이후 점차 밀리며 약세로 전환됨"
+              "title": "보합 출발",
+              "text": "전일 종가 수준에서 거래를 시작하며 큰 변동 없이 하루를 열었다"
             },
             {
-              "time": "10:20AM",
-              "price": 262000.0,
-              "pct": -1.5,
+              "time": "10:30AM",
+              "price": 263000.0,
+              "pct": -1.13,
               "prev_close": 266000.0,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "임원 인사 발표 속 약세",
-              "text": "그룹 임원인사 명단이 발표된 가운데 주가는 반응 없이 하락폭을 키우는 모습"
+              "title": "약세로 전환",
+              "text": "오전 중반 들어 하락세로 돌아서며 전일 대비 약세 흐름을 보였다"
+            },
+            {
+              "time": "12:50PM",
+              "price": 261500.0,
+              "pct": -1.69,
+              "prev_close": 266000.0,
+              "is_close": false,
+              "date": "2026-12-17",
+              "title": "낙폭 소폭 확대",
+              "text": "정기 임원인사 소식이 전해진 가운데 하락폭이 조금씩 더 커지는 흐름을 이어가는 중"
             }
           ],
           "slot_total": 4,
@@ -571,7 +621,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-16-kr.md",
       "refreshed_at": "2026-12-16 18:01:03 KST",
-      "slots_refreshed_at": "2026-12-17 10:40:40 KST"
+      "slots_refreshed_at": "2026-12-17 13:10:50 KST"
     }
   }
 };
