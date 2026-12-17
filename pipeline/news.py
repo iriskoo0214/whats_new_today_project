@@ -123,7 +123,20 @@ def _google_items(query: str) -> List[NewsItem]:
 
 
 def fetch_kr_news(holding: Holding, now: datetime) -> List[NewsItem]:
-    return _pick(_google_items(holding.name), now)
+    """종목명으로 구글뉴스를 찾는다.
+
+    portfolio.json에 aliases가 있는 종목은 표기마다 따로 찾고, 제목에 이름(또는
+    별칭)이 든 기사만 남긴다. "LG CNS"처럼 띄어 쓴 이름은 구글이 단어를 따로 맞춰서
+    본문 어딘가에 스친 시황·타사 기사가 대부분이었고, 기사 제목은 "LG CNS"와
+    "LG씨엔에스"가 섞여 나온다. 별칭이 없는 종목은 예전처럼 이름 하나로만 찾는다.
+    """
+    aliases = holding.extra.get("aliases") or []
+    if not aliases:
+        return _pick(_google_items(holding.name), now)
+    names = [holding.name] + list(aliases)
+    items = [n for q in names for n in _google_items(q)
+             if any(a.lower() in n.title.lower() for a in names)]
+    return _pick(_dedupe(items), now)
 
 
 # ------------------------------------------------------------ 해외 (yfinance)
