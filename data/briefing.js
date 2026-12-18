@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-18 07:01:06 KST",
-  "refreshed": [
-    "us"
+  "generated_at": "2026-12-18 09:20:51 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "kr"
   ],
-  "slots_refreshed": [],
   "default": "us",
   "markets": {
     "us": {
@@ -346,44 +346,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 1225000.0,
-              "pct": 4.17,
-              "prev_close": 1176000.0,
+              "time": "9:00AM",
+              "price": 1209000.0,
+              "pct": -1.23,
+              "prev_close": 1224000.0,
               "is_close": false,
-              "date": "2026-12-17",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "10:30AM",
-              "price": 1215000.0,
-              "pct": 3.32,
-              "prev_close": 1176000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "1:00PM",
-              "price": 1224000.0,
-              "pct": 4.08,
-              "prev_close": 1176000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "",
-              "text": ""
-            },
-            {
-              "time": "마감",
-              "price": 1224000.0,
-              "pct": 4.08,
-              "prev_close": 1176000.0,
-              "is_close": true,
-              "date": "2026-12-17",
-              "title": "",
-              "text": ""
+              "date": "2026-12-18",
+              "title": "장 초반 약세 출발",
+              "text": "코스피 전반이 흔들리는 가운데 동반 하락하며 장 초반부터 매수세가 붙지 못하는 모습"
             }
           ],
           "slot_total": 4,
@@ -401,44 +371,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 178500.0,
-              "pct": 2.59,
-              "prev_close": 174000.0,
+              "time": "9:00AM",
+              "price": 177900.0,
+              "pct": -0.61,
+              "prev_close": 179000.0,
               "is_close": false,
-              "date": "2026-12-17",
-              "title": "장 초반 강세 출발",
-              "text": "개장과 동시에 매수세가 유입되며 하루 중 높은 상승률로 거래를 시작함"
-            },
-            {
-              "time": "10:30AM",
-              "price": 176900.0,
-              "pct": 1.67,
-              "prev_close": 174000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오전 중 상승폭 축소",
-              "text": "오전 들어 초반 상승분 일부가 빠지며 오름폭이 다소 줄어드는 흐름을 보임"
-            },
-            {
-              "time": "1:00PM",
-              "price": 177700.0,
-              "pct": 2.13,
-              "prev_close": 174000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오후 들어 재차 확대",
-              "text": "점심 이후 매수세가 다시 유입되며 오전의 조정분을 상당 부분 만회함"
-            },
-            {
-              "time": "마감",
-              "price": 179000.0,
-              "pct": 2.87,
-              "prev_close": 174000.0,
-              "is_close": true,
-              "date": "2026-12-17",
-              "title": "텍사스 투자 확대 속 상승 마감",
-              "text": "텍사스 공장 추가 건설과 주주환원 기대가 전해진 가운데 하루 중 최고 상승률로 거래를 마침"
+              "date": "2026-12-18",
+              "title": "장 초반 소폭 약세",
+              "text": "갤럭시 워치 관련 호재성 소식에도 주가는 반응하지 못하고 약세로 거래 시작"
             }
           ],
           "slot_total": 4,
@@ -478,44 +418,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 651000.0,
-              "pct": -0.61,
-              "prev_close": 655000.0,
+              "time": "9:00AM",
+              "price": 633000.0,
+              "pct": -0.16,
+              "prev_close": 634000.0,
               "is_close": false,
-              "date": "2026-12-17",
-              "title": "장 초반 소폭 약세",
-              "text": "개장 직후부터 매도 우위가 이어지며 완만한 하락세로 하루를 시작함"
-            },
-            {
-              "time": "10:30AM",
-              "price": 645000.0,
-              "pct": -1.53,
-              "prev_close": 655000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오전 중 낙폭 확대",
-              "text": "오전 들어 매도세가 강해지며 장 초반보다 하락폭이 뚜렷하게 커짐"
-            },
-            {
-              "time": "1:00PM",
-              "price": 632000.0,
-              "pct": -3.51,
-              "prev_close": 655000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오후 들어 낙폭 최대",
-              "text": "점심 무렵 하락세가 더욱 가팔라지며 하루 중 가장 큰 낙폭을 기록함"
-            },
-            {
-              "time": "마감",
-              "price": 634000.0,
-              "pct": -3.21,
-              "prev_close": 655000.0,
-              "is_close": true,
-              "date": "2026-12-17",
-              "title": "낙폭 소폭 축소 마감",
-              "text": "독자 발사체 기본설계 완료와 공정거래 AA등급 소식에도 낙폭을 소폭만 줄이며 약세로 마감함"
+              "date": "2026-12-18",
+              "title": "장 초반 보합권 약세",
+              "text": "공정거래 우수등급 소식이 잇따랐지만 주가에는 별다른 영향을 주지 못하며 소폭 하락 출발"
             }
           ],
           "slot_total": 4,
@@ -555,44 +465,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 153600.0,
-              "pct": 2.54,
-              "prev_close": 149800.0,
+              "time": "9:00AM",
+              "price": 160800.0,
+              "pct": -0.43,
+              "prev_close": 161500.0,
               "is_close": false,
-              "date": "2026-12-17",
-              "title": "장 초반 강세 출발",
-              "text": "개장과 함께 매수세가 유입되며 상승 흐름으로 거래를 시작함"
-            },
-            {
-              "time": "10:30AM",
-              "price": 157400.0,
-              "pct": 5.07,
-              "prev_close": 149800.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오전 중 상승폭 확대",
-              "text": "오전 들어 매수세가 꾸준히 이어지며 상승폭이 장 초반보다 뚜렷하게 커짐"
-            },
-            {
-              "time": "1:00PM",
-              "price": 159800.0,
-              "pct": 6.68,
-              "prev_close": 149800.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오후 들어 상승 가속",
-              "text": "점심 이후에도 오름세가 이어지며 하루 중 상승폭이 한층 더 확대됨"
-            },
-            {
-              "time": "마감",
-              "price": 161500.0,
-              "pct": 7.81,
-              "prev_close": 149800.0,
-              "is_close": true,
-              "date": "2026-12-17",
-              "title": "애플 협력 소식에 강세 마감",
-              "text": "애플과의 스마트홈 기기 협력 소식까지 더해지며 하루 중 가장 큰 상승폭으로 거래를 마침"
+              "date": "2026-12-18",
+              "title": "장 초반 약세 출발",
+              "text": "AI 냉각·로봇 사업 재평가 기대를 담은 증권가 보고서에도 아직 매수세로 이어지지 못함"
             }
           ],
           "slot_total": 4,
@@ -632,44 +512,14 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:10AM",
-              "price": 266000.0,
-              "pct": 0.0,
-              "prev_close": 266000.0,
+              "time": "9:00AM",
+              "price": 269500.0,
+              "pct": 1.7,
+              "prev_close": 265000.0,
               "is_close": false,
-              "date": "2026-12-17",
-              "title": "장 초반 보합 출발",
-              "text": "개장 시점에는 전 거래일과 큰 차이 없이 보합권에서 거래가 시작됨"
-            },
-            {
-              "time": "10:30AM",
-              "price": 263000.0,
-              "pct": -1.13,
-              "prev_close": 266000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "오전 중 약세 전환",
-              "text": "오전 들어 매도세가 유입되며 보합권에서 하락세로 방향이 바뀜"
-            },
-            {
-              "time": "1:00PM",
-              "price": 262500.0,
-              "pct": -1.32,
-              "prev_close": 266000.0,
-              "is_close": false,
-              "date": "2026-12-17",
-              "title": "점심 무렵 낙폭 최대",
-              "text": "점심 시간대에 낙폭이 더 커지며 하루 중 가장 낮은 수준까지 밀림"
-            },
-            {
-              "time": "마감",
-              "price": 265000.0,
-              "pct": -0.38,
-              "prev_close": 266000.0,
-              "is_close": true,
-              "date": "2026-12-17",
-              "title": "낙폭 축소하며 마감",
-              "text": "AI 인프라 금융주선 소식이 전해진 가운데 오후 들어 낙폭을 상당폭 만회하며 거래를 마침"
+              "date": "2026-12-18",
+              "title": "장 초반 강세 출발",
+              "text": "금융지원과 신사업 소식이 잇따른 가운데 장 초반부터 상승세를 뚜렷하게 나타내는 중"
             }
           ],
           "slot_total": 4,
@@ -699,7 +549,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-17-kr.md",
-      "refreshed_at": "2026-12-17 18:00:50 KST"
+      "refreshed_at": "2026-12-17 18:00:50 KST",
+      "slots_refreshed_at": "2026-12-18 09:20:51 KST"
     }
   }
 };
