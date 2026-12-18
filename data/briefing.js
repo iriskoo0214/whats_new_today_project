@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-18 09:20:51 KST",
+  "generated_at": "2026-12-18 10:41:07 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -346,14 +346,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1209000.0,
-              "pct": -1.23,
+              "time": "9:10AM",
+              "price": 1208000.0,
+              "pct": -1.31,
               "prev_close": 1224000.0,
               "is_close": false,
               "date": "2026-12-18",
               "title": "장 초반 약세 출발",
-              "text": "코스피 전반이 흔들리는 가운데 동반 하락하며 장 초반부터 매수세가 붙지 못하는 모습"
+              "text": "개장 직후 낙폭을 보이며 출발했고 전일 대비 약세권에서 움직임이 시작됨"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1249000.0,
+              "pct": 2.04,
+              "prev_close": 1224000.0,
+              "is_close": false,
+              "date": "2026-12-18",
+              "title": "상승 전환 뚜렷",
+              "text": "마이크론의 HBM 시장 확대 기대감과 장비 공급 소식이 겹치며 약세에서 강세로 방향이 바뀜"
             }
           ],
           "slot_total": 4,
@@ -371,14 +381,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 177900.0,
-              "pct": -0.61,
+              "time": "9:10AM",
+              "price": 178800.0,
+              "pct": -0.11,
               "prev_close": 179000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 소폭 약세",
-              "text": "갤럭시 워치 관련 호재성 소식에도 주가는 반응하지 못하고 약세로 거래 시작"
+              "title": "보합권 등락",
+              "text": "개장 초 약보합으로 출발해 큰 변동 없이 좁은 범위에서 움직임이 이어짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 179400.0,
+              "pct": 0.22,
+              "prev_close": 179000.0,
+              "is_close": false,
+              "date": "2026-12-18",
+              "title": "소폭 반등 전환",
+              "text": "HBM 팹 관련 설비 투자 소식이 나온 가운데 약세에서 벗어나 소폭 오름세로 돌아섬"
             }
           ],
           "slot_total": 4,
@@ -418,14 +438,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 633000.0,
-              "pct": -0.16,
+              "time": "9:10AM",
+              "price": 638000.0,
+              "pct": 0.63,
               "prev_close": 634000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 보합권 약세",
-              "text": "공정거래 우수등급 소식이 잇따랐지만 주가에는 별다른 영향을 주지 못하며 소폭 하락 출발"
+              "title": "상승세로 출발",
+              "text": "장 초반부터 오름세를 보이며 거래를 시작해 상승 흐름이 비교적 일찍 자리 잡음"
+            },
+            {
+              "time": "10:20AM",
+              "price": 646000.0,
+              "pct": 1.89,
+              "prev_close": 634000.0,
+              "is_close": false,
+              "date": "2026-12-18",
+              "title": "오름폭 확대 중",
+              "text": "공정위 자율준수 AA 등급 소식이 전해진 뒤 상승폭이 장 초반보다 더 커짐"
             }
           ],
           "slot_total": 4,
@@ -465,14 +495,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 160800.0,
-              "pct": -0.43,
+              "time": "9:10AM",
+              "price": 162800.0,
+              "pct": 0.8,
               "prev_close": 161500.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 약세 출발",
-              "text": "AI 냉각·로봇 사업 재평가 기대를 담은 증권가 보고서에도 아직 매수세로 이어지지 못함"
+              "title": "완만한 강세 출발",
+              "text": "개장 직후부터 꾸준한 오름세를 보이며 하루를 시작함"
+            },
+            {
+              "time": "10:20AM",
+              "price": 163150.0,
+              "pct": 1.02,
+              "prev_close": 161500.0,
+              "is_close": false,
+              "date": "2026-12-18",
+              "title": "오름세 소폭 이어감",
+              "text": "서울대와의 피지컬 AI 연구센터 구축 소식이 나온 뒤에도 상승폭이 크게 늘지 않고 유지 중"
             }
           ],
           "slot_total": 4,
@@ -512,14 +552,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-17",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 269500.0,
-              "pct": 1.7,
+              "time": "9:10AM",
+              "price": 267500.0,
+              "pct": 0.94,
               "prev_close": 265000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 강세 출발",
-              "text": "금융지원과 신사업 소식이 잇따른 가운데 장 초반부터 상승세를 뚜렷하게 나타내는 중"
+              "title": "상승 출발 지속",
+              "text": "장 초반부터 오름세로 시작해 비교적 안정적인 강세 흐름을 이어감"
+            },
+            {
+              "time": "10:20AM",
+              "price": 270000.0,
+              "pct": 1.89,
+              "prev_close": 265000.0,
+              "is_close": false,
+              "date": "2026-12-18",
+              "title": "오름폭 확대 흐름",
+              "text": "새만금 AI 데이터센터 대규모 투자 협약 소식이 전해지며 상승폭이 한층 커짐"
             }
           ],
           "slot_total": 4,
@@ -550,7 +600,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-17-kr.md",
       "refreshed_at": "2026-12-17 18:00:50 KST",
-      "slots_refreshed_at": "2026-12-18 09:20:51 KST"
+      "slots_refreshed_at": "2026-12-18 10:41:07 KST"
     }
   }
 };
