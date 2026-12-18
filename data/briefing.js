@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-18 14:04:49 KST",
+  "generated_at": "2026-12-18 15:40:44 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -353,7 +353,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-18",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후 전 거래일 대비 하락 출발하며 약세로 하루를 시작함"
+              "text": "전일 대비 약세로 출발하며 하락 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -362,8 +362,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1224000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "오전 중 낙폭 만회",
-              "text": "오전 들어 매수세가 유입되며 하락분을 지우고 상승 전환에 성공함"
+              "title": "반등 성공",
+              "text": "장 초반 낙폭을 딛고 오전 중 상승 전환에 성공하며 분위기 반전"
             },
             {
               "time": "1:00PM",
@@ -372,8 +372,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1224000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "상승폭 다소 둔화",
-              "text": "기후테크·반도체 클러스터 상생 협력 소식 속 상승폭은 소폭 줄어든 채 유지 중"
+              "title": "상승폭 축소",
+              "text": "오전 상승분을 대부분 반납하며 보합권까지 상승폭이 줄어듦"
+            },
+            {
+              "time": "마감",
+              "price": 1218000.0,
+              "pct": -0.49,
+              "prev_close": 1224000.0,
+              "is_close": true,
+              "date": "2026-12-18",
+              "title": "약세로 마감",
+              "text": "삼성전자 D램 1위 탈환 전망 등 경쟁 이슈가 부각된 가운데 하락 전환해 마감"
             }
           ],
           "slot_total": 4,
@@ -397,8 +407,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 179000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 약보합",
-              "text": "개장 직후 소폭 하락하며 약세로 출발, 눈에 띄는 변동 없이 흐름 지속됨"
+              "title": "장 초반 소폭 약세",
+              "text": "장 시작부터 약보합권에서 거래되며 하락 흐름 유지"
             },
             {
               "time": "10:30AM",
@@ -407,8 +417,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 179000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "낙폭 점차 확대",
-              "text": "오전 중반 들어 하락폭이 더 커지며 전 거래일 대비 약세가 짙어짐"
+              "title": "낙폭 소폭 확대",
+              "text": "오전 중 하락폭이 점차 커지며 약세 흐름이 이어지는 모습"
             },
             {
               "time": "1:00PM",
@@ -417,8 +427,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 179000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "오후까지 약세 지속",
-              "text": "대규모 美 투자 확대와 D램 점유율 1위 전망 소식에도 낙폭은 더 커진 채 이어가는 중"
+              "title": "낙폭 유지 중",
+              "text": "오후 들어서도 하락세가 이어지며 하루 중 저점에 근접하는 흐름"
+            },
+            {
+              "time": "마감",
+              "price": 176400.0,
+              "pct": -1.45,
+              "prev_close": 179000.0,
+              "is_close": true,
+              "date": "2026-12-18",
+              "title": "낙폭 확대 마감",
+              "text": "D램 1위 탈환 전망 속 오전 매도 이후 오후 매수세 유입됐으나 낙폭 커지며 마감"
             }
           ],
           "slot_total": 4,
@@ -464,8 +484,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 634000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 소폭 상승",
-              "text": "개장 직후 완만한 오름세로 출발하며 전 거래일 대비 소폭 강세를 보임"
+              "title": "장 초반 강보합 출발",
+              "text": "장 시작과 함께 소폭 상승하며 완만한 강보합 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -474,8 +494,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 634000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "오전 상승폭 확대",
-              "text": "오전 중반 들어 상승폭이 더 커지며 하루 중 가장 높은 수준까지 올라섬"
+              "title": "상승폭 확대",
+              "text": "오전 중 상승폭이 소폭 커지며 하루 중 고점 부근에서 거래"
             },
             {
               "time": "1:00PM",
@@ -484,8 +504,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 634000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "상승폭 일부 반납",
-              "text": "동반위 방산 상생평가 최우수 소식 속에서도 오전 고점 대비 상승폭은 다소 줄어듦"
+              "title": "상승폭 축소",
+              "text": "오전 상승분을 일부 반납하며 상승폭이 줄어드는 흐름 전개"
+            },
+            {
+              "time": "마감",
+              "price": 627000.0,
+              "pct": -1.1,
+              "prev_close": 634000.0,
+              "is_close": true,
+              "date": "2026-12-18",
+              "title": "하락 전환 마감",
+              "text": "오후 들어 상승분을 모두 반납하고 하락 전환하며 하루를 마무리"
             }
           ],
           "slot_total": 4,
@@ -531,8 +561,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161500.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 강세 출발",
-              "text": "개장 직후 전 거래일 대비 오름세로 시작하며 비교적 강한 상승률을 기록함"
+              "title": "장 초반 상승 출발",
+              "text": "장 시작과 함께 오름세로 출발하며 강보합권에서 거래"
             },
             {
               "time": "10:30AM",
@@ -541,8 +571,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161500.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "상승폭 점차 둔화",
-              "text": "오전 중반 들어 초반 상승폭을 다소 반납하며 오름세가 눈에 띄게 둔화됨"
+              "title": "상승폭 축소",
+              "text": "오전 중 상승폭이 점차 줄어들며 상승세가 약해지는 모습"
             },
             {
               "time": "1:00PM",
@@ -551,8 +581,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161500.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "오름폭 더 줄어듦",
-              "text": "서울대와의 피지컬 AI 연구센터 설립 소식에도 상승폭은 더 줄어든 채 유지 중"
+              "title": "상승폭 추가 축소",
+              "text": "오후 들어서도 상승폭이 계속 줄어들며 보합권에 근접하는 흐름"
+            },
+            {
+              "time": "마감",
+              "price": 161500.0,
+              "pct": 0.0,
+              "prev_close": 161500.0,
+              "is_close": true,
+              "date": "2026-12-18",
+              "title": "보합 마감",
+              "text": "AI 데이터센터 냉각 수주 소식 등에도 상승폭이 모두 사라지며 보합으로 마감"
             }
           ],
           "slot_total": 4,
@@ -598,8 +638,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 265000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "장 초반 강세 출발",
-              "text": "개장 직후 전 거래일 대비 상승 출발하며 비교적 견조한 오름세를 보임"
+              "title": "장 초반 상승 출발",
+              "text": "장 시작부터 오름세를 보이며 상승 흐름으로 출발"
             },
             {
               "time": "10:30AM",
@@ -608,8 +648,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 265000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "오전 상승폭 확대",
-              "text": "오전 중반 들어 상승폭이 눈에 띄게 커지며 강세 흐름이 뚜렷해짐"
+              "title": "상승폭 확대",
+              "text": "오전 중 상승폭이 눈에 띄게 커지며 강세 흐름이 뚜렷해짐"
             },
             {
               "time": "1:00PM",
@@ -618,8 +658,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 265000.0,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "오후 들어 급등세",
-              "text": "파업 포상금 비교 보도 속에서도 상승폭이 한층 더 커지며 하루 중 최고 수준을 이어가는 중"
+              "title": "상승폭 최대 확대",
+              "text": "새만금 AI 데이터센터 사업 관련 기대감 속 하루 중 상승폭이 가장 크게 벌어짐"
+            },
+            {
+              "time": "마감",
+              "price": 272000.0,
+              "pct": 2.64,
+              "prev_close": 265000.0,
+              "is_close": true,
+              "date": "2026-12-18",
+              "title": "상승폭 일부 반납 마감",
+              "text": "사업비 확대 소식에도 오후 들어 상승폭을 다소 반납하며 강세로 마감"
             }
           ],
           "slot_total": 4,
@@ -650,7 +700,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-17-kr.md",
       "refreshed_at": "2026-12-17 18:00:50 KST",
-      "slots_refreshed_at": "2026-12-18 14:04:49 KST"
+      "slots_refreshed_at": "2026-12-18 15:40:44 KST"
     }
   }
 };
