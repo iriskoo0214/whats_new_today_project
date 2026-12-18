@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-18 18:01:07 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-18 23:10:48 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 267.7699890136719,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "장중 상승세 유지",
-              "text": "AWS 클라우드 및 AI 확장 투자 소식에 투자자 관심이 모이며 완만한 오름세가 이어짐"
+              "title": "상승세로 출발",
+              "text": "클라우드플레어와의 디지털 잠금장치 협력 소식이 전해지며 매수세가 꾸준히 유입되는 흐름"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 267.7699890136719,
               "is_close": true,
               "date": "2026-12-17",
-              "title": "오후 들어 상승폭 확대",
-              "text": "장 초반 올랐던 흐름이 후반으로 갈수록 더 강해지며 하루 중 가장 높은 수준으로 마무리"
+              "title": "상승폭 확대 마감",
+              "text": "양자컴퓨팅을 핵심 승부처로 낙점했다는 CEO 발언과 2027년 트렌드 보고서가 호재로 작용하며 상승폭을 키움"
             }
           ],
           "slot_total": 2,
@@ -89,13 +89,13 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 431.29998779296875,
-              "pct": 2.13,
+              "price": 433.6499938964844,
+              "pct": 2.69,
               "prev_close": 422.2900085449219,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "장 초반부터 강세",
-              "text": "코파일럿 유료 좌석 수 비공개 등 성장 둔화 우려 속에서도 사이버보안 강점 부각되며 상승 출발"
+              "title": "견조한 오름세",
+              "text": "씨티의 목표가 하향 소식에도 불구하고 매수세가 꾸준히 유입되며 상승 흐름을 이어감"
             },
             {
               "time": "마감",
@@ -104,8 +104,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 422.2900085449219,
               "is_close": true,
               "date": "2026-12-17",
-              "title": "상승폭 크게 확대",
-              "text": "장 초반 오름세가 오후로 갈수록 더욱 강해지며 하루 중 가장 높은 상승률로 이어가는 중"
+              "title": "상승폭 더 확대",
+              "text": "빌 애크먼의 투자자 대상 긍정 메시지가 전해지며 장 막판 상승폭을 한층 더 키우며 마무리"
             }
           ],
           "slot_total": 2,
@@ -151,8 +151,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 29.969999313354492,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "두 자릿수 급등세",
-              "text": "인도 양자컴퓨팅 센터 설립 소식과 경쟁사 리게티 동반 강세 속 투자 매력 비교 기사까지 겹침"
+              "title": "강한 상승세 지속",
+              "text": "인도 양자컴퓨팅 시장 진출 소식이 호재로 작용하며 상승 흐름이 하루 종일 꾸준히 이어짐"
             },
             {
               "time": "마감",
@@ -161,8 +161,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 29.969999313354492,
               "is_close": true,
               "date": "2026-12-17",
-              "title": "상승폭 더 커져",
-              "text": "장 초반 큰 폭 오름세가 후반으로 갈수록 한층 가팔라지며 두 자릿수 상승률로 마감"
+              "title": "두자릿수 급등 마감",
+              "text": "성장 시험대에 직면했다는 평가에도 매수세가 몰리며 상승폭을 크게 키우고 하루를 마무리"
             }
           ],
           "slot_total": 2,
@@ -208,8 +208,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 123.27999877929688,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "폭등 수준 급등",
-              "text": "러트닉의 베선트 책임론 공방 속에서도 나스닥 급등을 이끌며 시장 전체 상승을 주도함"
+              "title": "가파른 급등세",
+              "text": "마이크론 가이던스 실망 소식에도 불구하고 전날 급등 흐름을 이어가며 강한 상승세를 유지"
             },
             {
               "time": "마감",
@@ -218,8 +218,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 123.27999877929688,
               "is_close": true,
               "date": "2026-12-17",
-              "title": "상승폭 더욱 확대",
-              "text": "뉴욕증시가 일제히 급등하는 가운데 상승폭이 더 커지며 하루 중 최고 수준으로 마감"
+              "title": "두자릿수 급등 마감",
+              "text": "캐시 우드의 경고성 메시지와 반도체주 전반의 약세 속에서도 상승폭을 더욱 확대하며 마무리"
             }
           ],
           "slot_total": 2,
@@ -265,8 +265,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 11.979999542236328,
               "is_close": false,
               "date": "2026-12-17",
-              "title": "저가 매수세 유입",
-              "text": "52주 신저가 기록 이후 바닥 매수 기회라는 분석이 잇따르며 반등 흐름이 나타남"
+              "title": "상승폭 확대 중",
+              "text": "수익성 높은 사업 구조를 구축 중이라는 평가가 나오며 매수세가 유입되고 오름폭이 커짐"
             },
             {
               "time": "마감",
@@ -275,8 +275,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 11.979999542236328,
               "is_close": true,
               "date": "2026-12-17",
-              "title": "반등폭 확대 마감",
-              "text": "성장 모멘텀은 꺾이지 않았다는 평가 속 장 후반으로 갈수록 상승폭이 커지며 마무리"
+              "title": "상승세 더욱 강화",
+              "text": "향후 주가 전망에 대한 긍정적 분석이 이어지며 장 막판 상승폭을 한층 키우며 마무리"
             }
           ],
           "slot_total": 2,
@@ -306,7 +306,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-18-us.md",
-      "refreshed_at": "2026-12-18 07:01:06 KST"
+      "refreshed_at": "2026-12-18 07:01:06 KST",
+      "slots_refreshed_at": "2026-12-18 23:10:48 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
