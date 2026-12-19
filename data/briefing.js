@@ -1,9 +1,9 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-19 15:04:54 KST",
+  "generated_at": "2026-12-20 01:55:29 KST",
   "refreshed": [],
   "slots_refreshed": [
-    "kr"
+    "us"
   ],
   "default": "us",
   "markets": {
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.82000732421875,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "실적 부진 여파 지속",
-              "text": "2분기 실적 실망과 소프트웨어 부진이 부각되며 약세 흐름을 이어가는 중"
+              "title": "상승세 지속",
+              "text": "장 초반부터 꾸준한 오름세를 유지하며 상승폭을 이어가는 모습이 나타남"
             },
             {
               "time": "마감",
@@ -61,8 +61,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.82000732421875,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "낙폭 축소하며 반등",
-              "text": "퀀텀 매출 전망 관련 할인 거래 가능성이 제기됐지만 저가 매수세가 유입되며 상승 전환"
+              "title": "상승폭 확대 마감",
+              "text": "CTO 기조연설 등 긍정적 소식이 이어지는 가운데 오후 들어 상승폭을 키우며 하루를 마감"
             }
           ],
           "slot_total": 2,
@@ -108,8 +108,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 439.20001220703125,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "양자보안 소식에 강세",
-              "text": "양자내성암호 전환 목표를 2027년 말로 앞당겼다는 소식이 전해지며 매수세가 유입"
+              "title": "견조한 상승 흐름",
+              "text": "자본지출 관련 논란에도 불구하고 꾸준한 매수세가 유입되며 상승세를 이어감"
             },
             {
               "time": "마감",
@@ -118,8 +118,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 439.20001220703125,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "추천 종목 선정 겹호재",
-              "text": "대형주 최고 추천 종목으로 선정된 소식까지 더해지며 상승폭을 키우며 유지 중"
+              "title": "상승폭 확대 마감",
+              "text": "암호화 전환 가속화 소식이 전해진 이후 오후 들어 상승폭을 더욱 키우며 거래 마감"
             }
           ],
           "slot_total": 2,
@@ -165,8 +165,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 33.04999923706055,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "퀀텀주 랠리 동반 급등",
-              "text": "퀀티넘과 리게티 등 퀀텀 관련주 전반이 함께 오르며 큰 폭의 상승세를 이어감"
+              "title": "급등세 유지",
+              "text": "양자내성암호 기대감에 힘입은 폭등세가 장중 내내 이어지며 큰 폭의 상승 지속"
             },
             {
               "time": "마감",
@@ -175,8 +175,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 33.04999923706055,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "상승폭 일부 반납",
-              "text": "장중 두 자릿수 급등 흐름을 이어가다 막판 들어 상승분 일부를 반납하는 모습"
+              "title": "상승폭 다소 둔화",
+              "text": "장중 큰 폭의 급등 이후 양자컴퓨팅 고평가 논란이 제기되며 상승폭이 일부 줄어든 채 마감"
             }
           ],
           "slot_total": 2,
@@ -217,13 +217,13 @@ window.NOTEFOLIO_BRIEFING = {
           "slots": [
             {
               "time": "11:30PM",
-              "price": 136.36000061035156,
-              "pct": -1.02,
+              "price": 137.64999389648438,
+              "pct": -0.09,
               "prev_close": 137.77000427246094,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "제재 우려에 눌림",
-              "text": "중국 우회 의혹과 제재 확대 소식에 가격 결정력 약화 우려까지 겹치며 약세 출발"
+              "title": "보합권 등락",
+              "text": "트럼프 경제팀 내홍 소식 속에서도 큰 방향성 없이 좁은 범위에서 등락을 거듭함"
             },
             {
               "time": "마감",
@@ -232,8 +232,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 137.77000427246094,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "저가 매수 유입 반등",
-              "text": "오전 부담 요인에도 불구하고 저가 매수세가 유입되며 상승 전환에 성공하는 모습"
+              "title": "상승 전환 마감",
+              "text": "장 막판 매수세가 유입되며 보합권에서 벗어나 상승폭을 키운 채 거래를 마감"
             }
           ],
           "slot_total": 2,
@@ -279,8 +279,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.609999656677246,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "목표가 상향 전망 부각",
-              "text": "여전히 높은 상승 여력이 제시된 목표주가 전망이 부각되며 상승 흐름을 이어감"
+              "title": "저항선 시험하며 반등",
+              "text": "약세 장세 속에서도 주요 저항선을 시험하며 꾸준한 상승 흐름을 이어감"
             },
             {
               "time": "마감",
@@ -289,8 +289,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.609999656677246,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "상승폭 일부 되돌림",
-              "text": "장중 강세를 이어가다 막판 들어 상승폭을 일부 반납하며 흐름이 다소 주춤해짐"
+              "title": "상승폭 확대 마감",
+              "text": "장 후반 들어 상승 탄력이 더해지며 하루 중 가장 높은 상승폭을 기록한 채 마감"
             }
           ],
           "slot_total": 2,
@@ -320,7 +320,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-19-us.md",
-      "refreshed_at": "2026-12-19 07:06:14 KST"
+      "refreshed_at": "2026-12-19 07:06:14 KST",
+      "slots_refreshed_at": "2026-12-20 01:55:29 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
