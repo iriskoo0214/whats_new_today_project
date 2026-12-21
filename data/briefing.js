@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-21 10:40:42 KST",
+  "generated_at": "2026-12-21 13:10:51 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -368,18 +368,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "약보합 출발",
-              "text": "장 초반 보합권에서 시작한 뒤 별다른 재료 없이 거래가 진행됨"
+              "title": "보합 출발",
+              "text": "장 초반 전일 수준에서 출발하며 별다른 방향성 없이 거래가 시작됨"
             },
             {
-              "time": "10:20AM",
-              "price": 1215000.0,
-              "pct": -0.82,
+              "time": "10:30AM",
+              "price": 1213000.0,
+              "pct": -0.98,
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오전 들어 낙폭 확대",
-              "text": "저PER 밸류 부각 기사가 나온 직후에도 매수세가 붙지 않으며 하락폭이 커짐"
+              "title": "오전 중 조정",
+              "text": "오전 들어 매수세가 약해지며 하락 전환, 장중 가장 낮은 가격대를 형성함"
+            },
+            {
+              "time": "12:50PM",
+              "price": 1240000.0,
+              "pct": 1.22,
+              "prev_close": 1225000.0,
+              "is_close": false,
+              "date": "2026-12-21",
+              "title": "오후 들어 반등",
+              "text": "오전 약세를 딛고 낙폭을 메우며 상승 전환, 하루 중 가장 높은 수준까지 올라섬"
             }
           ],
           "slot_total": 4,
@@ -425,18 +435,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 178100.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "소폭 상승 출발",
-              "text": "장 초반 완만한 상승세로 출발해 18만원선 부근에서 움직임을 이어감"
+              "title": "소폭 강세 지속",
+              "text": "장 초반부터 완만한 오름세로 출발해 큰 변동 없이 상승 기조를 이어감"
             },
             {
-              "time": "10:20AM",
-              "price": 178700.0,
-              "pct": 0.34,
+              "time": "10:30AM",
+              "price": 178400.0,
+              "pct": 0.17,
               "prev_close": 178100.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 줄며 숨고르기",
-              "text": "18만원선 탈환 시도 기사와 저평가 분석이 나왔지만 상승폭은 다소 둔화됨"
+              "title": "상승폭 둔화",
+              "text": "오전 중반 들어 상승 탄력이 약해지며 전 시점 대비 오름폭이 줄어듦"
+            },
+            {
+              "time": "12:50PM",
+              "price": 181300.0,
+              "pct": 1.8,
+              "prev_close": 178100.0,
+              "is_close": false,
+              "date": "2026-12-21",
+              "title": "HBM 소식에 급등",
+              "text": "HBM 출하량 1위 탈환 전망 보도가 나온 직후 매수세가 유입되며 상승폭이 크게 확대됨"
             }
           ],
           "slot_total": 4,
@@ -482,18 +502,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "견조한 상승세 출발",
-              "text": "장 초반부터 꾸준한 매수세가 유입되며 완만한 오름세로 거래를 시작함"
+              "title": "강보합 출발",
+              "text": "장 초반 완만한 상승으로 거래를 시작하며 견조한 흐름을 보임"
             },
             {
-              "time": "10:20AM",
-              "price": 639000.0,
-              "pct": 1.91,
+              "time": "10:30AM",
+              "price": 641000.0,
+              "pct": 2.23,
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오전 내내 오름폭 확대",
-              "text": "보훈 사업 관련 소식이 잇따라 전해진 가운데 상승폭이 점차 커지는 흐름"
+              "title": "오전 상승폭 확대",
+              "text": "히어로즈 패밀리 후원 소식이 전해지는 가운데 오전 내내 상승폭이 점차 커짐"
+            },
+            {
+              "time": "12:50PM",
+              "price": 687000.0,
+              "pct": 9.57,
+              "prev_close": 627000.0,
+              "is_close": false,
+              "date": "2026-12-21",
+              "title": "급등세로 전환",
+              "text": "항공기부품주 상승랠리 보도와 함께 오후 들어 상승폭이 크게 벌어지며 강세가 두드러짐"
             }
           ],
           "slot_total": 4,
@@ -517,18 +547,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "강한 상승 출발",
-              "text": "장 초반부터 큰 폭의 오름세로 시작하며 주목받는 흐름을 이어감"
+              "title": "급등 출발",
+              "text": "장 초반부터 큰 폭의 상승으로 출발하며 강한 매수세가 유입됨"
             },
             {
-              "time": "10:20AM",
-              "price": 173800.0,
-              "pct": 7.48,
+              "time": "10:30AM",
+              "price": 171600.0,
+              "pct": 6.12,
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
               "title": "상승폭 다소 둔화",
-              "text": "그램 프로 공개 등 신제품 소식에도 오전 중 오름폭이 소폭 줄어드는 양상"
+              "text": "오전 중 초반의 급등세가 한풀 꺾이며 상승폭이 눈에 띄게 줄어듦"
+            },
+            {
+              "time": "12:50PM",
+              "price": 169700.0,
+              "pct": 4.95,
+              "prev_close": 161700.0,
+              "is_close": false,
+              "date": "2026-12-21",
+              "title": "오름폭 추가 축소",
+              "text": "그램 프로 공개, AI 가전 경쟁 소식에도 상승폭이 점심께 들어 더욱 줄어드는 흐름"
             }
           ],
           "slot_total": 4,
@@ -552,18 +592,28 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "큰 폭 상승 출발",
-              "text": "장 초반부터 눈에 띄는 강세로 출발하며 투자심리가 양호한 모습을 보임"
+              "title": "강세 출발",
+              "text": "장 초반부터 뚜렷한 상승세로 출발하며 매수세가 활발하게 유입됨"
             },
             {
-              "time": "10:20AM",
-              "price": 296500.0,
-              "pct": 8.81,
+              "time": "10:30AM",
+              "price": 293250.0,
+              "pct": 7.61,
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오전 상승폭 더 확대",
-              "text": "수소전기 버스 출시 소식이 전해진 뒤 오름폭이 오전 들어 한층 더 커짐"
+              "title": "상승폭 가파르게 확대",
+              "text": "오전 중반 들어 오름폭이 크게 커지며 강한 상승 흐름이 이어짐"
+            },
+            {
+              "time": "12:50PM",
+              "price": 309000.0,
+              "pct": 13.39,
+              "prev_close": 272500.0,
+              "is_close": false,
+              "date": "2026-12-21",
+              "title": "장중 급등 지속",
+              "text": "새만금 AI 투자 확대 소식이 전해진 뒤 상승폭이 하루 중 최고 수준으로 벌어짐"
             }
           ],
           "slot_total": 4,
@@ -594,7 +644,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-18-kr.md",
       "refreshed_at": "2026-12-18 18:01:07 KST",
-      "slots_refreshed_at": "2026-12-21 10:40:42 KST"
+      "slots_refreshed_at": "2026-12-21 13:10:51 KST"
     }
   }
 };
