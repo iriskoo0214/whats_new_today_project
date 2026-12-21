@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21 15:41:02 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-21 18:01:07 KST",
+  "refreshed": [
     "kr"
   ],
-  "default": "us",
+  "slots_refreshed": [],
+  "default": "kr",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
@@ -324,7 +324,7 @@
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 12. 18. 6:01PM",
+      "label": "한국 증시 요약 2026. 12. 21. 6:01PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -338,27 +338,27 @@
         "다시 찾아올게요."
       ],
       "next": "us",
-      "headline": "국내 5종목 중 3종목 상승, 2종목 하락 — 현대차가 +2.83%로 가장 많이 올랐고 한화에어로스페이스가 -1.10%로 가장 부진했습니다.",
-      "market_headline": "외국인 11거래일째 매도에도 코스피 5150선 방어",
+      "headline": "국내 5종목 중 5종목 상승 — 현대차가 +15.23%로 가장 많이 올랐고 SK하이닉스가 +1.80%로 상승폭이 가장 작았습니다.",
+      "market_headline": "기관 1.3조 매수에 코스피 2.72% 급등 5290선",
       "market_card": {
-        "title": "코스피 약보합 마감...5150선 지키며 숨고르기, 코스닥은 0.47% 상승",
+        "title": "코스피 2.72% 급등 마감...오전 저점서 134포인트 반등하며 5290선 회복",
         "bullets": [
-          "외국인 11거래일째 매도세 지속",
-          "조선·원전·건설·바이오 강세 마감",
-          "원/달러 환율 이틀째 하락 1,338원대"
+          "기관 1.3조원 순매수에 지수 급등 견인",
+          "현대차 15% 급등하고 반도체·자동차주 동반 강세",
+          "뉴욕증시 훈풍과 수출 호조에 원화 강세"
         ]
       },
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - 재료 없이 강보합",
-          "body": "SK하이닉스는 충북도와 반도체 클러스터 지정에 손을 잡고 용인 클러스터 방류수 주민 공동점검을 추진한다는 소식 속에 +0.08% 오른 <b>1,225,000원</b> 마감했다. 탄소제거 성과 선구매 검토 등 기후테크 판로 지원 행보도 이어지며 ESG 경영 보폭을 넓히는 모습이다.",
-          "pct": 0.08,
-          "price": 1225000.0,
-          "prev_close": 1224000.0,
+          "title": "SK하이닉스 - 레버리지 ETF 논란 속 상승",
+          "body": "SK하이닉스는 메모리 전공정 압박 우려가 제기된 가운데서도 +1.80% 오른 <b>1,247,000원</b> 마감. 이찬진 전 위원장이 삼전닉스 레버리지 ETF 상장폐지 논의를 거론하며 단일종목 레버리지 상품에 대한 투자자들의 관심이 재조명되는 모습이다.",
+          "pct": 1.8,
+          "price": 1247000.0,
+          "prev_close": 1225000.0,
           "currency": "KRW",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "slots": [
             {
               "time": "9:10AM",
@@ -367,8 +367,8 @@
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "보합 출발",
-              "text": "장 초반 전일 종가 수준에서 거래를 시작하며 뚜렷한 방향성 없이 움직임이 이어짐"
+              "title": "보합 출발 후 조정",
+              "text": "오전 초반 전일 수준에서 시작했으나 곧바로 하락 전환하며 약세로 돌아섬"
             },
             {
               "time": "10:30AM",
@@ -377,8 +377,8 @@
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오전 약세 전환",
-              "text": "오전 중 상승분을 반납하며 낙폭을 키웠고 장중 가장 저조한 흐름을 보임"
+              "title": "오전 약세 흐름",
+              "text": "장 초반 밀렸던 흐름이 오전 내내 이어지며 하루 중 저점권에 머무르는 모습"
             },
             {
               "time": "1:00PM",
@@ -388,7 +388,7 @@
               "is_close": false,
               "date": "2026-12-21",
               "title": "오후 들어 반등",
-              "text": "점심 무렵부터 매수세가 유입되며 오전 약세를 뒤집고 플러스권으로 올라섬"
+              "text": "오전 약세를 딛고 오후 들어 매수세가 유입되며 플러스권으로 올라섬"
             },
             {
               "time": "마감",
@@ -397,45 +397,45 @@
               "prev_close": 1225000.0,
               "is_close": true,
               "date": "2026-12-21",
-              "title": "상승폭 확대 유지",
-              "text": "삼성전자의 HBM 추월 전망 보도에도 불구하고 상승세를 유지하며 오름폭을 더 키움"
+              "title": "상승폭 확대 마감",
+              "text": "오후 반등이 힘을 받아 상승폭을 키우며 하루 중 가장 높은 수준에서 거래 마감"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "충북도, SK하이닉스 등과 반도체 클러스터 지정 맞손",
-              "original": "충북도, SK하이닉스 등과 반도체 클러스터 지정 맞손",
-              "source": "아이뉴스24",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MM3lWbnEtdnFVS1Q1LXlSRmNSM3l3LXRNdkVfLTB5cU1pY1VpM1VQc2p0a01TUVdhM2VWazNMM3ViNGtWNFFJNFhNaw?oc=5",
-              "published": "2026-12-18T17:34:23+09:00"
+              "title": "이찬진 “삼전닉스 단일종목 레버리지 ETF 도입 여전히 후회”",
+              "original": "이찬진 “삼전닉스 단일종목 레버리지 ETF 도입 여전히 후회”",
+              "source": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fVGZjOUZJZVl3a0ZHNHdwX29lVzdRM0w2NGlKa0dDUnNpYVNNVFhnUzNEVXFKTkVtQXF4bmJIWEpUS3MyUXJSQXBJOHBfMnl5dkE?oc=5",
+              "published": "2026-12-21T17:57:08+09:00"
             },
             {
-              "title": "SK하이닉스, 용인 클러스터 방류수 주민 공동점검 추진",
-              "original": "SK하이닉스, 용인 클러스터 방류수 주민 공동점검 추진",
-              "source": "매일일보",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PdnhEblJUZmtGS2FUM3RyRmJXVUpBV2h5NGFVYlZIVlRGaVJ3Wks5bEwwNkhnZGxVMF9YSDh6dV9kWVJzOE5HMUxtYXEzUXJ2OFVhN3AtaFB5RHc2MEdpYjNJNWI?oc=5",
-              "published": "2026-12-18T17:27:52+09:00"
+              "title": "삼성·SK, 240조 美 투자에도…메모리 전공정까지 압박하나",
+              "original": "삼성·SK, 240조 美 투자에도…메모리 전공정까지 압박하나",
+              "source": "이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUV6WkNMeEN6ZFlEd3hnVnlTX3Rmc3Uzbi1aU04tUTlzVFZWSHdwRVJ5NFpsbmRya1NMTmNuN19ZUXE3ZFNZSEE5MGUtb2QwRlRfZFFCb1dwbWxtTC10U2FsdnBQREVGNlpCSW93VHpUa2lXZDBnQTc3YXI1VmVSXw?oc=5",
+              "published": "2026-12-21T17:52:40+09:00"
             },
             {
-              "title": "SK하이닉스, 탄소제거 성과 선구매 검토…기후테크 판로 지원",
-              "original": "SK하이닉스, 탄소제거 성과 선구매 검토…기후테크 판로 지원",
-              "source": "매일일보",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQNmRhYXhVNW54dnVxNXlvcEYzNzFGZ0NIWDlNSG1IbjlpX0Vmc0VsajF4bnF5Z19famhXV1l0aTgtS3VBdEl2NGtJV3lYNDlvWVZnbnpKSk1Sb183RjlVM3hubkw?oc=5",
-              "published": "2026-12-18T17:27:50+09:00"
+              "title": "이찬진, 레버리지 ETF 상장폐지 논의…삼성전자·SK하이닉스 투자금은 어떻게",
+              "original": "이찬진, 레버리지 ETF 상장폐지 논의…삼성전자·SK하이닉스 투자금은 어떻게",
+              "source": "톱스타뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kLWEwYVhxYkFUQVhWZmJCX0F1RUFWSVpLc0J3akFfNDQyVzFvb1NzcmhWOGd5MHUzbTJXRVhXeGNQZHFpUU1vNHpDMTg0Qk1rR1NTaV9PRGs3RUpnT3I3bWVuSnBpckJHOUc3UzJLWS1GZw?oc=5",
+              "published": "2026-12-21T17:51:59+09:00"
             }
           ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 美 메모리 동맹에 공급망 변수",
-          "body": "삼성전자는 애플과 마이크론의 11조5000억원 규모 '미국산 메모리' 동맹이 공급망 변수로 떠오르며 -0.50% 내린 <b>178,100원</b> 마감했다. 다만 세계 D램 1위 복귀설과 함께 마이크론이 2028년까지 수급이 더 빡빡해질 것으로 내다봤다는 분석도 나온다.",
-          "pct": -0.5,
-          "price": 178100.0,
-          "prev_close": 179000.0,
+          "title": "삼성전자 - 반도체 투자 기대에 급등",
+          "body": "삼성전자는 SK하이닉스와 함께 올해 반도체 설비투자가 120조원대에 이를 것이라는 전망 속에 +4.21% 오른 <b>185,600원</b> 마감. 차세대 TV '더 퍼스트 룩 2027' 영상 공개도 맞물리며 투자심리가 살아나는 모습이다.",
+          "pct": 4.21,
+          "price": 185600.0,
+          "prev_close": 178100.0,
           "currency": "KRW",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "slots": [
             {
               "time": "9:10AM",
@@ -445,7 +445,7 @@
               "is_close": false,
               "date": "2026-12-21",
               "title": "소폭 상승 출발",
-              "text": "장 초반 전일 대비 소폭 오른 채 거래를 시작하며 완만한 흐름을 보임"
+              "text": "전일 대비 작은 상승폭으로 장을 시작하며 큰 변동 없이 흐름을 이어감"
             },
             {
               "time": "10:30AM",
@@ -455,7 +455,7 @@
               "is_close": false,
               "date": "2026-12-21",
               "title": "보합권 횡보",
-              "text": "오전 내내 큰 변동 없이 비슷한 가격대에서 등락하며 방향을 탐색함"
+              "text": "오전 중반까지 상승폭이 줄어들며 전일 수준과 큰 차이 없는 보합권에서 움직임"
             },
             {
               "time": "1:00PM",
@@ -464,55 +464,55 @@
               "prev_close": 178100.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오후 들어 상승폭 확대",
-              "text": "점심 무렵부터 상승폭이 커지기 시작하며 오전보다 뚜렷한 오름세로 전환됨"
+              "title": "오후 들어 상승 가속",
+              "text": "오후 들어 반도체 설비투자 확대 전망이 전해지며 상승폭이 뚜렷하게 커짐"
             },
             {
               "time": "마감",
-              "price": 185900.0,
-              "pct": 4.38,
+              "price": 185600.0,
+              "pct": 4.21,
               "prev_close": 178100.0,
               "is_close": true,
               "date": "2026-12-21",
-              "title": "HBM 1위 전망에 급등",
-              "text": "내년 HBM 출하량 세계 1위 전망 보도가 나오며 오후 늦게 상승폭이 크게 확대됨"
+              "title": "상승폭 크게 확대",
+              "text": "반도체 업종 전반 강세 속 오후 상승세가 더욱 가팔라지며 하루 중 최고치로 마감"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "애플·마이크론 11조5000억 '미국산 메모리' 동맹…삼성전자·SK하이닉스 공급망 변수",
-              "original": "애플·마이크론 11조5000억 '미국산 메모리' 동맹…삼성전자·SK하이닉스 공급망 변수",
-              "source": "데일리경제",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUUlqSlQzejZNOHc3X0ZnOFQ5QkloWW1QSWFUSVRRS3gxVFFZajFxQWtaY3M1N3MxSmFEY1ZiSXd3MU1WQW9JbHZCaHF3T0tNcFZJWVJWdm8wNmtmdmlPeTNvbUxuRnhWWFExbg?oc=5",
-              "published": "2026-12-18T17:51:15+09:00"
+              "title": "삼성전자, 4.2% 급등 '18만 5,600원'…SK하이닉스도 1.8% 오른 124만 7,000 원",
+              "original": "삼성전자, 4.2% 급등 '18만 5,600원'…SK하이닉스도 1.8% 오른 124만 7,000 원",
+              "source": "KBC광주방송",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeTl0UmdrcnNfRnYyMmJYQ2lKN0FrbUJETElwX2RUcHJpUjhldzhybERfZWhTYVdhTDhiRGk3dFhpQlEybVNhcUFpaVJXb2RDeUtGWS1selpEMlZKeG90Sg?oc=5",
+              "published": "2026-12-21T17:30:43+09:00"
             },
             {
-              "title": "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
-              "original": "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
+              "title": "삼성전자, 차세대 TV 예고…'더 퍼스트 룩 2027' 영상 공개",
+              "original": "삼성전자, 차세대 TV 예고…'더 퍼스트 룩 2027' 영상 공개",
+              "source": "스마트투데이",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oZ3NKZDVmcEQwQ2hhTl9ob0k1VFg1aXcwUVUxS0NsZmd4ZHVxMmJ5SVhjd0RJZnpOQkhNMjdtSW9hc19VV0JWbm5qTHd1aWpBSVlYTGdoN1lkZjk1U2d3?oc=5",
+              "published": "2026-12-21T17:30:00+09:00"
+            },
+            {
+              "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망",
+              "original": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망",
               "source": "Chosunbiz",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVRUV0tOTkxwMS1oZDg1NmFzOUR6d21haFVwUElOaHN5ZTU1QmRGNnFIcnZDaVF6NVRPUlBfUkZQTkVidDlaLTZBUmNNNGU3X3NKQ3JEOVBGem5xZEFfS0g4aDdhTXJaTWF5ZkYwNXF1WDVSV1NYQzRxY1FHdnNXMjN30gGWAUFVX3lxTE5Ca2VEc2ZzeU9aOEo0dnRsWHZDd2prZkUyNzB6UE9kWWlSNUdKenRTVm5zOUxjN0dLU0htZVlXYUVqQk9FS0k3QWFmeWZLU3AtTElQNGtWY0xHejd4R1Y3Smp1akx1WkpuN0VoWmxtWW1FT2tucVR0UUIycXM0ZTJXa3NGVkhBemNMSmpmOHVEdjB2Nm1ldw?oc=5",
-              "published": "2026-12-18T17:36:25+09:00"
-            },
-            {
-              "title": "\"삼성전자 세계 D램 1위 복귀\"…마이크론 \"2028년꺄지 수급 더 빡빡\"",
-              "original": "\"삼성전자 세계 D램 1위 복귀\"…마이크론 \"2028년꺄지 수급 더 빡빡\"",
-              "source": "코리아리포트",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nMmlPU2lkRjJJRmpPWi1tMGl0Yl94eTFQU3BDU3dJd09JdnN0MzNTYVp4MzBrcVcybkp0bFZBTzVKekpWbWdGUE54VElIdEU2QWlnb1FjRFlhWmE0Ynd5bUZKb2JlT3JTcGVjWnNNWXE?oc=5",
-              "published": "2026-12-18T17:33:44+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDZmb1pHNlR6X1B5c1RRRHl6eUNHNjNfRW1aSWdnZE9yRW05anNaMjlRNjYxVm42M19hNzdZeHhya3B3MkZYdlNlLTFzRUpvNGFjaE1Hem9TQWVTZ2hOeWthUUxPbWpRV0VBUlZiTS15cWtWUXd1MTlySFU2Z1pqMTJn0gGWAUFVX3lxTFAxZkR6cFJ1dDVZeTNtYS1TZm83X2lOakZINzV2djRaTnloTV9EUEdEN3JqdHppaHR1c19xYXZNVkF6UjdBN3hLeW9wa3M3VC1XQmd0NnpiekdTMTZkcTY1cHBIdTZtcFpIa0NaSUZjZEpxRHFGY2pYZWpWZkkyR1JNWnhtWWFtRV9ENFc2dE8xRlpxdGdkQQ?oc=5",
+              "published": "2026-12-21T17:24:00+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 특별한 재료 없이 소폭 하락",
-          "body": "한화에어로스페이스는 -1.10% 내린 <b>627,000원</b> 마감했다.",
-          "pct": -1.1,
-          "price": 627000.0,
-          "prev_close": 634000.0,
+          "title": "한화에어로스페이스 - 방산 호황에 두 자릿수 급등",
+          "body": "한화에어로스페이스는 방산 호황을 타고 연초 최대 5000억원 조달에 나섰다는 소식 속에 +11.48% 오른 <b>699,000원</b> 마감. KAI의 FA-50·다목적 무인기 복합비행 성공 소식도 전해지며 방산주 전반에 대한 투자심리가 뜨거워진 모습이다.",
+          "pct": 11.48,
+          "price": 699000.0,
+          "prev_close": 627000.0,
           "currency": "KRW",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "slots": [
             {
               "time": "9:10AM",
@@ -521,8 +521,8 @@
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "완만한 강세 출발",
-              "text": "장 초반부터 상승세로 출발하며 전일 대비 꾸준히 오르는 흐름을 보임"
+              "title": "강보합 출발",
+              "text": "장 초반 소폭 오름세로 출발하며 전일 수준을 웃도는 흐름으로 거래를 시작함"
             },
             {
               "time": "10:30AM",
@@ -532,7 +532,7 @@
               "is_close": false,
               "date": "2026-12-21",
               "title": "상승폭 점차 확대",
-              "text": "오전 중반 들어 오름폭이 더 커지며 강세 흐름이 이어지는 모습을 보임"
+              "text": "오전 중반 들어 오름폭이 조금씩 커지며 상승 흐름이 서서히 강화되는 모습"
             },
             {
               "time": "1:00PM",
@@ -541,33 +541,55 @@
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "급등세로 전환",
-              "text": "오후 들어 천호 대공포 3차 양산 계약 소식이 전해지며 상승폭이 크게 확대됨"
+              "title": "상승폭 급격히 확대",
+              "text": "오후 들어 상승폭이 크게 불어나며 하루 중 가장 가파른 오름세로 전환됨"
             },
             {
               "time": "마감",
-              "price": 700000.0,
-              "pct": 11.64,
+              "price": 699000.0,
+              "pct": 11.48,
               "prev_close": 627000.0,
               "is_close": true,
               "date": "2026-12-21",
-              "title": "상승폭 최대치 경신",
-              "text": "양산 계약 관련 보도가 잇따라 나오며 장중 상승폭을 가장 크게 넓히며 흐름을 이어감"
+              "title": "두자릿수 상승 유지",
+              "text": "방산주 자금 조달 소식 속에 오후 상승세가 이어지며 큰 폭의 오름세를 유지 중"
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "[마켓인]방산 호황 탄 한화에어로스페이스, 연초 최대 5000억 조달",
+              "original": "[마켓인]방산 호황 탄 한화에어로스페이스, 연초 최대 5000억 조달",
+              "source": "이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckVKWjVxcDFNMVl3cmpWOGJaalFFazdKdFhDT3h4OFhmUU42ZHdvUS03UTBzVmNjR0xzay1iMmlweDB1WnF6UWRHWXF3UzFad0xKNWZxaU8zNXJHaHpmMFJ6eS12R0VWQ0ZWNzRQbWVDZUVjZzB6Ni1PdW9PV0ZMag?oc=5",
+              "published": "2026-12-21T17:55:04+09:00"
+            },
+            {
+              "title": "KAI, FA-50·다목적 무인기 복합비행 성공…자율비행 기술 검증",
+              "original": "KAI, FA-50·다목적 무인기 복합비행 성공…자율비행 기술 검증",
+              "source": "뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFN3ZxRzBWTVVJR0NUY21qcnoyZjlES0pDQkx6WURYS0lDYnV2ckR5OXluTHBtelNoQV90N29YRUloT1hMYkVnd3JGQkgzdWl0VkhLclBXTjJUSjh1?oc=5",
+              "published": "2026-12-21T17:30:00+09:00"
+            },
+            {
+              "title": "영웅의 헌신을 기억하고, 자녀의 꿈을 응원합니다…한화에어로스페이스, 히어로즈 패밀리 3년째 후원",
+              "original": "영웅의 헌신을 기억하고, 자녀의 꿈을 응원합니다…한화에어로스페이스, 히어로즈 패밀리 3년째 후원",
+              "source": "아시아투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15UndyOTBNMy1tVWFEdjZZUElIdjc5dHE2b1hYRzBhR3ByejhOWUV2TGJTTTJCMENyWUdrdzZTSDVJcWpxcFFobnlfV3RlVkZhWEtTY1k1Qk44SUZ0NXd2bHlLT1RvQ1l5X0wxS01n?oc=5",
+              "published": "2026-12-21T17:24:15+09:00"
+            }
+          ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - 재료 없이 강보합",
-          "body": "LG전자는 +0.12% 오른 <b>161,700원</b> 마감했다.",
-          "pct": 0.12,
-          "price": 161700.0,
-          "prev_close": 161500.0,
+          "title": "LG전자 - AI 에어컨 인증에 강세",
+          "body": "LG전자는 상업용 에어컨 22종과 시스템에어컨이 정부 AI 확인서를 획득했다는 소식 속에 +4.27% 오른 <b>168,600원</b> 마감. AI 인프라·로봇·전장을 내년 신사업 승부수로 내세운 점도 투자심리에 긍정적으로 작용한 모습이다.",
+          "pct": 4.27,
+          "price": 168600.0,
+          "prev_close": 161700.0,
           "currency": "KRW",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "slots": [
             {
               "time": "9:10AM",
@@ -576,8 +598,8 @@
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "급등 출발 후 숨고르기",
-              "text": "장 초반 큰 폭으로 오르며 출발했으나 이후 상승폭이 다소 줄어드는 모습을 보임"
+              "title": "급등 출발",
+              "text": "장 초반부터 큰 폭의 상승으로 출발하며 하루 중 가장 높은 오름폭을 기록함"
             },
             {
               "time": "10:30AM",
@@ -586,8 +608,8 @@
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오름폭 축소 지속",
-              "text": "오전 내내 상승폭이 꾸준히 줄어들며 장 초반 기세를 이어가지 못하는 흐름을 보임"
+              "title": "상승폭 다소 축소",
+              "text": "오전 초반의 급등세가 다소 누그러지며 상승폭이 점차 줄어드는 흐름을 보임"
             },
             {
               "time": "1:00PM",
@@ -596,33 +618,55 @@
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 더 둔화",
-              "text": "점심 무렵까지 상승폭이 계속 축소되며 장 초반 대비 오름세가 크게 약해짐"
+              "title": "오름폭 추가 축소",
+              "text": "오전 급등분을 일부 반납하며 상승폭이 한층 더 줄어든 채 오후로 넘어감"
             },
             {
               "time": "마감",
-              "price": 168800.0,
-              "pct": 4.39,
+              "price": 168600.0,
+              "pct": 4.27,
               "prev_close": 161700.0,
               "is_close": true,
               "date": "2026-12-21",
-              "title": "상승폭 안정세로 마무리",
-              "text": "시스템에어컨 기술력 관련 소식에도 상승폭은 더 줄어들지 않고 비슷한 수준을 유지함"
+              "title": "상승폭 낮춰 유지",
+              "text": "AI 인증 관련 소식이 이어졌지만 오전 대비 줄어든 상승폭을 유지하며 거래 마감"
             }
           ],
           "slot_total": 4,
-          "news": []
+          "news": [
+            {
+              "title": "LG전자, 상업용 에어컨 22종 정부 AI 확인서 획득",
+              "original": "LG전자, 상업용 에어컨 22종 정부 AI 확인서 획득",
+              "source": "뉴스저널리즘",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZdDFMZm14QjVWYWcxaWlVamVUZ2tsaFN6WHJmUFMzT0tQRW5iaXJVVHBlcUFnZHZRbU9Ha1JVNXJMTGhGeWRaTGM4eUczeS1EYTNBSjc3aXpDVllYcnI0YjYweTRWNmNseklN?oc=5",
+              "published": "2026-12-21T17:51:33+09:00"
+            },
+            {
+              "title": "AI 인프라·로봇·전장…LG, 내년 신사업 승부수",
+              "original": "AI 인프라·로봇·전장…LG, 내년 신사업 승부수",
+              "source": "이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55OXgxVmlicks4OVlMcEg2eWdUdlR2cWZCbUNTbTJod3IxNEtwUTRBendUZklRanl3eWEzdHV0X25OaG92UzB3NDZsV0t1b2s3SmdJbw?oc=5",
+              "published": "2026-12-21T17:31:00+09:00"
+            },
+            {
+              "title": "LG전자, 시스템에어컨 AI 확인서 취득",
+              "original": "LG전자, 시스템에어컨 AI 확인서 취득",
+              "source": "한국금융경제신문",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KcnNsbUZuWkgzU0h1TEN6MlY4ZExmenhiUUhxT1VJOUhIaEw0aUFvTWtjNll6M0tYa3J1cWF3eW9GMXlYY2NRelNEUWY4YmJWYS1aNGRpNjU4VElQdkVEVVFMdDBhSFJYcEFBStIBcEFVX3lxTE9Dc3FnbE05UWJrMWM1bUQ0YzV3WmFoVUhfcGZnOXNoZUJxWjctR0dFSVVHb0dUUGFlMjc3WVluMVlSOElUaU5DZWZTMDBVdUNLMHVkWlJSWE93Q1p3TmpXaWpZV3J0dFhWeXlOS3V5bGk?oc=5",
+              "published": "2026-12-21T17:26:10+09:00"
+            }
+          ]
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - 하나은행과 해외 협력사 지원",
-          "body": "현대차는 하나은행과 손잡고 해외 협력사에 4000억원 규모 금융지원에 나선다는 소식 속에 +2.83% 오른 <b>272,500원</b> 마감했다.",
-          "pct": 2.83,
-          "price": 272500.0,
-          "prev_close": 265000.0,
+          "title": "현대차 - 현대차그룹주 동반 급등",
+          "body": "현대차는 '아틀라스'로 상징되는 현대차그룹주 동반 질주 속에 +15.23% 오른 <b>314,000원</b> 마감.",
+          "pct": 15.23,
+          "price": 314000.0,
+          "prev_close": 272500.0,
           "currency": "KRW",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "slots": [
             {
               "time": "9:10AM",
@@ -631,8 +675,8 @@
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "강세 출발",
-              "text": "장 초반부터 전일 대비 큰 폭으로 오르며 강한 상승 흐름으로 거래를 시작함"
+              "title": "강세로 출발",
+              "text": "장 초반부터 뚜렷한 상승으로 출발하며 전일 대비 큰 오름폭을 나타냄"
             },
             {
               "time": "10:30AM",
@@ -641,8 +685,8 @@
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 가파르게 확대",
-              "text": "오전 중반 들어 오름폭이 한층 더 커지며 강세 흐름이 뚜렷하게 이어짐"
+              "title": "상승폭 확대 지속",
+              "text": "오전 중반 들어 오름세가 한층 강해지며 상승폭이 꾸준히 불어나는 흐름"
             },
             {
               "time": "1:00PM",
@@ -651,49 +695,48 @@
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 두 자릿수 진입",
-              "text": "점심 무렵 상승폭이 두 자릿수대로 올라서며 장중 최고 수준의 오름세를 기록함"
+              "title": "상승폭 큰 폭 확대",
+              "text": "오후 들어 그룹주 전반 강세 소식 속 상승폭이 두드러지게 커지는 모습"
             },
             {
               "time": "마감",
-              "price": 313500.0,
-              "pct": 15.05,
+              "price": 314000.0,
+              "pct": 15.23,
               "prev_close": 272500.0,
               "is_close": true,
               "date": "2026-12-21",
-              "title": "강세 흐름 이어가는 중",
-              "text": "현대차증권 고객정보 유출 소식에도 상승 흐름은 꺾이지 않고 오름폭을 추가로 넓힘"
+              "title": "급등세로 마감",
+              "text": "현대차그룹주 동반 강세가 이어지며 하루 중 최고 수준의 오름폭으로 거래 마감"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "하나은행, 현대차·기아 손잡고 해외 협력사에 4000억원 금융지원",
-              "original": "하나은행, 현대차·기아 손잡고 해외 협력사에 4000억원 금융지원",
-              "source": "이코노미스트",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3aVQ4NzE5WUZDejFFNzRuUUhjOERiUzlidG00NHRZX0VnQVpoR0dmcmQtWTlmX1V1VmVoT2M5UE10N1VwV3V4THRiTjBUMkEwVUxTYlVSNGpUSXZuMkZUVThR?oc=5",
-              "published": "2026-12-18T17:40:00+09:00"
+              "title": "현대차증권, 고객 1만9225명 정보 유출…“비밀번호 암호화·피해 없어”",
+              "original": "현대차증권, 고객 1만9225명 정보 유출…“비밀번호 암호화·피해 없어”",
+              "source": "뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWjdIUVJqUUZRYXI0QUg0VEJmbElEdFRkUnBLWEozUVBDRkRmc3RHQm5NdUN1X041cFpHMUJPWjJEdTNGeG5RckVOOGFsRGU2dXk5Q0NDWEVNR29hYTFYekJxMTZZLV9ScHRKNw?oc=5",
+              "published": "2026-12-21T17:58:10+09:00"
             },
             {
-              "title": "하나은행, 현대차·기아와 해외 진출 협력사 지원",
-              "original": "하나은행, 현대차·기아와 해외 진출 협력사 지원",
+              "title": "아틀라스가 들어올렸다…현대차그룹주 동반 질주",
+              "original": "아틀라스가 들어올렸다…현대차그룹주 동반 질주",
               "source": "한국경제",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TNncxYjF6ci1PZm5pdVpwWG5JaGZaZW9idXVxbGsyN0M4M1hXR1hYdTRTb0tfNnBQQllkX3BGamJVWEVDMVN2eUcxaHlXTTc1dEFETzVzeGJudw?oc=5",
-              "published": "2026-12-18T17:39:18+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95X21yY2J5Y2ItOGU3NFNpT3VieGtxeXpFOTZCakY3ajk0MmZSR0RoTHo5dUxYZFBHbkxIb2Z5RjJfN2JsMVo4UG1NLTFCWEI2YjZOaE1PUmpTZw?oc=5",
+              "published": "2026-12-21T17:54:36+09:00"
             },
             {
-              "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-              "original": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-              "source": "다나와 자동차",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZzI4TVRLYXRaN2NFS3FUb3RhSDlOclZzcDZEU2dwREdvVnFWMERlV3pNcFcwVUVFcXdOdDZrUTZKR1hUNFBqUUQ2QUxiLWhSZGc?oc=5",
-              "published": "2026-12-18T17:37:53+09:00"
+              "title": "니프코코리아, 현대차와 개발한 차량용 액세서리로 신기술 인증",
+              "original": "니프코코리아, 현대차와 개발한 차량용 액세서리로 신기술 인증",
+              "source": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wLWNzRTVrNlFJeWx2NzRDbDFZdkRBd2NZVTRfUkF5enY0RUhtUWpnWWRnZUJsdWVoM3BxcWFua3Bsd1U1MUlqaWUwWjdHTnE4VXN0NEtodEp1UQ?oc=5",
+              "published": "2026-12-21T17:44:26+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-18-kr.md",
-      "refreshed_at": "2026-12-18 18:01:07 KST",
-      "slots_refreshed_at": "2026-12-21 15:41:02 KST"
+      "markdown": "briefings/2026-12-21-kr.md",
+      "refreshed_at": "2026-12-21 18:01:07 KST"
     }
   }
 }
