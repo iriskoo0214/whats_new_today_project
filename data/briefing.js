@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-21 18:01:07 KST",
-  "refreshed": [
-    "kr"
+  "generated_at": "2026-12-21 23:11:06 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "us"
   ],
-  "slots_refreshed": [],
   "default": "kr",
   "markets": {
     "us": {
@@ -51,8 +51,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 270.82000732421875,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "상승 흐름 유지",
-              "text": "윤종규 회장이 IBM 선택에 대한 이사회 판단을 존중한다는 발언이 전해진 가운데 완만한 오름세가 이어짐"
+              "title": "완만한 상승세",
+              "text": "장중 완만한 오름세를 보이며 배당 관련 비교 기사가 나온 가운데 상승폭을 유지하는 흐름"
             },
             {
               "time": "마감",
@@ -62,7 +62,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-18",
               "title": "상승폭 확대 마감",
-              "text": "장중 흐름을 이어가며 오후 들어 오름폭이 더 커졌고 소프트웨어 산업 관련 행사 소식도 함께 전해짐"
+              "text": "오전 대비 오름폭을 키우며 하루 중 가장 높은 수준에서 상승세를 이어가는 모습으로 마무리"
             }
           ],
           "slot_total": 2,
@@ -109,7 +109,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-18",
               "title": "견조한 오름세",
-              "text": "AI 안전 규제 촉구 발표와 홈페이지 개편 소식이 전해지는 가운데 꾸준한 상승 흐름이 이어짐"
+              "text": "오픈AI 및 앤트로픽 지원 소식과 나델라의 경고성 발언이 전해진 뒤에도 상승 흐름을 유지"
             },
             {
               "time": "마감",
@@ -118,8 +118,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 439.20001220703125,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "상승폭 더 키우며 마감",
-              "text": "오전 상승분을 지키는 데 그치지 않고 오후 들어 오름폭을 한층 키우며 하루를 마무리함"
+              "title": "상승폭 확대 마감",
+              "text": "AI 연구소 관련 소식이 추가로 전해지며 오후 들어 오름폭을 한층 키우며 하루를 마무리"
             }
           ],
           "slot_total": 2,
@@ -165,8 +165,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 33.04999923706055,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "양자주 동반 급등",
-              "text": "양자보안 전환 기대감에 매수세가 몰리며 아이온큐를 포함한 양자컴퓨터주가 일제히 큰 폭으로 뜀"
+              "title": "상승폭 축소",
+              "text": "인도 파트너십 확장 소식에도 장 후반으로 갈수록 오름폭이 줄어들며 하락 전환하는 모습"
             },
             {
               "time": "마감",
@@ -175,8 +175,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 33.04999923706055,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "급등분 일부 반납",
-              "text": "장중 두 자릿수 급등세를 보였으나 마감 이후 시간외에서는 오름폭이 크게 줄어드는 모습을 보임"
+              "title": "큰 폭 상승 마감",
+              "text": "장중 변동이 있었으나 하루를 전체적으로 돌아보면 큰 폭의 상승세로 거래를 마무리"
             }
           ],
           "slot_total": 2,
@@ -222,8 +222,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 137.77000427246094,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "반도체 훈풍 속 강세",
-              "text": "뉴욕증시 반도체 업종 전반의 급등 흐름 속에 엔비디아도 큰 폭의 상승세를 이어감"
+              "title": "보합권 등락",
+              "text": "기술주 랠리를 이끈다는 소식이 전해진 가운데 전일 수준에서 등락을 거듭하며 큰 변화 없음"
             },
             {
               "time": "마감",
@@ -232,8 +232,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 137.77000427246094,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "상승 마감 후 숨고르기",
-              "text": "정규장에서 큰 폭으로 올랐으나 마감 이후 시간외에서는 오름폭이 사라지며 보합권에 머무름"
+              "title": "상승폭 키워 마감",
+              "text": "하루 주가 변동 기록을 새로 썼다는 평가 속에 오후 들어 상승폭을 확대하며 거래 마무리"
             }
           ],
           "slot_total": 2,
@@ -279,8 +279,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.609999656677246,
               "is_close": false,
               "date": "2026-12-18",
-              "title": "견조한 상승 마감",
-              "text": "2031년 주가 전망을 다룬 기사가 전해진 가운데 하루 동안 꾸준한 오름세를 이어가며 마감함"
+              "title": "소폭 약세 흐름",
+              "text": "저가 매수 시점을 묻는 기사가 나온 가운데 장중 약세를 보이며 하루 중 낮은 구간에 위치"
             },
             {
               "time": "마감",
@@ -289,8 +289,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.609999656677246,
               "is_close": true,
               "date": "2026-12-18",
-              "title": "마감 후 상승분 축소",
-              "text": "정규장에서는 뚜렷한 강세를 보였지만 시간외 거래에서는 오름폭이 줄어드는 흐름으로 바뀜"
+              "title": "반등하며 마감",
+              "text": "장 후반 약세를 딛고 반등에 성공하며 오히려 상승폭을 키운 채로 거래를 마무리"
             }
           ],
           "slot_total": 2,
@@ -321,7 +321,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-19-us.md",
       "refreshed_at": "2026-12-19 07:06:14 KST",
-      "slots_refreshed_at": "2026-12-21 04:57:19 KST"
+      "slots_refreshed_at": "2026-12-21 23:11:06 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
