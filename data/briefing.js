@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-21 14:18:44 KST",
+  "generated_at": "2026-12-21 15:41:02 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -368,8 +368,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "보합 출발 후 조정",
-              "text": "장 초반 보합으로 시작했으나 오전 중반 들어 낙폭을 키우며 밀리는 흐름이 나타남"
+              "title": "보합 출발",
+              "text": "장 초반 전일 종가 수준에서 거래를 시작하며 뚜렷한 방향성 없이 움직임이 이어짐"
             },
             {
               "time": "10:30AM",
@@ -378,8 +378,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "낙폭 지우고 반등",
-              "text": "오전의 약세를 뒤로하고 낮 들어 상승 전환하며 하루 중 가장 높은 수준으로 올라섬"
+              "title": "오전 약세 전환",
+              "text": "오전 중 상승분을 반납하며 낙폭을 키웠고 장중 가장 저조한 흐름을 보임"
             },
             {
               "time": "1:00PM",
@@ -388,8 +388,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1225000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "HBM 1위 전망에 강세",
-              "text": "내년 HBM 시장 1위 전망 소식이 전해지며 오후 들어 상승폭을 한층 더 키우는 모습"
+              "title": "오후 들어 반등",
+              "text": "점심 무렵부터 매수세가 유입되며 오전 약세를 뒤집고 플러스권으로 올라섬"
+            },
+            {
+              "time": "마감",
+              "price": 1247000.0,
+              "pct": 1.8,
+              "prev_close": 1225000.0,
+              "is_close": true,
+              "date": "2026-12-21",
+              "title": "상승폭 확대 유지",
+              "text": "삼성전자의 HBM 추월 전망 보도에도 불구하고 상승세를 유지하며 오름폭을 더 키움"
             }
           ],
           "slot_total": 4,
@@ -435,8 +445,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 178100.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "소폭 강세로 출발",
-              "text": "장 초반 소폭 오른 채 거래를 시작했으며 오전 내내 큰 변동 없이 비슷한 수준을 유지함"
+              "title": "소폭 상승 출발",
+              "text": "장 초반 전일 대비 소폭 오른 채 거래를 시작하며 완만한 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -445,8 +455,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 178100.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 유지한 채 횡보",
-              "text": "오전 중반까지 완만한 상승세를 이어가며 하루 중 큰 흐름 변화 없이 안정적인 모습 보임"
+              "title": "보합권 횡보",
+              "text": "오전 내내 큰 변동 없이 비슷한 가격대에서 등락하며 방향을 탐색함"
             },
             {
               "time": "1:00PM",
@@ -455,8 +465,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 178100.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "HBM 점유율 소식에 상승폭 확대",
-              "text": "HBM 출하량 1위 전망과 점유율 소식이 전해진 뒤 낮 들어 상승폭이 뚜렷하게 커짐"
+              "title": "오후 들어 상승폭 확대",
+              "text": "점심 무렵부터 상승폭이 커지기 시작하며 오전보다 뚜렷한 오름세로 전환됨"
+            },
+            {
+              "time": "마감",
+              "price": 185900.0,
+              "pct": 4.38,
+              "prev_close": 178100.0,
+              "is_close": true,
+              "date": "2026-12-21",
+              "title": "HBM 1위 전망에 급등",
+              "text": "내년 HBM 출하량 세계 1위 전망 보도가 나오며 오후 늦게 상승폭이 크게 확대됨"
             }
           ],
           "slot_total": 4,
@@ -502,8 +522,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "완만한 강세로 출발",
-              "text": "장 초반 소폭 오름세로 출발해 오전까지 큰 변화 없이 완만한 상승 흐름을 이어감"
+              "title": "완만한 강세 출발",
+              "text": "장 초반부터 상승세로 출발하며 전일 대비 꾸준히 오르는 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -512,8 +532,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "오전 중반 상승폭 확대",
-              "text": "오전 중반 들어 상승폭이 점차 커지며 하루 중 고점을 향해 조금씩 올라서는 흐름"
+              "title": "상승폭 점차 확대",
+              "text": "오전 중반 들어 오름폭이 더 커지며 강세 흐름이 이어지는 모습을 보임"
             },
             {
               "time": "1:00PM",
@@ -522,8 +542,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 627000.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "대형 계약 소식에 급등",
-              "text": "방사청과의 대규모 공급계약 소식이 전해진 뒤 낮 들어 상승폭이 크게 확대되는 모습"
+              "title": "급등세로 전환",
+              "text": "오후 들어 천호 대공포 3차 양산 계약 소식이 전해지며 상승폭이 크게 확대됨"
+            },
+            {
+              "time": "마감",
+              "price": 700000.0,
+              "pct": 11.64,
+              "prev_close": 627000.0,
+              "is_close": true,
+              "date": "2026-12-21",
+              "title": "상승폭 최대치 경신",
+              "text": "양산 계약 관련 보도가 잇따라 나오며 장중 상승폭을 가장 크게 넓히며 흐름을 이어감"
             }
           ],
           "slot_total": 4,
@@ -547,8 +577,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "급등 출발 후 상승폭 축소",
-              "text": "장 초반 큰 폭으로 오르며 출발했으나 오전 중반 들어 상승폭이 다소 줄어드는 흐름"
+              "title": "급등 출발 후 숨고르기",
+              "text": "장 초반 큰 폭으로 오르며 출발했으나 이후 상승폭이 다소 줄어드는 모습을 보임"
             },
             {
               "time": "10:30AM",
@@ -557,8 +587,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 점차 둔화",
-              "text": "오전 급등세가 한풀 꺾이며 낮까지 상승폭이 계속 줄어드는 모습이 이어지는 중"
+              "title": "오름폭 축소 지속",
+              "text": "오전 내내 상승폭이 꾸준히 줄어들며 장 초반 기세를 이어가지 못하는 흐름을 보임"
             },
             {
               "time": "1:00PM",
@@ -567,8 +597,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 161700.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "AI 로봇 모멘텀 속 상승폭 유지",
-              "text": "AIDC 솔루션과 로봇 모멘텀 소식이 전해진 가운데서도 상승폭 둔화 흐름은 이어가는 중"
+              "title": "상승폭 더 둔화",
+              "text": "점심 무렵까지 상승폭이 계속 축소되며 장 초반 대비 오름세가 크게 약해짐"
+            },
+            {
+              "time": "마감",
+              "price": 168800.0,
+              "pct": 4.39,
+              "prev_close": 161700.0,
+              "is_close": true,
+              "date": "2026-12-21",
+              "title": "상승폭 안정세로 마무리",
+              "text": "시스템에어컨 기술력 관련 소식에도 상승폭은 더 줄어들지 않고 비슷한 수준을 유지함"
             }
           ],
           "slot_total": 4,
@@ -592,8 +632,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "강세 출발 눈길",
-              "text": "장 초반부터 큰 폭으로 오르며 거래를 시작해 하루 중 뚜렷한 강세 흐름을 보임"
+              "title": "강세 출발",
+              "text": "장 초반부터 전일 대비 큰 폭으로 오르며 강한 상승 흐름으로 거래를 시작함"
             },
             {
               "time": "10:30AM",
@@ -602,8 +642,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "상승폭 더 확대",
-              "text": "오전 중반 들어 상승폭이 한층 더 커지며 하루 중 고점을 계속 높여가는 모습"
+              "title": "상승폭 가파르게 확대",
+              "text": "오전 중반 들어 오름폭이 한층 더 커지며 강세 흐름이 뚜렷하게 이어짐"
             },
             {
               "time": "1:00PM",
@@ -612,8 +652,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 272500.0,
               "is_close": false,
               "date": "2026-12-21",
-              "title": "로봇 밸류체인 소식에 상승 가속",
-              "text": "로봇 수직계열화 밸류체인 구축 소식이 전해진 뒤 낮 들어 상승폭이 크게 가속되는 중"
+              "title": "상승폭 두 자릿수 진입",
+              "text": "점심 무렵 상승폭이 두 자릿수대로 올라서며 장중 최고 수준의 오름세를 기록함"
+            },
+            {
+              "time": "마감",
+              "price": 313500.0,
+              "pct": 15.05,
+              "prev_close": 272500.0,
+              "is_close": true,
+              "date": "2026-12-21",
+              "title": "강세 흐름 이어가는 중",
+              "text": "현대차증권 고객정보 유출 소식에도 상승 흐름은 꺾이지 않고 오름폭을 추가로 넓힘"
             }
           ],
           "slot_total": 4,
@@ -644,7 +694,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-18-kr.md",
       "refreshed_at": "2026-12-18 18:01:07 KST",
-      "slots_refreshed_at": "2026-12-21 14:18:44 KST"
+      "slots_refreshed_at": "2026-12-21 15:41:02 KST"
     }
   }
 };
