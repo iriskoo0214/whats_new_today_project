@@ -132,6 +132,11 @@ def main() -> int:
 
     all_briefs = [b for m in targets for b in briefs_by_market[m]]
 
+    # 시장 때문인지 종목 때문인지 — 홈 카드 전용이라 장중 실행에선 건너뛴다
+    if not args.slots_only:
+        import market_compare
+        log("지수 비교 완료 — {}종목".format(market_compare.apply(all_briefs)))
+
     # 장중 실행은 홈 카드 문구를 건드리지 않는다. 어차피 emit에서 버려질 문구를
     # 만드느라 실행마다 API를 부르는 셈이 된다.
     if args.summarizer != "rule" and not args.slots_only:

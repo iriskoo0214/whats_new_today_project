@@ -124,6 +124,8 @@ class StockBrief:
     # 시간대별 슬롯 (Portfolios 탭 전용) — 시세와 문구를 나눠 담는다
     slots: Optional[list] = None
     slot_texts: Optional[list] = None
+    # 지수와 비교한 한 줄 {"kind","label","text"} — market_compare.apply가 채운다
+    market_note: Optional[dict] = None
 
     @property
     def name(self) -> str:

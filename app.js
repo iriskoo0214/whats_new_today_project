@@ -349,6 +349,13 @@
         '<div class="card-read"><span class="card-read__check">✓</span><span class="card-read__label">읽음</span></div>' +
       '</div>' +
       '<div class="card-body">' + data.body + '</div>' +
+      // 시장 때문인지 종목 때문인지 (pipeline/market_compare.py). 예전 데이터엔 없다
+      (data.market_note
+        ? '<div class="card-market" data-kind="' + data.market_note.kind + '">' +
+            '<span class="card-market__label">' + data.market_note.label + '</span>' +
+            '<span class="card-market__text">' + data.market_note.text + '</span>' +
+          '</div>'
+        : '') +
       (index === 0 ? '<div class="swipe-hint">← 밀어서 읽음</div>' : '');
 
     // 기사 목록은 접어 두고, 카드를 탭하면 펼친다 (toggleCard)

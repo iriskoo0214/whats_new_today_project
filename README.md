@@ -57,6 +57,7 @@ index.html + styles.css + app.js
 | `translate.py` | 영문 헤드라인 → 한글 |
 | `summarize.py` | 홈 카드 제목·본문 |
 | `intraday_summary.py` | 시간대별 브리핑 문구 |
+| `market_compare.py` | 지수와 비교해 시장 영향인지 종목 영향인지 한 줄 (홈 카드) |
 | `brief.py` | 문구 조립과 길이 맞추기, 마크다운 생성 |
 | `emit.py` | `briefing.js` / `briefing.json` 출력 |
 | `brokers/toss.py` | 토스증권 연동 자리 (미구현) |
