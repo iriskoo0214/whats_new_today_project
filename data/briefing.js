@@ -1,15 +1,15 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-23 04:10:40 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-23 07:01:10 KST",
+  "refreshed": [
     "us"
   ],
-  "default": "kr",
+  "slots_refreshed": [],
+  "default": "us",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
-      "label": "미국 증시 요약 2026. 12. 22. 7:01AM",
+      "label": "미국 증시 요약 2026. 12. 23. 7:01AM",
       "chips": [
         "전체",
         "IBM",
@@ -22,27 +22,32 @@ window.NOTEFOLIO_BRIEFING = {
         "오후 6시, 국내 시장을 움직인 이유를 확인하세요."
       ],
       "next": "kr",
-      "headline": "해외 5종목 중 3종목 상승, 2종목 하락 — IBM이 +1.76%로 가장 많이 올랐고 아이온큐가 -1.33%로 가장 부진했습니다.",
-      "market_headline": "빅테크 강세에 4거래일째 상승…나스닥 25,000선 회복",
+      "headline": "해외 5종목 중 1종목 상승, 4종목 하락 — 마이크로소프트가 +0.03%로 가장 많이 올랐고 아이온큐가 -9.74%로 가장 부진했습니다.",
+      "market_headline": "美 반도체 수출규제 강화에 엔비디아 4.6% 급락",
       "market_card": {
-        "title": "뉴욕증시 나흘 연속 상승 마감...S&P500 1년8개월 만에 최대폭 반등",
+        "title": "뉴욕증시 나흘 만에 하락 마감...나스닥 1.08%↓ 산타랠리 제동",
         "bullets": [
-          "빅테크 강세 속 반도체주는 주춤",
-          "美 10년물 금리 5% 돌파에 달러·금 하락",
-          "PCE 발표 앞두고 산타랠리 기대 확산"
+          "엔비디아 4.6%·마이크론 3%대 급락",
+          "WTI 3.3% 급등에도 국채금리 보합세",
+          "엔비디아 신용등급 강등에 반도체주 와르르"
         ]
       },
       "cards": [
         {
           "stock": "IBM",
           "ticker": "IBM",
-          "title": "IBM - 증권 일괄신고서 제출",
-          "body": "IBM은 주식·채무증권 등 등록을 위한 증권 발행 일괄신고서를 제출한 가운데 +1.76% 오른 <b>281.44달러</b> 마감.",
-          "pct": 1.76,
-          "price": 281.44000244140625,
-          "prev_close": 276.5799865722656,
+          "title": "IBM - 고평가 논란 속 보합권",
+          "body": "IBM은 신규 유통등록 이후 고평가 논란이 제기된 가운데 -0.24% 내린 <b>280.76달러</b> 마감.",
+          "market_note": {
+            "kind": "calm",
+            "label": "잠잠",
+            "text": "S&P500 -0.42%처럼 큰 움직임이 없었어요."
+          },
+          "pct": -0.24,
+          "price": 280.760009765625,
+          "prev_close": 281.44000244140625,
           "currency": "USD",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "slots": [
             {
               "time": "11:30PM",
@@ -51,45 +56,53 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 281.44000244140625,
               "is_close": false,
               "date": "2026-12-22",
-              "title": "소폭 약세 유지",
-              "text": "고평가 논란과 저가 매수 시각이 엇갈리는 가운데 보합권 약세 흐름이 장중 내내 이어지는 모습"
+              "title": "약세권 흐름 지속",
+              "text": "고평가 논란을 다룬 기사들이 나온 가운데 완만한 하락세가 밤사이 꾸준히 이어짐"
+            },
+            {
+              "time": "마감",
+              "price": 280.760009765625,
+              "pct": -0.24,
+              "prev_close": 281.44000244140625,
+              "is_close": true,
+              "date": "2026-12-22",
+              "title": "낙폭 소폭 축소 마감",
+              "text": "장중 저점 대비 낙폭을 일부 만회하며 소폭 하락한 수준에서 하루를 마무리함"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "IBM, 증권 발행 일괄신고서 제출…주식·채무증권 등 등록",
-              "original": "IBM, 증권 발행 일괄신고서 제출…주식·채무증권 등 등록",
-              "source": "파이낸스투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSnA1Z0NtQUs0UjV3WVphS0sxcm8yTHpFcXVMTUI3ckxVVTVMVUY1Qi1lN2hCbDd5OWt3dTlGSXE1bVRibDJUak8yckl5eXBtQk9MWkxwa2dnYmJmYnEtTTZpMjN1R29FdTJVMw?oc=5",
-              "published": "2026-12-22T06:50:51+09:00"
+              "title": "IBM 주식을 지금 사려면 무엇이 전제되어야 할까?",
+              "original": "What Must Be True To Buy IBM Stock Now?",
+              "source": "Trefis",
+              "url": "https://www.trefis.com/stock/ibm/articles/637483/what-must-be-true-to-buy-ibm-stock-now/2026-12-22",
+              "published": "2026-12-23T02:30:04+09:00"
             },
             {
-              "title": "크라우드스트라이크, 매출은 12분의 1에 불과한데 몸값은 아이비엠보다 높아",
-              "original": "CrowdStrike Is Now Worth More Than IBM on One-Twelfth of the Sales",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/21/crowdstrike-is-now-worth-more-than-ibm-on-one-twelfth-of-the-sales/",
-              "published": "2026-12-22T00:08:17+09:00"
-            },
-            {
-              "title": "IBM 연구진, AI 답변 다수결 정확도 모델별로 엇갈려",
-              "original": "IBM 연구진, AI 답변 다수결 정확도 모델별로 엇갈려",
-              "source": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EX3ZpY1JSbmlwN1FONHpuQU1kNGsxRFdWQk1Ob1NZYVlnN1prV1pGMkhVUHFUWHkwWnlKY1RSdEx6b1J0NTFEeWhvYnRLN2lk0gFWQVVfeXFMUFJrMDB0QWhqWElmVEZiNkI3dEdjQjktRnp6d1VaTDRJeTJoY1lFYXR4aml6eGNrVDFHMGtqT19hTkh5UXFVNmpNMEtfVFJvdXRTVjNlOWc?oc=5",
-              "published": "2026-12-21T23:32:48+09:00"
+              "title": "IBM, 신규 유통등록 이후 이미 고평가된 상태인가?",
+              "original": "Is International Business Machines (IBM) Fully Valued After Its New Shelf Registration?",
+              "source": "Simply Wall St.",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-fully-170918753.html",
+              "published": "2026-12-23T02:09:18+09:00"
             }
           ]
         },
         {
           "stock": "마이크로소프트",
           "ticker": "MSFT",
-          "title": "마이크로소프트 - 데이터센터 규제 수혜 전망",
-          "body": "마이크로소프트는 데이터센터 단속이 오픈에이아이·앤트로픽 대신 마이크로소프트·메타에 유리할 수 있다는 스콧 갤러웨이의 전망 속에 +1.46% 오른 <b>458.76달러</b> 마감.",
-          "pct": 1.46,
-          "price": 458.760009765625,
-          "prev_close": 452.1499938964844,
+          "title": "마이크로소프트 - AI 벤치마크서 우위 입증",
+          "body": "마이크로소프트는 프로그램벤치 평가에서 5개 과제 통과율이 8.91%포인트 앞선다는 소식 속에 +0.03% 오른 <b>458.91달러</b> 마감. 다만 2027년부터는 실적으로 AI 투자 성과를 증명해야 한다는 지적도 나오며 시장의 눈높이가 높아진 모습이다.",
+          "market_note": {
+            "kind": "calm",
+            "label": "잠잠",
+            "text": "S&P500 -0.42%처럼 큰 움직임이 없었어요."
+          },
+          "pct": 0.03,
+          "price": 458.9100036621094,
+          "prev_close": 458.760009765625,
           "currency": "USD",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "slots": [
             {
               "time": "11:30PM",
@@ -98,31 +111,60 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 458.760009765625,
               "is_close": false,
               "date": "2026-12-22",
-              "title": "완만한 상승세",
-              "text": "애저 클라우드 호조와 AI 벤치마크 우위 소식 속에 장중 내내 소폭 오름세를 꾸준히 유지하는 중"
+              "title": "상승세로 출발",
+              "text": "AI 보안 협력 및 벤치마크 우위 소식이 전해지며 완만한 오름세를 유지하는 모습"
+            },
+            {
+              "time": "마감",
+              "price": 458.9100036621094,
+              "pct": 0.03,
+              "prev_close": 458.760009765625,
+              "is_close": true,
+              "date": "2026-12-22",
+              "title": "강보합 유지 중",
+              "text": "장 초반 상승분이 다소 줄었지만 실적 증명 필요성 제기 속에서도 상승세를 지켜냄"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "스콧 갤러웨이, 데이터센터 단속이 오픈에이아이·앤트로픽 대신 마이크로소프트·메타에 유리할 수 있다고 전망",
-              "original": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
-              "source": "Benzinga Prediction Markets",
-              "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64361938/data-center-curbs-microsoft-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-              "published": "2026-12-22T06:30:08+09:00"
+              "title": "에스투더블유, 한국마이크로소프트와 AI 보안 협력",
+              "original": "에스투더블유, 한국마이크로소프트와 AI 보안 협력",
+              "source": "스포츠경향",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1X3NOWHg4dnlSYVpjS2dBaWpLNFJ5bjBOdzkwVGk3RHBvQ3ZHR3NLcWgxLUwwLTBMTHRFNmFmNGZhaERhbTRJWE11T2gzVWk1UWRvS1VDOHpXTFBFd1HSAWNBVV95cUxQNWNPSXJEZkRTSlVlWEl0LXlRazg2elE1R3pPazV4Zm0zSmZvUFRISUZGZ29fUk5DNV84MjRzYVVReGx6YWk2U3ZOZ19ZS01mSjFEX3lwcnVjQkh5Q1JrcHdBRzg?oc=5",
+              "published": "2026-12-23T06:24:00+09:00"
+            },
+            {
+              "title": "오피니언: 2027년은 '테크에게 증명을 요구하는 시장'이 될 것... 마이크로소프트와 메타는 말이 아닌 실적으로 보여줘야",
+              "original": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
+              "source": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHVzTVBzVVVPYUExa29RRHB3OUp4NmxUWjZPQlRtZGRTS0tpalJ6N2c5RXgyRkQxWWF0VjhrOWY2RENxVk1TSjVnRXBEUWxHTzZ3UVR5S1VfeFZPdDJzRG9GSHBTVC1mdHVmcjVoRHVYQ2NXYklhbUVsQnFhMC10VTgxaUtRMmloVEltVWM2OENCTGFPMmFfOTJLYlJ1b1ZtUkN2TGtrNDNKNXVFYjFfOUIwaUZZOFJXZFRJ?oc=5",
+              "published": "2026-12-23T03:22:30+09:00"
+            },
+            {
+              "title": "마이크로소프트, 프로그램벤치 5개 과제 통과율 8.91%p 우위",
+              "original": "마이크로소프트, 프로그램벤치 5개 과제 통과율 8.91%p 우위",
+              "source": "토큰포스트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EYmpndGZfMVpQQzZHeTFpYjlkU2pSanN2TGVibS0yX3BuQjlOVEJhR3NQNWpXLVlDeTNtS2JfSVdmVEtlTjdtSTl6eXpwbnFp0gFWQVVfeXFMTU05RGZYWFBkajNxUVVRYkJuVFU2RmhxOE45Y1c4d2xKWnJUNlppaTZCOWxQTDdvSTVPZlNmUDhYWGhPNE5NLWJGQmpxaTlQanVsMGtXUUE?oc=5",
+              "published": "2026-12-23T02:23:33+09:00"
             }
           ]
         },
         {
           "stock": "아이온큐",
           "ticker": "IONQ",
-          "title": "아이온큐 - 20억달러 증자에 하락",
-          "body": "아이온큐는 20억 달러 규모 주식 매각을 단행한 가운데 -1.33% 내린 <b>36.23달러</b> 마감. 한 달 새 55% 급등했지만 올해 들어서는 여전히 19% 하락한 상태라는 분석과 함께, 이번 매각이 주가 69달러를 향한 바닥을 다질 수 있다는 평가도 나온다.",
-          "pct": -1.33,
-          "price": 36.22999954223633,
-          "prev_close": 36.720001220703125,
+          "title": "아이온큐 - 지분 재매각 신고에 급락",
+          "body": "아이온큐는 기존 보유자의 345만 주 재매각 등록 소식에 -9.74% 내린 <b>32.70달러</b> 마감. 반도체 수출 규제 여파로 양자 관련주가 동반 하락한 점도 낙폭을 키운 것으로 해석된다.",
+          "market_note": {
+            "kind": "stock",
+            "label": "종목 영향",
+            "text": "S&P500 -0.42%보다 9.3%p 낮아요. 종목만의 이유가 커 보여요."
+          },
+          "pct": -9.74,
+          "price": 32.70000076293945,
+          "prev_close": 36.22999954223633,
           "currency": "USD",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "slots": [
             {
               "time": "11:30PM",
@@ -131,45 +173,60 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 36.22999954223633,
               "is_close": false,
               "date": "2026-12-22",
-              "title": "낙폭 확대 지속",
-              "text": "반도체 수출 규제 여파로 급락 출발한 뒤 기존 주주 물량 재매각 소식까지 겹치며 하락폭이 커진 상태"
+              "title": "급락세 지속",
+              "text": "반도체 수출 규제와 지분 재매각 소식이 겹치며 양자주 전반의 급락세가 이어지는 중"
+            },
+            {
+              "time": "마감",
+              "price": 32.70000076293945,
+              "pct": -9.74,
+              "prev_close": 36.22999954223633,
+              "is_close": true,
+              "date": "2026-12-22",
+              "title": "낙폭 더 커지며 마감",
+              "text": "저점 대비 낙폭을 줄이지 못한 채 재매각 여파가 반영되며 하루 중 가장 큰 하락폭으로 마무리"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "아이온큐, 한 달 새 55% 급등했지만 올해 들어서는 여전히 19% 하락…아이온큐 주가 $45 회복하려면 무엇이 필요한가",
-              "original": "IonQ Has Soared 55% in a Month, Yet It’s Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45?",
-              "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/21/ionq-has-soared-55-in-a-month-yet-its-still-down-19-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/",
-              "published": "2026-12-22T05:02:21+09:00"
+              "title": "아이온큐, 대규모 지분 재매각 신고 소식에 주가 하락",
+              "original": "IonQ Stock Falls as Massive Share Resale Filing Surfaces",
+              "source": "GuruFocus.com",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-falls-massive-share-201933877.html",
+              "published": "2026-12-23T05:19:33+09:00"
             },
             {
-              "title": "아이온큐, 20억 달러 규모 주식 매각 단행…이 매각이 주가 $69 향하는 길에 바닥을 다질 수 있는 이유",
-              "original": "IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69",
+              "title": "아이온큐, 기존 보유자의 345만 주 재매각 등록에 반도체 규제 여파까지 겹치며 9% 급락",
+              "original": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks",
               "source": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/21/ionq-just-sold-2-billion-of-stock-why-that-sale-could-put-a-floor-under-shares-on-the-way-to-69/",
-              "published": "2026-12-22T02:29:37+09:00"
+              "url": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/",
+              "published": "2026-12-23T04:57:18+09:00"
             },
             {
-              "title": "아이온큐, 인도 시장 확장 나서…강세론과 비싼 밸류에이션이 맞붙다",
-              "original": "IonQ (IONQ) Expands In India As The Bull Case Meets A Pricey Valuation",
-              "source": "Simply Wall St.",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-ionq-expands-india-bull-140746111.html",
-              "published": "2026-12-21T23:07:46+09:00"
+              "title": "아이온큐, 美 AI 반도체 수출 법안 여파로 양자 관련주 동반 하락 속 10% 급락",
+              "original": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
+              "source": "TIKR",
+              "url": "https://www.tikr.com/blog/ionq-sinks-10-as-u-s-ai-chip-export-bill-drags-quantum-stocks-lower?ref=yahoofinance&tlnk=yf-261222-vj9q59p5",
+              "published": "2026-12-23T03:18:04+09:00"
             }
           ]
         },
         {
           "stock": "엔비디아",
           "ticker": "NVDA",
-          "title": "엔비디아 - 영업총괄 발언 논란 속 보합",
-          "body": "엔비디아는 영업총괄의 발언을 두고 중국 수출통제를 둘러싼 논란이 일었지만 +0.16% 오른 <b>141.44달러</b>로 보합권 마감. AI 서버 한 컨테이너에 MLCC 400만개가 들어가며 반도체 부품 품귀 우려가 제기되는 가운데, 오픈AI 성장 둔화가 마이크론과 엔비디아에도 부담이 될 수 있다는 분석도 나온다.",
-          "pct": 0.16,
-          "price": 141.44000244140625,
-          "prev_close": 141.22000122070312,
+          "title": "엔비디아 - 신용등급 강등에 급락",
+          "body": "엔비디아는 미국의 반도체 수출통제 강화와 신용등급 강등 소식이 겹치며 -4.60% 내린 <b>134.93달러</b> 마감. 필라델피아반도체지수도 4.5% 떨어지고 나스닥이 1.08% 하락하는 등 반도체주 전반이 약세를 보였다.",
+          "market_note": {
+            "kind": "stock",
+            "label": "종목 영향",
+            "text": "S&P500 -0.42%보다 4.2%p 낮아요. 종목만의 이유가 커 보여요."
+          },
+          "pct": -4.6,
+          "price": 134.92999267578125,
+          "prev_close": 141.44000244140625,
           "currency": "USD",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "slots": [
             {
               "time": "11:30PM",
@@ -178,45 +235,60 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 141.44000244140625,
               "is_close": false,
               "date": "2026-12-22",
-              "title": "신용등급 강등 충격",
-              "text": "S&P의 신용등급 강등과 경영진 공백 대비설이 잇따라 전해지며 장중 낙폭이 눈에 띄게 확대되는 흐름"
+              "title": "신용등급 악재 겹쳐",
+              "text": "반도체 수출통제 강화와 신용등급 강등 소식이 맞물리며 낙폭이 크게 확대된 상태"
+            },
+            {
+              "time": "마감",
+              "price": 134.92999267578125,
+              "pct": -4.6,
+              "prev_close": 141.44000244140625,
+              "is_close": true,
+              "date": "2026-12-22",
+              "title": "낙폭 유지한 채 마감",
+              "text": "필라델피아 반도체지수 동반 약세 속 하락폭을 거의 그대로 지킨 채 하루를 마무리함"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "\"엔비디아는 총기상\" 영업총괄 충격 발언…中 수출통제 '방조'했나",
-              "original": "\"엔비디아는 총기상\" 영업총괄 충격 발언…中 수출통제 '방조'했나",
+              "title": "美 반도체 수출통제 강화에 휘청…엔비디아 4.6%↓[뉴욕마감]",
+              "original": "美 반도체 수출통제 강화에 휘청…엔비디아 4.6%↓[뉴욕마감]",
               "source": "머니투데이",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOOHRVTUJZQThoc3g4RnRUVE8tSUhLM04yNzJ6UmZaVmNnLWI2TU9HclNtWUNtb2MtTnBPblhqdnpJNDFhS3lvN185QWhMaUpkeDVDUnNjcW5JT0l1dGVDT1ZvZWZPQmw00gFuQVVfeXFMT3FjeUhPa3ZPREZRcGNrRVdidEpqYm5yZTFSbWQyNVM4NXpydGlLMlFPd05GN25ZQkg4eFcxeWY5ZFhzeVdIXzdTaU8tN0gwMEQxdk5zUUxvR0E4OUVtQ3BBb2ZhXzBIMXgwbFUzZGc?oc=5",
-              "published": "2026-12-22T06:29:07+09:00"
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pemxYd2M0c284Nk9VNXFURkk0b0F1NElzcmhoWDdwOVhCY0FGUVJLX2o4cklCTmhjaU9YdTNDNGdVcThFRnJZNEVBUDN2UUxaWktiMDNvZTJlbXFod3hfR1UwYUllVnlS0gFuQVVfeXFMTlBfQUxqWnZoY0FqYldMbWdEVjlySl84QWxkR0ozZ2liSUNqMm51aEZmRXVHNWpacE1zMmF3V0MzSzJYelNubmdhNEJnTmdzRkJCWmdQbGZWbWNsUDZqYmpZQ2x6QWdrMm9wa1p2NFE?oc=5",
+              "published": "2026-12-23T06:56:00+09:00"
             },
             {
-              "title": "OpenAI, 11월에 1% 성장…블룸버그 싱 \"프론티어 랩스에도 압박\" / 마이크론과 엔비디아도 우려해야",
-              "original": "OpenAI, 11월에 1% 성장…블룸버그 싱 \"프론티어 랩스에도 압박\" / 마이크론과 엔비디아도 우려해야",
-              "source": "TIKR.com",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSEtTLWNPbDM2aS1nUUJFWS1tZXk1Z0xJamwxaW1aTkl5bHNsY09yT1VnaWlYbWZKeF9OaGlzWWdTem9NdVVnaTl3SXV1RnRSNUdET2tCYUpEalY5ZE14WmFobzUtZjVMUXp0dFBxcUh3Q0pnRWtOemhNX2FGUU1tMFBVYXVYQWFlcFZ0eGZkSlFwcDc5MGlqUEJRTXlqYmhmeXlJOE85U0l6UU16TzR0NVUyclZiY18yUmRYUml2UUxDUldOWXJoUFdUMXpFWEVWaWFFdWIyallrQQ?oc=5",
-              "published": "2026-12-22T06:26:40+09:00"
+              "title": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓",
+              "original": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓",
+              "source": "문화일보",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxZHlsQk80ZGotV0lNYW0zR1JMZHVLcVowNm0zdXJXcUtiTFdHNWJldVFJWE9fenN6NG8yMGJ6cHA0UVpkRkFuWjVtVV9ZNjRP?oc=5",
+              "published": "2026-12-23T06:54:51+09:00"
             },
             {
-              "title": "엔비디아 AI 서버 한 컨테이너에 MLCC 400만개..반도체 부품도 품귀",
-              "original": "엔비디아 AI 서버 한 컨테이너에 MLCC 400만개..반도체 부품도 품귀",
-              "source": "데일리카",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xWEdOa3JBb3JlaGU5bXpBamhzZUNJMzZGcTBzN3RkZWtUak5IVUczYjFTdmJCWmpGd0NEMmhZbVZyTDZrWmVIcHM0NFc1X1ZfZ0xyb1k2NXRFU3gzdG9hYmFBVmNqMGh6cWxpZndVUmNPOTBoV3c?oc=5",
-              "published": "2026-12-22T06:19:50+09:00"
+              "title": "반도체 수출통제·엔비디아 강등에 나스닥 1.08%↓[뉴욕마감]",
+              "original": "반도체 수출통제·엔비디아 강등에 나스닥 1.08%↓[뉴욕마감]",
+              "source": "MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lc3NaNHREOUM2SkFXVV9fSHIyaE9FSzhwREM0U050ZWUxUVRtazRZX0R6VEtJSnBvUGlWcjZqRk9RZFRxRmRTVW5BMFFjRkdZLW1wOFZoeWxIMHNEd0tN?oc=5",
+              "published": "2026-12-23T06:54:46+09:00"
             }
           ]
         },
         {
           "stock": "소파이테크놀로지",
           "ticker": "SOFI",
-          "title": "소파이테크놀로지 - 4월 이후 최저치",
-          "body": "소파이테크놀로지는 2025년 4월 이후 최저치로 거론되는 가운데 -0.53% 내린 <b>13.06달러</b> 마감.",
-          "pct": -0.53,
-          "price": 13.0600004196167,
-          "prev_close": 13.130000114440918,
+          "title": "소파이테크놀로지 - 약보합 속 투자의견 엇갈려",
+          "body": "소파이테크놀로지는 뱅크오브아메리카가 최근 급락 이후 태도를 완화했다는 소식에도 -0.61% 내린 <b>12.98달러</b> 마감. 올해 부진했던 주가 흐름 속에 2027년 전망을 둘러싼 투자자들의 관심도 이어지는 모습이다.",
+          "market_note": {
+            "kind": "market",
+            "label": "시장 영향",
+            "text": "S&P500 -0.42%와 비슷해요. 시장 흐름을 따라간 것으로 보여요."
+          },
+          "pct": -0.61,
+          "price": 12.979999542236328,
+          "prev_close": 13.0600004196167,
           "currency": "USD",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "slots": [
             {
               "time": "11:30PM",
@@ -225,25 +297,48 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.0600004196167,
               "is_close": false,
               "date": "2026-12-22",
-              "title": "약세 흐름 지속",
-              "text": "대폭락 이후 저점 매수 기대와 파트너십 소식에도 불구하고 소폭 약세가 좀처럼 해소되지 않는 중"
+              "title": "엇갈린 평가 속 보합",
+              "text": "투자은행의 태도 완화 소식과 부진 전망이 엇갈리며 낙폭이 크지 않은 흐름을 보임"
+            },
+            {
+              "time": "마감",
+              "price": 12.979999542236328,
+              "pct": -0.61,
+              "prev_close": 13.0600004196167,
+              "is_close": true,
+              "date": "2026-12-22",
+              "title": "소폭 하락 마감",
+              "text": "장중 저점에서 다소 반등하며 낙폭을 줄인 채 완만한 하락세로 하루를 마감함"
             }
           ],
           "slot_total": 2,
           "news": [
             {
-              "title": "소파이 주가, 2025년 4월 이후 최저치…지금 사야 할까",
-              "original": "Should You Buy SoFi Stock at Its Lowest Price Since April 2025?",
+              "title": "페이팔 vs. 소파이 테크놀로지스: 어느 금융서비스 기업의 매출 추세가 더 우월한가?",
+              "original": "PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend?",
               "source": "Motley Fool",
-              "url": "https://www.fool.com/investing/2026/12/21/should-you-buy-sofi-stock-at-its-lowest-price-since-april-2025/",
-              "published": "2026-12-21T22:23:02+09:00"
+              "url": "https://www.fool.com/coverage/charts/2026/12/22/paypal-vs-sofi-technologies-which-financial-services-provider-enjoys-the-superior-revenue-trend/",
+              "published": "2026-12-23T01:20:02+09:00"
+            },
+            {
+              "title": "소파이, 올해는 부진의 늪... 2027년 SOFI 주식 투자자들이 기대할 수 있는 것은",
+              "original": "SoFi Was in the Penalty Box This Year. Here’s What SOFI Stock Investors Can Expect in 2027.",
+              "source": "Barchart",
+              "url": "https://www.barchart.com/story/news/9397015/sofi-was-in-the-penalty-box-this-year-heres-what-sofi-stock-investors-can-expect-in-2027",
+              "published": "2026-12-23T00:36:46+09:00"
+            },
+            {
+              "title": "뱅크오브아메리카, 소파이 급락 이후 태도 완화... 지금은 매수, 매도, 보유 중 무엇을 택할 때인가?",
+              "original": "BofA Has Softened on SoFi Since Its Big Slide. Time to Buy, Sell or Hold?",
+              "source": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/22/bofa-has-softened-on-sofi-since-its-big-slide-time-to-buy-sell-or-hold/",
+              "published": "2026-12-23T00:20:17+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-22-us.md",
-      "refreshed_at": "2026-12-22 07:01:21 KST",
-      "slots_refreshed_at": "2026-12-23 04:10:40 KST"
+      "markdown": "briefings/2026-12-23-us.md",
+      "refreshed_at": "2026-12-23 07:01:10 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
