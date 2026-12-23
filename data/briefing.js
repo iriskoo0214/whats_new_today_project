@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-23 09:22:08 KST",
+  "generated_at": "2026-12-23 10:41:11 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -384,14 +384,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-22",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1188000.0,
-              "pct": 0.51,
+              "time": "9:10AM",
+              "price": 1207000.0,
+              "pct": 2.12,
               "prev_close": 1182000.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 상승 출발",
-              "text": "코스피가 시총 상위주 강세 속에 출발하며 동반 상승했고, 실리콘밸리 AI 데이터센터 투자 소식도 전해짐"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 큰 폭으로 올라섰으며 인턴 채용 확대와 AI 서버 검증 관련 소식이 이어짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1194000.0,
+              "pct": 1.02,
+              "prev_close": 1182000.0,
+              "is_close": false,
+              "date": "2026-12-23",
+              "title": "상승폭 일부 축소",
+              "text": "장 초반 오름세가 다소 꺾이며 고점 대비 상승률이 줄었으나 여전히 플러스권을 유지 중"
             }
           ],
           "slot_total": 4,
@@ -436,14 +446,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-22",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 180300.0,
-              "pct": 0.78,
+              "time": "9:10AM",
+              "price": 184200.0,
+              "pct": 2.96,
               "prev_close": 178900.0,
               "is_close": false,
               "date": "2026-12-23",
               "title": "장 초반 강한 상승",
-              "text": "미 반도체주 부진에도 외인·기관 매수세에 힘입어 상승 출발했고, 목표주가 상향 소식도 긍정적으로 작용"
+              "text": "개장과 함께 큰 폭으로 뛰어올랐고 테일러 팹 공급 소식과 저평가 분석이 잇따라 나옴"
+            },
+            {
+              "time": "10:20AM",
+              "price": 182900.0,
+              "pct": 2.24,
+              "prev_close": 178900.0,
+              "is_close": false,
+              "date": "2026-12-23",
+              "title": "오름폭 다소 둔화",
+              "text": "장 초반 급등세가 한풀 꺾이며 상승률이 줄었지만 R&D캠퍼스 인증 소식 속 상승은 이어감"
             }
           ],
           "slot_total": 4,
@@ -466,14 +486,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-22",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 730000.0,
-              "pct": 0.55,
+              "time": "9:10AM",
+              "price": 747000.0,
+              "pct": 2.89,
               "prev_close": 726000.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 소폭 상승",
-              "text": "방산 사업 확장과 내부거래 공시 등 다양한 소식이 전해진 가운데 장 초반 완만한 오름세로 출발"
+              "title": "상승 흐름 지속",
+              "text": "개장 초부터 오름세를 보였고 슬로바키아 총리까지 나선 전차 수주전 기대감이 부각됨"
+            },
+            {
+              "time": "10:20AM",
+              "price": 753000.0,
+              "pct": 3.72,
+              "prev_close": 726000.0,
+              "is_close": false,
+              "date": "2026-12-23",
+              "title": "상승폭 더 확대",
+              "text": "장 초반 상승세가 오전 들어 더욱 강해지며 궤도 판갈이 수혜 기대 속 고점을 높여감"
             }
           ],
           "slot_total": 4,
@@ -518,14 +548,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-22",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 167600.0,
-              "pct": 0.0,
+              "time": "9:10AM",
+              "price": 168000.0,
+              "pct": 0.24,
               "prev_close": 167600.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 보합권",
-              "text": "유럽 생산 현지화 소식이 전해졌으나 전일 수준에서 등락 없이 보합권에 머무르며 장을 시작"
+              "title": "소폭 강세 출발",
+              "text": "개장 초 미미한 상승으로 출발했으며 폴란드 히트펌프 생산 확대 소식이 잇따라 전해짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 168600.0,
+              "pct": 0.6,
+              "prev_close": 167600.0,
+              "is_close": false,
+              "date": "2026-12-23",
+              "title": "상승폭 소폭 확대",
+              "text": "장 초반 보합 수준에서 오전 들어 오름폭이 조금 더 커지며 유럽 공략 소식이 이어짐"
             }
           ],
           "slot_total": 4,
@@ -548,14 +588,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-22",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 318500.0,
-              "pct": 0.79,
+              "time": "9:10AM",
+              "price": 321500.0,
+              "pct": 1.74,
               "prev_close": 316000.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 상승 출발",
-              "text": "연말 성금 기탁과 피지컬 AI 행사 소식이 이어진 가운데 장 초반 완만한 오름세로 거래 시작"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 큰 폭으로 상승했으며 CES 피지컬 AI 전시와 플레오스 27 참가자 모집 소식이 나옴"
+            },
+            {
+              "time": "10:20AM",
+              "price": 318000.0,
+              "pct": 0.63,
+              "prev_close": 316000.0,
+              "is_close": false,
+              "date": "2026-12-23",
+              "title": "상승폭 크게 줄어",
+              "text": "장 초반 올랐던 상승폭이 오전 들어 상당 부분 반납되며 상승률이 눈에 띄게 둔화됨"
             }
           ],
           "slot_total": 4,
@@ -586,7 +636,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-22-kr.md",
       "refreshed_at": "2026-12-22 18:01:07 KST",
-      "slots_refreshed_at": "2026-12-23 09:22:08 KST"
+      "slots_refreshed_at": "2026-12-23 10:41:11 KST"
     }
   }
 };
