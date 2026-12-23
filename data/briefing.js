@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-23 09:21:09 KST",
+  "generated_at": "2026-12-23 09:22:08 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -390,8 +390,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1182000.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 소폭 강세",
-              "text": "개장 직후 완만한 상승세로 출발해 장 초반 분위기는 나쁘지 않게 흘러가는 중"
+              "title": "장 초반 상승 출발",
+              "text": "코스피가 시총 상위주 강세 속에 출발하며 동반 상승했고, 실리콘밸리 AI 데이터센터 투자 소식도 전해짐"
             }
           ],
           "slot_total": 4,
@@ -442,8 +442,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 178900.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 강세 출발",
-              "text": "외국인과 기관 매수세가 몰리며 코스피 전체가 들썩이는 가운데 장 초반부터 뚜렷한 오름세를 보이는 중"
+              "title": "장 초반 강한 상승",
+              "text": "미 반도체주 부진에도 외인·기관 매수세에 힘입어 상승 출발했고, 목표주가 상향 소식도 긍정적으로 작용"
             }
           ],
           "slot_total": 4,
@@ -472,8 +472,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 726000.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 완만한 상승",
-              "text": "개장 직후 소폭 오름세로 출발해 방산 관련 소식들이 전해지는 가운데 장 초반 분위기를 이어가는 중"
+              "title": "장 초반 소폭 상승",
+              "text": "방산 사업 확장과 내부거래 공시 등 다양한 소식이 전해진 가운데 장 초반 완만한 오름세로 출발"
             }
           ],
           "slot_total": 4,
@@ -524,8 +524,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 167600.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "보합권 출발",
-              "text": "전일 수준에서 출발해 보합권에 머무는 가운데 유럽 사업 확대 소식이 전해진 직후 상황"
+              "title": "장 초반 보합권",
+              "text": "유럽 생산 현지화 소식이 전해졌으나 전일 수준에서 등락 없이 보합권에 머무르며 장을 시작"
             }
           ],
           "slot_total": 4,
@@ -554,8 +554,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 316000.0,
               "is_close": false,
               "date": "2026-12-23",
-              "title": "장 초반 상승세",
-              "text": "개장 직후 완만한 오름세로 출발해 연말 사회공헌 소식과 함께 장 초반 흐름을 이어가는 중"
+              "title": "장 초반 상승 출발",
+              "text": "연말 성금 기탁과 피지컬 AI 행사 소식이 이어진 가운데 장 초반 완만한 오름세로 거래 시작"
             }
           ],
           "slot_total": 4,
@@ -586,7 +586,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-22-kr.md",
       "refreshed_at": "2026-12-22 18:01:07 KST",
-      "slots_refreshed_at": "2026-12-23 09:21:09 KST"
+      "slots_refreshed_at": "2026-12-23 09:22:08 KST"
     }
   }
 };
