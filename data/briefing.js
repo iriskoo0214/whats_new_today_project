@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-25 01:22:11 KST",
+  "generated_at": "2026-12-25 06:56:40 KST",
   "refreshed": [],
   "slots_refreshed": [
     "us"
@@ -56,8 +56,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 280.0799865722656,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "완만한 상승 유지",
-              "text": "소프트웨어 비중과 밸류에이션을 조명하는 분석과 배당주 매력을 짚는 기사가 겹치며 소폭 오름세가 이어지는 중"
+              "title": "장후 상승세 유지",
+              "text": "소프트웨어 매출 비중과 영업이익 기여도가 부각되며 매수 심리가 이어진 흐름"
+            },
+            {
+              "time": "마감",
+              "price": 284.5299987792969,
+              "pct": 1.59,
+              "prev_close": 280.0799865722656,
+              "is_close": true,
+              "date": "2026-12-24",
+              "title": "상승폭 확대 마감",
+              "text": "다우의 개 복귀 기대와 토큰 가격 전망 언급 속에 오름폭을 키우며 하루를 마무리"
             }
           ],
           "slot_total": 2,
@@ -108,8 +118,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 460.2099914550781,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "상승폭 확대 중",
-              "text": "AI 투자 확대가 매출 성장을 이끈다는 긍정적 평가와 데이터센터 임대 소식이 더해지며 오름세가 강해지는 흐름"
+              "title": "견조한 오름세",
+              "text": "수요가 공급을 웃돈다는 소식과 함께 장중 상승 흐름이 꾸준히 이어진 모습"
+            },
+            {
+              "time": "마감",
+              "price": 466.6300048828125,
+              "pct": 1.4,
+              "prev_close": 460.2099914550781,
+              "is_close": true,
+              "date": "2026-12-24",
+              "title": "상승폭 더 키워 마감",
+              "text": "오전 시세 상승 보도 이후에도 매수세가 이어지며 상승폭을 키운 채 하루를 마무리"
             }
           ],
           "slot_total": 2,
@@ -160,8 +180,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 31.209999084472656,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "약세 흐름 지속",
-              "text": "대규모 지분 재판매 등록과 과거 유사 사례의 부진한 결과를 짚은 분석이 나오며 투자심리가 여전히 위축된 모습"
+              "title": "상승 반납하며 약세",
+              "text": "경쟁사 비교 기사가 잇따른 가운데 장 막판 상승분을 반납하고 약세로 전환"
+            },
+            {
+              "time": "마감",
+              "price": 31.020000457763672,
+              "pct": -0.61,
+              "prev_close": 31.209999084472656,
+              "is_close": true,
+              "date": "2026-12-24",
+              "title": "약보합 마감",
+              "text": "자금 조달 기준선 관련 분석 이후에도 매수세가 붙지 못하며 소폭 하락 마감"
             }
           ],
           "slot_total": 2,
@@ -212,8 +242,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 140.80999755859375,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "소폭 약세 전환",
-              "text": "대형 공급 계약 전망과 밀수 스캔들 기소 소식이 엇갈리며 이날 상승분을 지키지 못하고 하락 쪽으로 방향이 바뀜"
+              "title": "장중 변동 끝 반등",
+              "text": "수출 규제와 중고 GPU 시장 관련 보도 속에서도 장중 낙폭을 딛고 반등세로 전환"
+            },
+            {
+              "time": "마감",
+              "price": 141.8300018310547,
+              "pct": 0.72,
+              "prev_close": 140.80999755859375,
+              "is_close": true,
+              "date": "2026-12-24",
+              "title": "상승 전환 마감",
+              "text": "칩 밀수출 경로 보도가 이어졌지만 매도세가 크지 않아 상승 전환에 성공하며 마감"
             }
           ],
           "slot_total": 2,
@@ -264,8 +304,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 13.305000305175781,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "완만한 오름세",
-              "text": "대출 사업의 수익성을 다른 핀테크와 비교하는 기사가 나온 가운데 큰 변동 없이 소폭 상승이 이어지는 모습"
+              "title": "완만한 상승 지속",
+              "text": "경쟁사 비교 기사와 매수 타이밍 분석이 나온 가운데 소폭 오름세가 이어짐"
+            },
+            {
+              "time": "마감",
+              "price": 13.359999656677246,
+              "pct": 0.41,
+              "prev_close": 13.305000305175781,
+              "is_close": true,
+              "date": "2026-12-24",
+              "title": "오름폭 다소 줄어 마감",
+              "text": "장중 상승세를 유지했으나 막판 들어 오름폭이 다소 줄어든 채 하루를 마무리"
             }
           ],
           "slot_total": 2,
@@ -296,7 +346,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-24-us.md",
       "refreshed_at": "2026-12-24 07:01:07 KST",
-      "slots_refreshed_at": "2026-12-25 01:22:11 KST"
+      "slots_refreshed_at": "2026-12-25 06:56:40 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
