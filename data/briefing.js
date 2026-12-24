@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-24 09:20:50 KST",
+  "generated_at": "2026-12-24 10:21:16 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -391,14 +391,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-23",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1203000.0,
-              "pct": 2.21,
+              "time": "9:10AM",
+              "price": 1193000.0,
+              "pct": 1.36,
               "prev_close": 1177000.0,
               "is_close": false,
               "date": "2026-12-24",
               "title": "장 초반 강세 출발",
-              "text": "대규모 AI·반도체 펀드 투자 소식과 메모리 파운드리 진출 기대감이 겹치며 장 초반부터 상승폭을 키우는 중"
+              "text": "개장 직후 상승세로 출발하며 투자심리가 양호하게 유지됨"
+            },
+            {
+              "time": "10:00AM",
+              "price": 1176000.0,
+              "pct": -0.08,
+              "prev_close": 1177000.0,
+              "is_close": false,
+              "date": "2026-12-24",
+              "title": "상승폭 반납하며 보합권",
+              "text": "13조원 규모 AI 펀드 출자 소식에도 상승폭을 반납하고 보합권까지 밀림"
             }
           ],
           "slot_total": 4,
@@ -421,14 +431,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-23",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 184100.0,
-              "pct": 1.83,
+              "time": "9:10AM",
+              "price": 183000.0,
+              "pct": 1.22,
               "prev_close": 180800.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 상승 흐름",
-              "text": "초정밀 세정 기술 개발 소식과 메모리 파운드리 경쟁 구도 부각 속에 개장 직후부터 오름세를 이어가는 중"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 상승세로 출발하며 반도체주 전반에 매수심리가 유입됨"
+            },
+            {
+              "time": "10:00AM",
+              "price": 181900.0,
+              "pct": 0.61,
+              "prev_close": 180800.0,
+              "is_close": false,
+              "date": "2026-12-24",
+              "title": "상승폭 다소 둔화",
+              "text": "미국 반도체주 반등에 강세 흐름을 이어갔으나 오전 들어 상승폭이 다소 줄어듦"
             }
           ],
           "slot_total": 4,
@@ -473,14 +493,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-23",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 748000.0,
-              "pct": 0.81,
+              "time": "9:10AM",
+              "price": 743000.0,
+              "pct": 0.13,
               "prev_close": 742000.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 완만한 상승",
-              "text": "인도 자주포 공동생산 검토와 호주 수주 기대감 등 방산 호재가 이어졌으나 상승폭은 크지 않은 수준에 머무는 중"
+              "title": "보합권 등락 지속",
+              "text": "방산주 전반의 강세 속에서도 뚜렷한 방향성 없이 보합권에서 등락을 거듭함"
+            },
+            {
+              "time": "10:00AM",
+              "price": 741000.0,
+              "pct": -0.13,
+              "prev_close": 742000.0,
+              "is_close": false,
+              "date": "2026-12-24",
+              "title": "상승 반납하고 약보합",
+              "text": "인도 K9 공장 전환 검토 소식에도 주가 하락 전환하며 약세로 돌아섬"
             }
           ],
           "slot_total": 4,
@@ -525,14 +555,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-23",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 172500.0,
-              "pct": 2.37,
+              "time": "9:10AM",
+              "price": 171200.0,
+              "pct": 1.6,
               "prev_close": 168500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 상승 두드러져",
-              "text": "신제품 출시 행사와 구글과의 차량 소프트웨어 협력 확대 소식이 맞물리며 개장 초반 강한 오름세를 보이는 중"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 상승세로 출발하며 전자제품주 전반의 강세 흐름에 동참함"
+            },
+            {
+              "time": "10:00AM",
+              "price": 174400.0,
+              "pct": 3.5,
+              "prev_close": 168500.0,
+              "is_close": false,
+              "date": "2026-12-24",
+              "title": "상승폭 확대 지속",
+              "text": "기관 9일 연속 순매수와 CES 휴머노이드 기대감 속 상승폭이 한층 확대됨"
             }
           ],
           "slot_total": 4,
@@ -577,14 +617,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-23",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 318000.0,
-              "pct": 0.47,
+              "time": "9:10AM",
+              "price": 320000.0,
+              "pct": 1.11,
               "prev_close": 316500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 소폭 상승",
-              "text": "로봇 사업과 피지컬 AI 투자 관련 보도가 이어졌지만 주가는 완만한 오름세에 그치며 보합권 흐름을 유지 중"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 상승세로 출발하며 그룹주 전반에 매수세가 유입됨"
+            },
+            {
+              "time": "10:00AM",
+              "price": 325000.0,
+              "pct": 2.69,
+              "prev_close": 316500.0,
+              "is_close": false,
+              "date": "2026-12-24",
+              "title": "상승폭 확대 지속",
+              "text": "미중 무역휴전 연장과 CES 기대감 속 코스피 강세에 힘입어 상승폭이 더 커짐"
             }
           ],
           "slot_total": 4,
@@ -615,7 +665,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-23-kr.md",
       "refreshed_at": "2026-12-23 18:01:11 KST",
-      "slots_refreshed_at": "2026-12-24 09:20:50 KST"
+      "slots_refreshed_at": "2026-12-24 10:21:16 KST"
     }
   }
 };
