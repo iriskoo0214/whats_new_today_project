@@ -1,10 +1,10 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-25 07:00:59 KST",
-  "refreshed": [
-    "us"
+  "generated_at": "2026-12-25 09:20:49 KST",
+  "refreshed": [],
+  "slots_refreshed": [
+    "kr"
   ],
-  "slots_refreshed": [],
   "default": "us",
   "markets": {
     "us": {
@@ -391,7 +391,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-24",
               "title": "장 초반 강세 출발",
-              "text": "오전 초반 1%대 상승 출발하며 장중 고점을 형성하는 모습으로 거래 시작"
+              "text": "경영진 매수 소식 속에 매물 소화하며 장 초반 상승폭을 키우며 출발한 모습"
             },
             {
               "time": "10:30AM",
@@ -401,7 +401,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-24",
               "title": "상승폭 대부분 반납",
-              "text": "오전 중 상승분을 대부분 반납하며 강보합 수준까지 상승폭이 크게 줄어듦"
+              "text": "초반 오름폭을 지키지 못하고 상승세가 눈에 띄게 둔화되며 보합권 근처로 내려앉음"
             },
             {
               "time": "1:00PM",
@@ -410,8 +410,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1177000.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "보합권 횡보 지속",
-              "text": "오후 들어서도 반등 없이 보합권에서 등락하며 낮은 상승률을 이어가는 흐름"
+              "title": "보합권 등락 지속",
+              "text": "오전 중 줄어든 상승폭이 오후 들어서도 좀처럼 회복되지 못한 채 소폭 상승에 머무름"
             },
             {
               "time": "마감",
@@ -420,8 +420,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1177000.0,
               "is_close": true,
               "date": "2026-12-24",
-              "title": "약보합 수준 마감",
-              "text": "장 마감까지 반등 모멘텀을 찾지 못한 채 오전 고점 대비 크게 낮은 수준서 마무리"
+              "title": "강보합으로 마감",
+              "text": "장중 한때 뚜렷했던 오름세가 하루 종일 사그라들며 결국 강보합 수준에서 하루를 마감"
             }
           ],
           "slot_total": 4,
@@ -472,8 +472,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 180800.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 1%대 상승",
-              "text": "장 초반부터 1%대 상승세로 출발하며 견조한 매수세가 유입되는 모습 보임"
+              "title": "장 초반 상승 출발",
+              "text": "반도체 투톱 엇갈린 경영진 매매 소식 속에 장 초반부터 오름세를 보이며 거래 시작"
             },
             {
               "time": "10:30AM",
@@ -482,8 +482,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 180800.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "상승폭 소폭 둔화",
-              "text": "오전 중반 들어 상승폭이 다소 줄었으나 1%대 플러스권은 꾸준히 유지하는 중"
+              "title": "상승폭 다소 둔화",
+              "text": "오전 중 오름세가 다소 둔화되며 초반보다 상승폭이 소폭 줄어든 흐름이 이어짐"
             },
             {
               "time": "1:00PM",
@@ -492,8 +492,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 180800.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "오후 들어 상승 재가속",
-              "text": "점심 이후 상승폭을 다시 키우며 오전보다 더 높은 수준으로 올라서는 흐름"
+              "title": "오후 들어 상승 확대",
+              "text": "로봇 동맹과 CES 신제품 기대감 속에 오후 들어 상승폭이 다시 확대되는 모습을 보임"
             },
             {
               "time": "마감",
@@ -502,8 +502,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 180800.0,
               "is_close": true,
               "date": "2026-12-24",
-              "title": "장중 최고 상승폭 기록",
-              "text": "장 마감까지 상승세가 이어지며 하루 중 가장 큰 상승폭으로 거래를 마무리"
+              "title": "상승폭 키우며 마감",
+              "text": "장 후반으로 갈수록 오름세가 더욱 강해지며 하루 중 가장 높은 상승률로 거래를 마침"
             }
           ],
           "slot_total": 4,
@@ -554,8 +554,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 742000.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "강보합 출발",
-              "text": "장 초반에는 보합권에서 출발하며 뚜렷한 방향성 없이 잔잔하게 움직이는 모습"
+              "title": "보합권 출발",
+              "text": "방산주 전반 약세 분위기 속에서도 큰 변동 없이 보합권에서 장을 시작하는 모습"
             },
             {
               "time": "10:30AM",
@@ -564,8 +564,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 742000.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "오전 상승폭 확대",
-              "text": "오전 중반 들어 상승폭이 커지며 하루 중 가장 높은 수준까지 올라서는 흐름"
+              "title": "오전 중 상승 전환",
+              "text": "장 초반 약세 흐름을 딛고 오전 중 상승 전환에 성공하며 오름폭을 키워가는 흐름"
             },
             {
               "time": "1:00PM",
@@ -574,8 +574,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 742000.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "상승분 반납 후 하락 전환",
-              "text": "점심 무렵 들어 오전 상승분을 모두 반납하고 약세로 돌아서는 모습이 나타남"
+              "title": "오후 들어 하락 전환",
+              "text": "재계 아픈 손가락 지적 기사 이후 오전 상승분을 반납하고 하락세로 돌아선 모습"
             },
             {
               "time": "마감",
@@ -585,7 +585,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-24",
               "title": "낙폭 유지한 채 마감",
-              "text": "오후 들어서도 반등하지 못하고 하락폭을 유지한 채 하루 거래를 마무리함"
+              "text": "오후 들어 전환된 하락세가 이어지며 하루 중 가장 낮은 수준 근처에서 거래를 마감"
             }
           ],
           "slot_total": 4,
@@ -636,8 +636,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 168500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 1%대 상승",
-              "text": "장 초반부터 상승세로 출발하며 완만한 오름세로 거래를 시작하는 모습 보임"
+              "title": "장 초반 강세 출발",
+              "text": "CES 신제품 공개 기대감 속에 장 초반부터 눈에 띄는 상승세를 보이며 거래 시작"
             },
             {
               "time": "10:30AM",
@@ -647,7 +647,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-24",
               "title": "상승폭 큰 폭 확대",
-              "text": "오전 중반 들어 상승폭이 크게 확대되며 5%에 육박하는 강한 상승세로 전환"
+              "text": "오전 중 오름세가 한층 가팔라지며 장 초반 대비 상승폭이 크게 확대되는 흐름"
             },
             {
               "time": "1:00PM",
@@ -656,8 +656,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 168500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "상승세 더 가팔라짐",
-              "text": "점심 무렵에도 상승 흐름이 이어지며 오전보다 더 높은 상승폭을 기록하는 중"
+              "title": "오후까지 강세 이어가",
+              "text": "오후 들어서도 상승 흐름이 꺾이지 않고 이어지며 하루 중 최고 수준 부근을 유지"
             },
             {
               "time": "마감",
@@ -666,8 +666,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 168500.0,
               "is_close": true,
               "date": "2026-12-24",
-              "title": "강세 흐름 이어가는 중",
-              "text": "장 마감까지 상승세를 꾸준히 유지하며 하루 중 가장 높은 상승률로 거래 마무리"
+              "title": "강세 이어가며 마감",
+              "text": "오전부터 이어진 상승 흐름이 장 막판까지 이어지며 하루 중 가장 높은 상승률로 마감"
             }
           ],
           "slot_total": 4,
@@ -696,8 +696,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 316500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "장 초반 1%대 상승",
-              "text": "장 초반부터 상승세로 출발하며 완만한 오름세로 거래가 시작되는 모습 보임"
+              "title": "장 초반 상승 출발",
+              "text": "로봇 동맹 기대감 속에 장 초반부터 눈에 띄는 오름세를 보이며 거래를 시작한 모습"
             },
             {
               "time": "10:30AM",
@@ -706,8 +706,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 316500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "상승폭 큰 폭 확대",
-              "text": "오전 중반 들어 상승폭이 크게 확대되며 하루 중 가장 높은 수준까지 올라섬"
+              "title": "상승폭 크게 확대",
+              "text": "오전 중 상승폭이 한층 더 커지며 장 초반 대비 오름세가 뚜렷하게 확대되는 흐름"
             },
             {
               "time": "1:00PM",
@@ -716,8 +716,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 316500.0,
               "is_close": false,
               "date": "2026-12-24",
-              "title": "상승폭 다소 줄어듦",
-              "text": "점심 무렵 들어 오전 고점 대비 상승폭이 다소 축소되며 숨고르기 양상 나타남"
+              "title": "상승폭 일부 반납",
+              "text": "오전 중 크게 벌어졌던 상승폭이 오후 들어 다소 줄어들며 숨 고르기에 들어간 모습"
             },
             {
               "time": "마감",
@@ -726,8 +726,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 316500.0,
               "is_close": true,
               "date": "2026-12-24",
-              "title": "상승폭 유지한 채 마감",
-              "text": "오후 들어서도 큰 변동 없이 상승폭을 유지하며 하루 거래를 마무리하는 모습"
+              "title": "상승세 유지하며 마감",
+              "text": "오후 들어 줄어든 상승폭을 유지한 채 하루 중 높은 수준에서 거래를 마무리"
             }
           ],
           "slot_total": 4,
@@ -757,7 +757,8 @@ window.NOTEFOLIO_BRIEFING = {
         }
       ],
       "markdown": "briefings/2026-12-24-kr.md",
-      "refreshed_at": "2026-12-24 18:01:08 KST"
+      "refreshed_at": "2026-12-24 18:01:08 KST",
+      "slots_refreshed_at": "2026-12-25 09:20:49 KST"
     }
   }
 };
