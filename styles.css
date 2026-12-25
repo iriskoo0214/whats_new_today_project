@@ -302,7 +302,7 @@
     width:var(--card-w);
     overflow:hidden;           /* 내용이 하단 패딩을 침범하지 못하게 */
     background:var(--card-bg);
-    padding:16px 12px;
+    padding:16px 12px 12px;
     transform:translate3d(0,0,0);
     will-change:transform,width;
   }
