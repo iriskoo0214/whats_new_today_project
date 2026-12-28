@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-28 15:00:51 KST",
+  "generated_at": "2026-12-28 15:40:46 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -392,7 +392,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-28",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후부터 매도세가 유입되며 전일 대비 하락한 채로 거래를 시작함"
+              "text": "개장 직후부터 하락 출발하며 매수세가 약한 모습으로 하루를 시작함"
             },
             {
               "time": "10:30AM",
@@ -401,8 +401,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1178000.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 확대",
-              "text": "오전 중반 들어 하락폭이 더 커지며 하루 중 가장 낮은 가격대까지 밀려 내려감"
+              "title": "오전 낙폭 확대",
+              "text": "오전 들어 하락폭이 더 커지며 장중 저점에 가까운 수준까지 밀리는 흐름이 이어짐"
             },
             {
               "time": "1:00PM",
@@ -411,8 +411,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1178000.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 일부 만회",
-              "text": "오후 들어 반도체 투자 가시화 및 HBM 관련 소식이 나온 가운데 낙폭을 다소 줄이며 유지 중"
+              "title": "낙폭 소폭 회복",
+              "text": "점심 무렵 하락폭을 일부 만회했으나 여전히 전일 대비 약세권에서 벗어나지 못함"
+            },
+            {
+              "time": "마감",
+              "price": 1133000.0,
+              "pct": -3.82,
+              "prev_close": 1178000.0,
+              "is_close": true,
+              "date": "2026-12-28",
+              "title": "장 막판 낙폭 재확대",
+              "text": "곽노정 대표 거취와 삼성전자 HBM 점유율 전망 기사가 겹치며 하락폭이 하루 중 가장 크게 벌어지며 마감"
             }
           ],
           "slot_total": 4,
@@ -463,8 +473,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 183700.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "장 초반 하락 출발",
-              "text": "개장 직후 매도 우위 속에 전일 대비 하락한 가격으로 거래가 시작됨"
+              "title": "약세로 장 출발",
+              "text": "장 초반부터 하락세로 시작하며 뚜렷한 반등 모멘텀 없이 거래가 이어짐"
             },
             {
               "time": "10:30AM",
@@ -474,7 +484,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-28",
               "title": "오전 중 낙폭 확대",
-              "text": "오전 중반 들어 하락폭이 더 커지며 하루 중 가장 낮은 수준까지 내려감"
+              "text": "오전 중 하락폭이 더 벌어지며 장중 저점 부근에서 등락이 이어지는 모습을 보임"
             },
             {
               "time": "1:00PM",
@@ -483,8 +493,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 183700.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "오후 들어 반등",
-              "text": "오후 들어 낙폭을 상당 부분 만회하며 하루 중 가장 높은 가격대로 올라서는 중"
+              "title": "오후 들어 낙폭 축소",
+              "text": "점심 무렵 하락폭을 상당 부분 만회하며 장중 낙폭이 가장 작아지는 구간을 형성함"
+            },
+            {
+              "time": "마감",
+              "price": 179200.0,
+              "pct": -2.45,
+              "prev_close": 183700.0,
+              "is_close": true,
+              "date": "2026-12-28",
+              "title": "배당락 앞두고 재차 하락",
+              "text": "역대급 배당 전망과 배당락일 관련 소식이 나온 가운데 오후 들어 재차 낙폭이 커지며 장을 마침"
             }
           ],
           "slot_total": 4,
@@ -535,8 +555,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 737000.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "약보합 출발",
-              "text": "장 초반 소폭 하락한 가격으로 거래를 시작하며 보합권 흐름을 이어감"
+              "title": "소폭 약세로 출발",
+              "text": "장 초반 소폭 하락하며 시작했으나 낙폭이 크지 않은 보합권에 가까운 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -545,8 +565,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 737000.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 축소",
-              "text": "오전 중반 이후 하락폭이 줄어들며 전일 수준에 근접하는 흐름으로 바뀜"
+              "title": "낙폭 축소 흐름",
+              "text": "오전 중 하락폭이 줄어들며 전일 수준에 근접하는 완만한 회복세를 이어감"
             },
             {
               "time": "1:00PM",
@@ -555,8 +575,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 737000.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "상승 전환",
-              "text": "품질 우수 협력업체 선정 소식 등이 전해진 가운데 하락분을 모두 만회하고 플러스로 돌아서 하루 중 최고가를 유지 중"
+              "title": "상승 전환 성공",
+              "text": "폴란드 공급계약 금액 조정 소식이 전해지며 낮 시간대 들어 상승 전환에 성공함"
+            },
+            {
+              "time": "마감",
+              "price": 736000.0,
+              "pct": -0.14,
+              "prev_close": 737000.0,
+              "is_close": true,
+              "date": "2026-12-28",
+              "title": "강보합권서 마무리",
+              "text": "품질 우수 협력업체 선정 소식이 이어진 가운데 오후 들어 상승폭을 일부 반납하며 보합 수준에서 하루를 마침"
             }
           ],
           "slot_total": 4,
@@ -607,8 +637,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 177800.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "장 초반 약세",
-              "text": "개장 직후부터 매도세가 유입되며 전일 대비 하락한 채로 거래를 시작함"
+              "title": "장 초반 약세 출발",
+              "text": "개장과 함께 하락세로 시작하며 매도 우위 분위기 속에 거래가 진행됨"
             },
             {
               "time": "10:30AM",
@@ -617,8 +647,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 177800.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 크게 확대",
-              "text": "오전 중반 들어 하락폭이 두 배 가까이 커지며 하루 중 가장 낮은 수준까지 밀려 내려감"
+              "title": "낙폭 급격히 확대",
+              "text": "오전 들어 하락폭이 크게 벌어지며 하루 중 가장 큰 낙폭을 기록하는 구간을 형성함"
             },
             {
               "time": "1:00PM",
@@ -627,8 +657,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 177800.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 일부 회복",
-              "text": "오후 들어 저점 대비 낙폭을 다소 줄였으나 여전히 전일 대비 낮은 수준을 유지 중"
+              "title": "낙폭 다소 축소",
+              "text": "점심 무렵 하락폭을 일부 만회했으나 여전히 전일 대비 낙폭이 적지 않은 수준을 유지함"
+            },
+            {
+              "time": "마감",
+              "price": 170200.0,
+              "pct": -4.27,
+              "prev_close": 177800.0,
+              "is_close": true,
+              "date": "2026-12-28",
+              "title": "장 막판 낙폭 재확대",
+              "text": "인도 시장 관세 부담 관련 소식이 전해진 가운데 오후 들어 낙폭이 다시 커지며 하루 중 최저 수준에서 마감함"
             }
           ],
           "slot_total": 4,
@@ -658,7 +698,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-28",
               "title": "장 초반 큰 폭 하락",
-              "text": "개장 직후부터 매도세가 강하게 유입되며 하루 중 가장 큰 하락률로 거래를 시작함"
+              "text": "개장 직후부터 낙폭이 크게 벌어지며 하루를 약세로 시작하는 모습을 보임"
             },
             {
               "time": "10:30AM",
@@ -667,8 +707,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 326500.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 추가 확대",
-              "text": "오전 중반 들어 하락폭이 더욱 커지며 하루 중 가장 낮은 가격대까지 밀려 내려감"
+              "title": "낙폭 더욱 확대",
+              "text": "오전 중 하락폭이 하루 중 가장 크게 벌어지며 매도 압력이 거세지는 흐름이 이어짐"
             },
             {
               "time": "1:00PM",
@@ -677,8 +717,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 326500.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "낙폭 상당폭 회복",
-              "text": "오후 들어 저점 대비 하락폭을 상당 부분 되돌리며 낙폭을 줄여가는 흐름을 이어가는 중"
+              "title": "낙폭 큰 폭 축소",
+              "text": "점심 무렵 하락폭을 상당 부분 만회하며 장중 낙폭이 가장 작은 구간을 형성함"
+            },
+            {
+              "time": "마감",
+              "price": 311000.0,
+              "pct": -4.75,
+              "prev_close": 326500.0,
+              "is_close": true,
+              "date": "2026-12-28",
+              "title": "오후 들어 재차 하락",
+              "text": "미국 안전성 평가 최다 수상 소식에도 오후 들어 낙폭이 다시 커지며 약세로 하루를 마침"
             }
           ],
           "slot_total": 4,
@@ -709,7 +759,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-24-kr.md",
       "refreshed_at": "2026-12-24 18:01:08 KST",
-      "slots_refreshed_at": "2026-12-28 15:00:51 KST"
+      "slots_refreshed_at": "2026-12-28 15:40:46 KST"
     }
   }
 };
