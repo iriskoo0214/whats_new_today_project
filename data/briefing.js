@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-28 09:20:54 KST",
+  "generated_at": "2026-12-28 10:40:54 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -385,14 +385,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-24",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1146000.0,
-              "pct": -2.72,
+              "time": "9:10AM",
+              "price": 1163000.0,
+              "pct": -1.27,
               "prev_close": 1178000.0,
               "is_close": false,
               "date": "2026-12-28",
               "title": "장 초반 약세 출발",
-              "text": "실적 우려로 하락 출발했으나 증권사는 목표가 유지하며 추가 낙폭은 제한적이라 평가함"
+              "text": "개장 직후부터 하락세로 시작해 매수세가 붙지 못하는 모습을 보임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1155000.0,
+              "pct": -1.95,
+              "prev_close": 1178000.0,
+              "is_close": false,
+              "date": "2026-12-28",
+              "title": "낙폭 확대",
+              "text": "HBM4E 조기 양산 소식에도 반도체 수출규제 관련 불확실성 속 하락폭이 더 커짐"
             }
           ],
           "slot_total": 4,
@@ -437,14 +447,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-24",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 180200.0,
-              "pct": -1.91,
+              "time": "9:10AM",
+              "price": 181400.0,
+              "pct": -1.25,
               "prev_close": 183700.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "장 초반 약세 출발",
-              "text": "특별한 호재성 소식 없이 개장 직후부터 하락세로 거래를 시작하며 투자심리가 위축됨"
+              "title": "약세 흐름 지속",
+              "text": "장 초반 하락 출발한 이후 반등 모멘텀 없이 낙폭이 조금씩 커지는 흐름"
+            },
+            {
+              "time": "10:20AM",
+              "price": 181200.0,
+              "pct": -1.36,
+              "prev_close": 183700.0,
+              "is_close": false,
+              "date": "2026-12-28",
+              "title": "배당락 영향 하락세",
+              "text": "배당 막차 이후 약세가 이어지는 가운데 목표가 하향 소식도 투자심리에 부담"
             }
           ],
           "slot_total": 4,
@@ -489,14 +509,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-24",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 742000.0,
-              "pct": 0.68,
+              "time": "9:10AM",
+              "price": 729000.0,
+              "pct": -1.09,
               "prev_close": 737000.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "장 초반 소폭 상승",
-              "text": "재계 5위 도약과 우주·AI 사업 확대 소식, 한화시스템 통신망 개발 착수 소식 속 강보합 출발"
+              "title": "하락 출발 후 반등",
+              "text": "장 초반 약세로 시작했으나 오전 중반 들어 낙폭을 모두 만회하며 반등에 성공"
+            },
+            {
+              "time": "10:20AM",
+              "price": 738000.0,
+              "pct": 0.14,
+              "prev_close": 737000.0,
+              "is_close": false,
+              "date": "2026-12-28",
+              "title": "보합권 진입",
+              "text": "방산 수주 소식이 긍정적으로 작용하며 하락분을 메우고 보합권까지 올라섬"
             }
           ],
           "slot_total": 4,
@@ -541,14 +571,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-24",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 173800.0,
-              "pct": -2.25,
+              "time": "9:10AM",
+              "price": 174200.0,
+              "pct": -2.02,
               "prev_close": 177800.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "장 초반 약세 출발",
-              "text": "AI 데이터센터 냉각 수혜 기대감에도 개장 직후 하락세로 출발하며 주가 조정 국면 지속"
+              "title": "낙폭 확대 지속",
+              "text": "장 초반 하락세로 출발한 뒤 시간이 지날수록 매도세가 강해지며 하락폭이 커짐"
+            },
+            {
+              "time": "10:20AM",
+              "price": 171700.0,
+              "pct": -3.43,
+              "prev_close": 177800.0,
+              "is_close": false,
+              "date": "2026-12-28",
+              "title": "17만원선 붕괴",
+              "text": "오전 중반 들어 주요 가격대가 무너지며 4%대 약세 흐름이 뚜렷하게 나타남"
             }
           ],
           "slot_total": 4,
@@ -571,14 +611,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-24",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 320500.0,
-              "pct": -1.84,
+              "time": "9:10AM",
+              "price": 312500.0,
+              "pct": -4.29,
               "prev_close": 326500.0,
               "is_close": false,
               "date": "2026-12-28",
-              "title": "장 초반 약세 출발",
-              "text": "협력사 자금지원 소식과 목표가 유지 보고서에도 불구하고 개장 초반 하락세로 거래 시작"
+              "title": "급락 출발",
+              "text": "장 초반부터 큰 폭의 하락세로 시작하며 투자심리가 위축된 모습을 보임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 310500.0,
+              "pct": -4.9,
+              "prev_close": 326500.0,
+              "is_close": false,
+              "date": "2026-12-28",
+              "title": "낙폭 더 커짐",
+              "text": "자율주행 사업 계획 발표에도 반등하지 못하고 오전 중반 들어 하락폭이 확대됨"
             }
           ],
           "slot_total": 4,
@@ -609,7 +659,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-24-kr.md",
       "refreshed_at": "2026-12-24 18:01:08 KST",
-      "slots_refreshed_at": "2026-12-28 09:20:54 KST"
+      "slots_refreshed_at": "2026-12-28 10:40:54 KST"
     }
   }
 };
