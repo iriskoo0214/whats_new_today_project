@@ -1,11 +1,11 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-30 15:41:00 KST",
-  "refreshed": [],
-  "slots_refreshed": [
+  "generated_at": "2026-12-30 18:01:14 KST",
+  "refreshed": [
     "kr"
   ],
-  "default": "us",
+  "slots_refreshed": [],
+  "default": "kr",
   "markets": {
     "us": {
       "icon": "assets/sun-horizon.svg",
@@ -342,7 +342,7 @@ window.NOTEFOLIO_BRIEFING = {
     },
     "kr": {
       "icon": "assets/moon.svg",
-      "label": "한국 증시 요약 2026. 12. 29. 6:01PM",
+      "label": "한국 증시 요약 2026. 12. 30. 6:01PM",
       "chips": [
         "전체",
         "SK하이닉스",
@@ -356,31 +356,31 @@ window.NOTEFOLIO_BRIEFING = {
         "다시 찾아올게요."
       ],
       "next": "us",
-      "headline": "국내 5종목 중 5종목 상승 — 한화에어로스페이스가 +5.71%로 가장 많이 올랐고 LG전자가 +0.12%로 상승폭이 가장 작았습니다.",
-      "market_headline": "배당락·쿠바 변수 넘고 코스피 1.93% 반등 5238 마감",
+      "headline": "국내 5종목 중 0종목 상승, 5종목 하락 — 현대차가 -0.16%로 낙폭이 가장 작았고 한화에어로스페이스가 -3.22%로 가장 부진했습니다.",
+      "market_headline": "코스피 반도체주 부진에 1.16% 하락, 코스닥은 2.27% 상승",
       "market_card": {
-        "title": "코스피 1.93% 반등 마감...배당락 딛고 5230선 회복, 코스닥도 3%대 급등",
+        "title": "코스피 1.16% 하락한 5177.80 마감...코스닥은 사흘 연속 상승, 올해 코스피 22.87% 상승",
         "bullets": [
-          "개인 순매수에 코스피 하루 만에 반등",
-          "네고 물량에 원·달러 1330원선 하회"
+          "반도체 대형주 약세가 코스피 하락 주도",
+          "원/달러 환율 2.70원 올라 1333.00원 마감"
         ]
       },
       "cards": [
         {
           "stock": "SK하이닉스",
           "ticker": "000660",
-          "title": "SK하이닉스 - 외국인 자금 재유입에 반등",
-          "body": "SK하이닉스는 외국인이 하루 만에 8,156억원을 다시 사들이는 등 자금이 집중 유입되며 +2.03% 오른 <b>1,157,000원</b> 마감. HBM 용량 경쟁에서 삼성과의 구도가 바뀌고 있다는 분석과 피에스케이와의 577억원 규모 장비 공급계약도 투자심리에 긍정적으로 작용한 모습이다.",
+          "title": "SK하이닉스 - ASML에 9.3조 노광장비 발주",
+          "body": "SK하이닉스는 메모리 수요 적기 대응을 위해 ASML과 9.3조원 규모 DUV 노광장비 구매 계약을 체결했다는 소식에도 -2.85% 내린 <b>1,124,000원</b> 마감.",
           "market_note": {
-            "kind": "market",
-            "label": "시장 영향",
-            "text": "코스피 +1.93%와 비슷해요. 시장 흐름을 따라간 것으로 보여요."
+            "kind": "both",
+            "label": "시장+종목",
+            "text": "코스피 -1.16%보다 1.7%p 더 내렸어요. 종목만의 이유도 있어 보여요."
           },
-          "pct": 2.03,
-          "price": 1157000.0,
-          "prev_close": 1134000.0,
+          "pct": -2.85,
+          "price": 1124000.0,
+          "prev_close": 1157000.0,
           "currency": "KRW",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -389,8 +389,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1157000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 약세 출발",
-              "text": "개장 직후부터 하락 압력을 받으며 3%대 중반 낙폭으로 거래를 시작함"
+              "title": "장 초반 낙폭 확대",
+              "text": "개장 직후부터 약세로 출발하며 하락폭이 점차 커지는 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -399,8 +399,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 1157000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "낙폭 소폭 확대",
-              "text": "오전 중 내림세가 이어지며 전 시간대보다 하락률이 조금 더 커진 모습을 보임"
+              "title": "하락폭 소폭 심화",
+              "text": "오전 약세 흐름이 이어지며 하락률이 더 확대돼 이날 저점권에 근접함"
             },
             {
               "time": "1:00PM",
@@ -410,59 +410,59 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-30",
               "title": "오후 들어 낙폭 최대",
-              "text": "점심 무렵까지 매도세가 이어지며 하루 중 가장 큰 폭의 하락률을 기록함"
+              "text": "점심 무렵까지 매도세가 지속되며 하락폭이 하루 중 가장 크게 벌어짐"
             },
             {
               "time": "마감",
-              "price": 1131000.0,
-              "pct": -2.25,
+              "price": 1124000.0,
+              "pct": -2.85,
               "prev_close": 1157000.0,
               "is_close": true,
               "date": "2026-12-30",
-              "title": "낙폭 큰 폭 축소",
-              "text": "오후 들어 수주·호재성 소식이 잇따르며 낙폭을 상당 부분 되돌리는 데 성공함"
+              "title": "장 막판 낙폭 축소",
+              "text": "ASML과의 대규모 노광장비 계약 소식 이후 저가 매수세가 유입되며 하락폭을 상당폭 만회함"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "하루 만에 삼성전자 & SK하이닉스 8,156억 다시 던진 외국인! 빠져나간 자금이 집중 유입된 3개 업종은? (12.29)",
-              "original": "하루 만에 삼성전자 & SK하이닉스 8,156억 다시 던진 외국인! 빠져나간 자금이 집중 유입된 3개 업종은? (12.29)",
-              "source": "네이버 프리미엄콘텐츠",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHJ5MUFlaWVwMnFzeUlyaW9GNjFkS01lb1RjeVgtbk5nLVljQlRyS3dsRXRzT2lMZW8xcUI4T3FMZFpBMjVmRm1RWTR6ZTJkZ3JxRnNELVRaMGJ6Y2syNERscGlVTVpLN09qT0xSNklGZ3ktUmhDcVl6Slc4UmJzNXN4YmpRZlFNOXc?oc=5",
-              "published": "2026-12-29T17:55:00+09:00"
+              "title": "SK하이닉스, ASML과 9.3조원 규모 DUV 노광장비 구매 계약",
+              "original": "SK하이닉스, ASML과 9.3조원 규모 DUV 노광장비 구매 계약",
+              "source": "한국면세뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uUnRfNkI3RTZHQ0dqcF9odDZtUGpwS3hRSXd3R0JUMWQ4bV83R3NvRHpEU3hic0FJdHB5SHNpVkV0NnN0NldYc204M0lFdkxIQVNhdXRXOHgtVnFyMW4zU0F1ZzFwbGllUlE?oc=5",
+              "published": "2026-12-30T17:55:01+09:00"
             },
             {
-              "title": "HBM 경쟁 판도 바뀐다…삼성·SK하이닉스, 속도 넘어 '용량 전쟁'",
-              "original": "HBM 경쟁 판도 바뀐다…삼성·SK하이닉스, 속도 넘어 '용량 전쟁'",
-              "source": "Queen 이코노미퀸",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2N0phaDNqekZ2bm9MMUpackJkekdnVlBBR3h1bklIcng2bTJ5b3EybGx2OS1NX3JZUld4R2pzX3pVRVFPS0JUbkJSX1BCOHQyTVdkYlpVbXdpRU9RakdMdno5eFh6Z0RQ?oc=5",
-              "published": "2026-12-29T17:52:49+09:00"
+              "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+              "original": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+              "source": "이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPMTYyYjhfdm1oYkQxcUNmeG11dXo0Y3ZySzE5VnJVTFZPbFViT19xdDBRMGducEdiRkxrTktQanZBT05BYmJNako5Ni16NDVfbHZ6MA?oc=5",
+              "published": "2026-12-30T17:52:00+09:00"
             },
             {
-              "title": "피에스케이, SK하이닉스와 577억2030만원 규모 반도체 제조장비 공급계약",
-              "original": "피에스케이, SK하이닉스와 577억2030만원 규모 반도체 제조장비 공급계약",
-              "source": "디지털투데이",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UUNmQWJwc0o3YzAtVGM4aGN3dzZuX0F5blJvSm1ZeVFzYi1Db3ZpVXB5RnM5WlJWM2w0NW1aTG93RnR4SS1TcWZpVDlOVGVLbDk3bXdVTEdzWGFQVnNkbE5wSHYxa1J2N2RLbU80RVBNNGhmU09JUkNiTQ?oc=5",
-              "published": "2026-12-29T17:44:05+09:00"
+              "title": "“메모리 수요 적기 대응”…SK하닉, 노광장비에 9.3조 투자",
+              "original": "“메모리 수요 적기 대응”…SK하닉, 노광장비에 9.3조 투자",
+              "source": "아시아투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hWnVxREQycHVhNEdDbF9qZTg1RHhFejgxWk83YmpUM2RDaHJEdUFEVXN0U2JPYlVDem1PR1NTcUZodldjQmxwMV85UTZsbUs4LWZZaFEyQUlMR3ZlWHRhRWhKbmp6UUJ6Q3lVbkNB?oc=5",
+              "published": "2026-12-30T17:51:04+09:00"
             }
           ]
         },
         {
           "stock": "삼성전자",
           "ticker": "005930",
-          "title": "삼성전자 - 업무용 AI 에이전트 도입",
-          "body": "삼성전자는 첫 업무용 AI 에이전트 '스피카' 도입 소식 속에 +1.34% 오른 <b>181,100원</b> 마감. 하이엔드 OLED 모니터로 승부수를 던지는 한편 CES 2027에서는 AI·로봇·헬스 스타트업을 모은 C랩 전시관을 연다는 계획도 알려지며 기대감이 이어지는 모습이다.",
+          "title": "삼성전자 - 역대급 실적에도 2%대 하락",
+          "body": "삼성전자는 26년 만에 최악의 분기 성적표라는 평가 속에 -2.76% 내린 <b>176,100원</b> 마감. SK하이닉스와 함께 올해 마지막 거래일에도 2%대 내리며 연고점 대비 51~62% 밀렸다는 분석이 나오며 투자심리가 위축된 모습이다.",
           "market_note": {
-            "kind": "market",
-            "label": "시장 영향",
-            "text": "코스피 +1.93%와 비슷해요. 시장 흐름을 따라간 것으로 보여요."
+            "kind": "both",
+            "label": "시장+종목",
+            "text": "코스피 -1.16%보다 1.6%p 더 내렸어요. 종목만의 이유도 있어 보여요."
           },
-          "pct": 1.34,
-          "price": 181100.0,
-          "prev_close": 178700.0,
+          "pct": -2.76,
+          "price": 176100.0,
+          "prev_close": 181100.0,
           "currency": "KRW",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -471,8 +471,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 181100.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 약세 지속",
-              "text": "개장 직후 2%대 중반 하락으로 출발하며 약세 흐름을 이어감"
+              "title": "장 초반 약세 출발",
+              "text": "개장과 동시에 하락세로 시작하며 2%대 중반 낙폭을 기록함"
             },
             {
               "time": "10:30AM",
@@ -481,8 +481,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 181100.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "오전 내내 하락 폭 확대",
-              "text": "오전장 중반까지 매도세가 꾸준히 이어지며 낙폭이 점차 커지는 모습을 보임"
+              "title": "오전 내내 하락폭 확대",
+              "text": "오전 중 매도 압력이 이어지며 하락률이 점차 커지는 모습을 보임"
             },
             {
               "time": "1:00PM",
@@ -492,59 +492,59 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-30",
               "title": "오후 들어 저점 근접",
-              "text": "점심 시간대까지 약세가 이어지며 하루 중 가장 낮은 수준까지 밀리는 흐름을 나타냄"
+              "text": "점심 시간대까지 약세가 지속되며 이날 중 가장 낮은 수준까지 밀림"
             },
             {
               "time": "마감",
-              "price": 176900.0,
-              "pct": -2.32,
+              "price": 176100.0,
+              "pct": -2.76,
               "prev_close": 181100.0,
               "is_close": true,
               "date": "2026-12-30",
-              "title": "낙폭 일부 회복",
-              "text": "오후 들어 CES 관련 소식 등이 전해지며 낙폭을 다소 줄이는 모습을 보임"
+              "title": "막판 낙폭 일부 회복",
+              "text": "26년 만의 부진한 실적 성적표 보도가 나온 가운데서도 장 막판 낙폭을 다소 줄이며 마무리"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "“일하는 방식 바꾼다”… 삼성전자, 첫 업무용 AI 에이전트 ‘스피카’ 도입",
-              "original": "“일하는 방식 바꾼다”… 삼성전자, 첫 업무용 AI 에이전트 ‘스피카’ 도입",
-              "source": "천지일보",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13WV9MZzk0blhwSjRRNzR6S2hGbGpKOEptMWZldmVXbnJybW1HSTk0clJ5VzhxdTZyYVZpMXZOZ0p2ZHdxU3J4RlFVQnlDckxYNm5hSl84ZnVZZ01acFRrLVZCaTdDUE1hQVE?oc=5",
-              "published": "2026-12-29T17:40:00+09:00"
+              "title": "삼성전자, CES 2027 앞두고 2027년형 오디세이 게이밍 모니터 6종 공개",
+              "original": "삼성전자, CES 2027 앞두고 2027년형 오디세이 게이밍 모니터 6종 공개",
+              "source": "서울신문",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcFIxSXN5bXE5TGRGS3pwSWNXdktDQTZwXzFsdWprZDBmbHl3UlNyQXV2YzVwSF9aMkE2V2hsTmNOSVRIMXdiVWtfQ3FYQXNNTjBrbXBkU3lxYVhsS2JLakozSjBXMmwxdTJJbFkwMnMxOWxpSm1WeDVqQQ?oc=5",
+              "published": "2026-12-30T17:43:55+09:00"
             },
             {
-              "title": "대만에 밀린 삼성·LG…하이엔드 OLED 모니터로 '승부수'",
-              "original": "대만에 밀린 삼성·LG…하이엔드 OLED 모니터로 '승부수'",
-              "source": "MTN 머니투데이방송",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTUW5Za2pPdXZIcnhMY0JVX2UyNTlYQnQzYk9IVFNadDlxMTJoUWJzM0wwRXFkWGhaNm9oWHZzZkMxcG9obTVhWHdwVHJXWWJlSGZ0ZzgxZU1CdVBfWTRR?oc=5",
-              "published": "2026-12-29T17:39:53+09:00"
+              "title": "“역대급 실적이면 뭐하나”…삼성전자, 26년 만에 최악의 ‘분기 성적표’ [머니+]",
+              "original": "“역대급 실적이면 뭐하나”…삼성전자, 26년 만에 최악의 ‘분기 성적표’ [머니+]",
+              "source": "에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04Z2o0Q1U5OENmdTRzWG9ueEVXb3ZYQnBMaVo2VHdPN0p6Z3NLSUpNTkhyRWJlTlZENzlfTklPcVFEZEZBaDM1MW5zRjNWMmxSaHlPRXB5SWtRN0pPanE0RlBxNA?oc=5",
+              "published": "2026-12-30T17:33:36+09:00"
             },
             {
-              "title": "[미리 보는 CES 2027] 삼성전자, CES 2027에 ‘C랩 전시관’ 연다…AI·로봇·헬스 스타트업 15곳 글로벌 출격",
-              "original": "[미리 보는 CES 2027] 삼성전자, CES 2027에 ‘C랩 전시관’ 연다…AI·로봇·헬스 스타트업 15곳 글로벌 출격",
-              "source": "코리아포스트 한글판",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZXzc4VnlVcTJnWUx1RExQVGo1eUhkbl9IcTdsN2N6djBXYmNBazlPTXFFV0RxOEk5VFhzS0tMeGNFREN0TW84WVRLamFPX2dNV2h0OTlCa2pGeXpxS29FLXM0Z1NhcFNycWxqWnp3?oc=5",
-              "published": "2026-12-29T17:39:39+09:00"
+              "title": "삼성전자·SK하이닉스, 올해 마지막 거래일 2%대 하락…연고점서 51~62% 밀려",
+              "original": "삼성전자·SK하이닉스, 올해 마지막 거래일 2%대 하락…연고점서 51~62% 밀려",
+              "source": "파이낸스투데이",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tODlTYXBvLUlOMGczb1BqLWZuNWNPeEpLVVVodjl1Z210c21JU2c3MVVsUy00djF6MDg5cmhYZ2JwYjFkZW9uX1lwVjg4ZjdzeFVIQnplSDk1M01xd05FdHVaemRyVFd1TjY3dQ?oc=5",
+              "published": "2026-12-30T17:22:48+09:00"
             }
           ]
         },
         {
           "stock": "한화에어로스페이스",
           "ticker": "012450",
-          "title": "한화에어로스페이스 - 우주발사체·방산기금 겨냥",
-          "body": "한화에어로스페이스는 페리지와 메탄엔진 확보를 위한 MOU를 체결하며 독자 우주발사체 개발에 속도를 내는 가운데 +5.71% 오른 <b>777,000원</b> 마감. EU와는 1,500억 유로 규모 방산기금을 겨냥해 생산시설 이전을 논의 중인 것으로 전해지며 사업 확장 기대감이 겹친 모습이다.",
+          "title": "한화에어로스페이스 - 천검 출하에도 3%대 하락",
+          "body": "한화에어로스페이스는 국산 공대지 유도미사일 '천검' 출하 소식에도 -3.22% 내린 <b>752,000원</b> 마감.",
           "market_note": {
             "kind": "both",
             "label": "시장+종목",
-            "text": "코스피 +1.93%보다 3.8%p 더 올랐어요. 종목만의 이유도 있어 보여요."
+            "text": "코스피 -1.16%보다 2.1%p 더 내렸어요. 종목만의 이유도 있어 보여요."
           },
-          "pct": 5.71,
-          "price": 777000.0,
-          "prev_close": 735000.0,
+          "pct": -3.22,
+          "price": 752000.0,
+          "prev_close": 777000.0,
           "currency": "KRW",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -553,8 +553,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 777000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 소폭 조정",
-              "text": "개장 직후 전 거래일 대비 소폭 하락하며 비교적 완만한 약세로 출발함"
+              "title": "장 초반 소폭 약세",
+              "text": "개장 초반에는 낙폭이 크지 않은 수준에서 완만한 약세로 출발함"
             },
             {
               "time": "10:30AM",
@@ -563,8 +563,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 777000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "낙폭 급격히 확대",
-              "text": "오전 중 하락세가 급격히 커지며 낙폭이 세 배 가까이 벌어지는 모습을 보임"
+              "title": "오전 중 낙폭 급확대",
+              "text": "오전 들어 매도세가 강해지며 하락률이 단숨에 크게 벌어짐"
             },
             {
               "time": "1:00PM",
@@ -573,60 +573,60 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 777000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "오후 들어 저점 기록",
-              "text": "점심 시간대까지 약세가 이어지며 하루 중 가장 큰 폭의 하락을 나타냄"
+              "title": "오후 들어 저점 유지",
+              "text": "점심 무렵까지 약세 흐름이 이어지며 이날 가장 낮은 수준 근처에 머무름"
             },
             {
               "time": "마감",
-              "price": 754000.0,
-              "pct": -2.96,
+              "price": 752000.0,
+              "pct": -3.22,
               "prev_close": 777000.0,
               "is_close": true,
               "date": "2026-12-30",
-              "title": "낙폭 다소 축소",
-              "text": "방산 수주 관련 소식이 전해진 가운데 오후 들어 낙폭을 일부 되돌리는 흐름을 보임"
+              "title": "막판 낙폭 소폭 축소",
+              "text": "천검 미사일 출하 소식 이후 저가 매수세가 붙으며 낙폭을 일부 줄여 마감함"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "한화에어로스페이스, HLV 상단 메탄엔진 확보 위한 페리지와 MOU 체결",
-              "original": "한화에어로스페이스, HLV 상단 메탄엔진 확보 위한 페리지와 MOU 체결",
-              "source": "이슈투데이",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0waGpESEZLR2FUaGFmSTJFVjFEa3R3YW5Hb0dhSEFSbjRFeHl6Y2c3RDM1YlVoRV9aSmRLbmUtaVV5SzRvdFFicEpDenV3bEwwV2Nqa09yRFVFeDh2enV2b1dTQlFYQQ?oc=5",
-              "published": "2026-12-29T17:55:29+09:00"
+              "title": "[AI전장혁신]한화시스템, 233억 국방 AI 개발…자율전투체계 기술 선점 나선다",
+              "original": "[AI전장혁신]한화시스템, 233억 국방 AI 개발…자율전투체계 기술 선점 나선다",
+              "source": "전국뉴스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BMG93b050amoxMzVGRDRhOGZ6c0lsNnVGSVdzbzVPek5rWjNOQTBBN0RGM3Q3TlFwcW5EQ2szTjlxX19pLTM3dE5aZEtRNERxbGtKUGI5T09DNDV5Q29ZeHk2M01qM1BoUldiYk5mN2U?oc=5",
+              "published": "2026-12-30T17:16:03+09:00"
             },
             {
-              "title": "'페리지 메탄엔진' 품은 한화, 독자 우주발사체 개발 '가속'",
-              "original": "'페리지 메탄엔진' 품은 한화, 독자 우주발사체 개발 '가속'",
-              "source": "프라임경제",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41RURJNzBrRHJrUmR1bmh4TzBkMFBTWlJuYW0ta3NxTXJtYXhETEc5T1Jyckc5ZFZERHBmOFJYdzdma1hsNElXbWpUZkJzN1U2ai03ekQxLU1ZSTBsbGdqQnF3R1UxVVpZX25oNkYzQ0ktZw?oc=5",
-              "published": "2026-12-29T17:34:20+09:00"
+              "title": "한화에어로스페이스, 3.60% 내린 74만 9천 원에 마감",
+              "original": "한화에어로스페이스, 3.60% 내린 74만 9천 원에 마감",
+              "source": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rQmZYb2ItZFMtaHVtTE9lby1yZGFVdFhDMllHeDZMbV9rZzhRcVhTdVQ4eGVZRG9pTWhiWTJDR0IxbnVCTENtaWVZUQ?oc=5",
+              "published": "2026-12-30T17:08:34+09:00"
             },
             {
-              "title": "한화, EU와 방산 생산시설 이전 논의…1500억 유로 방산기금 겨냥",
-              "original": "한화, EU와 방산 생산시설 이전 논의…1500억 유로 방산기금 겨냥",
-              "source": "메디컬투데이",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ejFHWWZXcU45eVVDc3J0RXVTclA4aGpmVlIzOWNuRklrMjRraVI0MHBRWWNTS0h2Vzc3NGZ6aVk3WlhnZ2hTY1FzSjJLb0dweUtQRzQ4aW1hcXpNU3lMSkRDLTdTRDZpLXZzQQ?oc=5",
-              "published": "2026-12-29T17:23:56+09:00"
+              "title": "한화에어로, 국산 공대지 유도미사일 '천검' 출하",
+              "original": "한화에어로, 국산 공대지 유도미사일 '천검' 출하",
+              "source": "한국일보",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1hPM1hSUlNUcnRwRjVVQWFJNjhxVVJFZnJMVjUzTmFmcFJxSHFOd3loMURvOHpWYzNXVDhnajBjNUxzcE1VdnpJTFhQbmVSYnBFRXM5OWlXRUEtV09nb2F0M1BRYXVSay1seWFBTkNtaE9kbFdvLVJ5V2dEV2RaRHkxem5pUlF5MWdITDJ6dUvSAXNBVV95cUxQak8yaXB1WGRGVm1pdGh1TU1lZ3NMa0dKNGY2WndEbDlaV1NnUUk3Qi1VWmZ0NC1JLUZxSzc4T3hCMHJOSGhtOXNLeXotZGhoNjB2dkcxRm8zWkw0Sy14QWhia2N1RkFMNnRCRDZ6U3NmM3pr?oc=5",
+              "published": "2026-12-30T17:00:00+09:00"
             }
           ]
         },
         {
           "stock": "LG전자",
           "ticker": "066570",
-          "title": "LG전자 - 재료 없이 보합권 마감",
-          "body": "LG전자는 뚜렷한 재료 없이 +0.12% 오른 <b>170,200원</b> 마감. 다만 대만 업체에 밀리는 OLED 모니터 시장에서 하이엔드 제품으로 승부수를 던진다는 소식이 전해졌다.",
+          "title": "LG전자 - 재료 없이 소폭 하락",
+          "body": "-1.18% 내린 <b>168,200원</b> 마감. 주가를 움직인 뚜렷한 재료는 확인되지 않았습니다.",
           "market_note": {
-            "kind": "stock",
-            "label": "종목 영향",
-            "text": "코스피 +1.93%보다 1.8%p 낮아요. 종목만의 이유가 커 보여요."
+            "kind": "market",
+            "label": "시장 영향",
+            "text": "코스피 -1.16%와 비슷해요. 시장 흐름을 따라간 것으로 보여요."
           },
-          "pct": 0.12,
-          "price": 170200.0,
-          "prev_close": 170000.0,
+          "pct": -1.18,
+          "price": 168200.0,
+          "prev_close": 170200.0,
           "currency": "KRW",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -636,7 +636,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-30",
               "title": "장 초반 보합권 출발",
-              "text": "개장 직후 전 거래일과 큰 차이 없는 수준에서 약보합으로 거래를 시작함"
+              "text": "개장 초반에는 낙폭이 미미한 수준에서 약보합으로 거래가 시작됨"
             },
             {
               "time": "10:30AM",
@@ -645,8 +645,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 170200.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "오전 들어 낙폭 확대",
-              "text": "오전 중 하락세가 이어지며 보합권에서 벗어나 낙폭이 점차 커지는 모습을 보임"
+              "title": "오전 들어 하락폭 확대",
+              "text": "오전 중 매도세가 유입되며 하락률이 점차 커지는 흐름을 보임"
             },
             {
               "time": "1:00PM",
@@ -655,60 +655,38 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 170200.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "약세 흐름 지속",
-              "text": "점심 무렵까지 하락세가 이어지며 전 시간대와 비슷한 수준의 낙폭을 유지함"
+              "title": "오후 들어 낙폭 최대",
+              "text": "점심 시간대까지 약세가 이어지며 이날 가장 큰 하락폭을 기록함"
             },
             {
               "time": "마감",
-              "price": 168000.0,
-              "pct": -1.29,
+              "price": 168200.0,
+              "pct": -1.18,
               "prev_close": 170200.0,
               "is_close": true,
               "date": "2026-12-30",
-              "title": "낙폭 소폭 더 커지며 유지",
-              "text": "AI PC·TV 관련 소식에도 반등 없이 하루 중 가장 큰 낙폭을 이어가는 중"
+              "title": "장 후반 소폭 반등",
+              "text": "장 막판 하락폭을 아주 조금 줄이며 약세 흐름을 이어가는 중"
             }
           ],
           "slot_total": 4,
-          "news": [
-            {
-              "title": "IBK기업은행, LG전자 구독 카드 선봬…월 최대 4만 원 할인",
-              "original": "IBK기업은행, LG전자 구독 카드 선봬…월 최대 4만 원 할인",
-              "source": "뉴스락",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BcjdNdDhXdUlfYmREREtlcHQyWHdsRVlOT01Wdnh0ZzlVWHdST1ZHSUtNTmhuWU5IdTVfTmF5Y2JqTXN6REl2V2kxQU14SDNRd2JteXlmaUxBemZiTUhXaUUwTUcyV05yTlRDSg?oc=5",
-              "published": "2026-12-29T17:47:18+09:00"
-            },
-            {
-              "title": "대만에 밀린 삼성·LG…하이엔드 OLED 모니터로 '승부수'",
-              "original": "대만에 밀린 삼성·LG…하이엔드 OLED 모니터로 '승부수'",
-              "source": "MTN 머니투데이방송",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTUW5Za2pPdXZIcnhMY0JVX2UyNTlYQnQzYk9IVFNadDlxMTJoUWJzM0wwRXFkWGhaNm9oWHZzZkMxcG9obTVhWHdwVHJXWWJlSGZ0ZzgxZU1CdVBfWTRR?oc=5",
-              "published": "2026-12-29T17:39:53+09:00"
-            },
-            {
-              "title": "기업은행, LG전자 Privilege IBK 카드 출시",
-              "original": "기업은행, LG전자 Privilege IBK 카드 출시",
-              "source": "CNB뉴스",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nVWhhWFRGVjNaUXRFNk94Z0ptYUl1THQzLVA1MVF5TGtoaWRuVDgxcVVkM29KLXhFUjY5bEwzMG9WNzFldHpyWHJWYTRZSHRZdTMyTHdPckQ2UmRvOWhHbjB1UlNuWDlVdW1r?oc=5",
-              "published": "2026-12-29T17:30:06+09:00"
-            }
-          ]
+          "news": []
         },
         {
           "stock": "현대차",
           "ticker": "005380",
-          "title": "현대차 - CES 로보틱스·AI 총력전",
-          "body": "현대차는 경영진이 CES에 총집결해 로보틱스·AI 주도권 확보에 나선다는 소식 속에 +2.25% 오른 <b>318,000원</b> 마감. 세 번째 미국 공장에서는 아이오닉5 보닛 서명식이 열리는 등 글로벌 생산 확대 행보도 이어지는 모습이다.",
+          "title": "현대차 - 피지컬 AI·中 공략에도 보합권",
+          "body": "현대차는 피지컬 AI를 화두로 로봇·인프라 경쟁에 나선 가운데 -0.16% 내린 <b>317,500원</b> 마감. 싱가포르 혁신센터 CEO를 교체하며 AI 거물 왕웨이를 영입하고 중국에서는 보조금 수혜와 CATL과의 배터리 협업으로 재도약을 모색하는 모습이다.",
           "market_note": {
-            "kind": "market",
-            "label": "시장 영향",
-            "text": "코스피 +1.93%와 비슷해요. 시장 흐름을 따라간 것으로 보여요."
+            "kind": "stock",
+            "label": "종목 영향",
+            "text": "코스피 -1.16%보다 1.0%p 높아요. 종목만의 이유가 커 보여요."
           },
-          "pct": 2.25,
-          "price": 318000.0,
-          "prev_close": 311000.0,
+          "pct": -0.16,
+          "price": 317500.0,
+          "prev_close": 318000.0,
           "currency": "KRW",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "slots": [
             {
               "time": "9:10AM",
@@ -717,8 +695,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 318000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 상승 출발",
-              "text": "개장 직후 전 거래일 대비 오름세로 출발하며 강세로 하루를 시작함"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 플러스권에서 출발하며 완만한 상승 흐름을 보임"
             },
             {
               "time": "10:30AM",
@@ -727,8 +705,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 318000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "상승분 반납하며 약세 전환",
-              "text": "오전 중 상승 폭을 모두 반납하고 소폭 하락으로 돌아서는 흐름을 보임"
+              "title": "오전 들어 상승분 반납",
+              "text": "오전 중 매수세가 약화되며 상승폭을 반납하고 약보합으로 전환됨"
             },
             {
               "time": "1:00PM",
@@ -737,8 +715,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 318000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "낙폭 소폭 확대",
-              "text": "점심 무렵까지 약세가 이어지며 하루 중 가장 낮은 수준에 근접하는 모습을 보임"
+              "title": "오후 들어 낙폭 소폭 확대",
+              "text": "점심 무렵까지 약세가 이어지며 하락률이 소폭 더 커지는 모습을 보임"
             },
             {
               "time": "마감",
@@ -747,39 +725,38 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 318000.0,
               "is_close": true,
               "date": "2026-12-30",
-              "title": "낙폭 일부 되돌리며 유지",
-              "text": "신차·판매 목표 관련 소식이 전해진 가운데 오후 들어 낙폭을 소폭 줄이는 흐름을 이어가는 중"
+              "title": "막판 낙폭 일부 축소",
+              "text": "피지컬 AI 승부 보도와 중국 사업 확대 소식 속에 장 막판 낙폭을 다소 줄이며 마무리"
             }
           ],
           "slot_total": 4,
           "news": [
             {
-              "title": "북구, 현대차와 지속 협력 관계 구축",
-              "original": "북구, 현대차와 지속 협력 관계 구축",
-              "source": "한국시사경제",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ENGx2WmtrSEJYcXZ6ZDZRRXZkM09QYTlKbFhWZjZyTEZiemR5bk80Yl83UTA1WU0xNjRWaXBMUVRsNFFpZGFwLWZXbGk4UUFCUEtmODNGd0FVZEJ6V2hJV1kyTVR1RDhSaEE?oc=5",
-              "published": "2026-12-29T17:50:55+09:00"
+              "title": "[초점] 2027년 화두는 ‘피지컬 AI’…삼성·SK·현대차·LG, 로봇·인프라 승부",
+              "original": "[초점] 2027년 화두는 ‘피지컬 AI’…삼성·SK·현대차·LG, 로봇·인프라 승부",
+              "source": "뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4MmdzS1FCOGh6Si1QWHphd01ST0pURWhTa3AwOVVuWHMwWkhpUHBXeGNDQTAwOHJBMmg1QjZkdlNBcjhmankxeXZzVzB4UXkzbUxoZFBzQVlWYkEyZW5OYzRjWnZCc3l4bkp5dA?oc=5",
+              "published": "2026-12-30T17:52:27+09:00"
             },
             {
-              "title": "현대차그룹 경영진 CES 총집결...로보틱스·AI 주도권 확보 총력",
-              "original": "현대차그룹 경영진 CES 총집결...로보틱스·AI 주도권 확보 총력",
+              "title": "현대차, 싱가포르 혁신센터 CEO 교체…'AI 거물' 왕웨이도 영입",
+              "original": "현대차, 싱가포르 혁신센터 CEO 교체…'AI 거물' 왕웨이도 영입",
+              "source": "한국신용신문",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TajZzZ0tYdFBoaUlJdXJKdXdKVS0yN1VsVDhOMzZqOEJnemQ1ZkZFTHAyYWF3QjhyQ1U1MEdLZ3lURk9YMVFBZjdSaW5uZjVsU1UwY3NMNHZobUVYRUhZQUt5TlMtM0FrQTQ4?oc=5",
+              "published": "2026-12-30T17:47:00+09:00"
+            },
+            {
+              "title": "보조금 수혜·CATL과 배터리 협업… 中서 다시 뛰는 현대차",
+              "original": "보조금 수혜·CATL과 배터리 협업… 中서 다시 뛰는 현대차",
               "source": "아시아투데이",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tTDRHX09YOTdLQ0xPTjJhOXVqWjRnTFF6WGdDZEcteEZoZURIbXBHcE1seXBKaEpCWDVYeXFnY3FrZlpOM1FBNnNjdDFHWTd1RWZZRnlyUnRycTI0bjJWYXN6WG10cWFld3p5MXFR?oc=5",
-              "published": "2026-12-29T17:48:04+09:00"
-            },
-            {
-              "title": "[세 번째 엔진, 정의선] 세 번째 美 공장의 아이오닉5 보닛 서명",
-              "original": "[세 번째 엔진, 정의선] 세 번째 美 공장의 아이오닉5 보닛 서명",
-              "source": "글로벌E",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kMDhzNGlXd3JPN2xaekc5VFQyMzFzQlVjRWhlbkVSODVCbVEzVmNkT1FuWGExRzVVQ05nQWpPRTJhTS1HRTNhZkJWRkdQcHhIYUZUbUMxamJ3MVpIV3FuQzdmUi1pY2p3MThN0gFvQVVfeXFMT3dqX3NyZmI0LU04U2F6Y2JxMHZlVWJRWjVHeE5PVjZWVWlyV3BWd0FKOXhYc19JU3lEOUtlOE9KVzI2WkRfNzVfMFY5TmE4bDBWcTJkcDZ5WXpvYTV2NmRvbnl3YkdLSG9aQkpPd1c4?oc=5",
-              "published": "2026-12-29T17:43:04+09:00"
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNWnZYbDNpeVp5STFoMTRXYjJlQ2VOWTRpZGYwY291UWtKdHNGckdaTUxxdEVjUTh3MWQ1c2FLbGtYOUxicENSaVM4U08zNDBGTUhIaC1YSFhYN19Lc3lOUHpfNVNhMlhQNGp0Smxn?oc=5",
+              "published": "2026-12-30T17:45:06+09:00"
             }
           ]
         }
       ],
-      "markdown": "briefings/2026-12-29-kr.md",
-      "refreshed_at": "2026-12-29 18:01:17 KST",
-      "slots_refreshed_at": "2026-12-30 15:41:00 KST"
+      "markdown": "briefings/2026-12-30-kr.md",
+      "refreshed_at": "2026-12-30 18:01:14 KST"
     }
   }
 };
