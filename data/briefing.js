@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-30 10:40:47 KST",
+  "generated_at": "2026-12-30 12:27:10 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -390,17 +390,17 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-30",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후부터 내림세로 시작해 낙폭이 꾸준히 이어지는 흐름을 보임"
+              "text": "개장 직후부터 하락세로 시작해 낙폭이 꽤 큰 채로 거래되고 있음"
             },
             {
-              "time": "10:20AM",
-              "price": 1113000.0,
-              "pct": -3.8,
+              "time": "10:30AM",
+              "price": 1115000.0,
+              "pct": -3.63,
               "prev_close": 1157000.0,
               "is_close": false,
               "date": "2026-12-30",
               "title": "낙폭 소폭 확대",
-              "text": "동부건설의 용인 공사 수주 소식이 전해졌으나 매수세로 이어지지 못하며 하락폭이 오히려 커짐"
+              "text": "특별한 소식 없이 오전 내내 약세가 이어지며 저점 부근에서 등락을 이어가는 중"
             }
           ],
           "slot_total": 4,
@@ -452,17 +452,17 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-30",
               "title": "장 초반 약세 지속",
-              "text": "개장 이후 코스피 대비 큰 폭의 하락세로 출발해 약세 흐름을 이어가는 모습"
+              "text": "개장 직후 하락 출발한 뒤 낙폭이 점차 커지며 오전 내내 약세 흐름을 이어감"
             },
             {
-              "time": "10:20AM",
-              "price": 175700.0,
-              "pct": -2.98,
+              "time": "10:30AM",
+              "price": 175800.0,
+              "pct": -2.93,
               "prev_close": 181100.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "낙폭 더 벌어짐",
-              "text": "CES 신제품 공개 소식에도 주가 반등으로 이어지지 못하며 오전 중 낙폭이 더 커짐"
+              "title": "로봇·브랜드 소식에도 하락",
+              "text": "CES 로봇 협업과 브랜드평판 1위 소식이 전해졌으나 주가는 반등하지 못하고 낙폭을 키우는 중"
             }
           ],
           "slot_total": 4,
@@ -513,18 +513,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 777000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "",
-              "text": ""
+              "title": "장 초반 약보합 출발",
+              "text": "개장 초 소폭 약세로 출발한 뒤 낙폭이 점차 커지며 하락 폭을 키우는 중"
             },
             {
-              "time": "10:20AM",
+              "time": "10:30AM",
               "price": 749000.0,
               "pct": -3.6,
               "prev_close": 777000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "",
-              "text": ""
+              "title": "방산 소식에도 낙폭 확대",
+              "text": "천검 출하와 미국 우주전략 소식이 나왔음에도 매수세가 붙지 못하며 오전 중 가장 큰 하락폭을 기록 중"
             }
           ],
           "slot_total": 4,
@@ -575,18 +575,18 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 170200.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 보합권",
-              "text": "개장 이후 등락폭이 크지 않은 보합권 흐름을 이어가며 안정적인 움직임을 보임"
+              "title": "강보합권 출발",
+              "text": "개장 초 약보합 수준에서 시작해 큰 변동 없이 안정적인 흐름을 이어가는 중"
             },
             {
-              "time": "10:20AM",
-              "price": 168900.0,
-              "pct": -0.76,
+              "time": "10:30AM",
+              "price": 168400.0,
+              "pct": -1.06,
               "prev_close": 170200.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "오전 중 낙폭 확대",
-              "text": "CES 신제품과 전시 소식이 잇따랐지만 주가 영향은 제한적이며 하락폭이 소폭 커짐"
+              "title": "AI 전시 소식에도 약세 전환",
+              "text": "AI 가전 전시회 관련 소식이 잇따랐지만 주가는 반응하지 못하고 오전 내내 완만한 하락세를 유지 중"
             }
           ],
           "slot_total": 4,
@@ -638,17 +638,17 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": false,
               "date": "2026-12-30",
               "title": "장 초반 강세 출발",
-              "text": "개장 직후 상승세로 출발하며 하루 중 비교적 높은 위치에서 거래를 이어감"
+              "text": "개장 직후 소폭 상승하며 출발했으나 오전 중반 들어 상승분을 반납하는 흐름"
             },
             {
-              "time": "10:20AM",
-              "price": 317000.0,
-              "pct": -0.31,
+              "time": "10:30AM",
+              "price": 317500.0,
+              "pct": -0.16,
               "prev_close": 318000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "상승분 반납하며 약세 전환",
-              "text": "엔진 결함 관련 미국 합의 소식이 전해진 뒤 오전 상승분을 반납하며 약세로 돌아섬"
+              "title": "엔진결함 합의 소식에 하락 전환",
+              "text": "미국 당국과 엔진결함 관련 거액 합의 소식이 전해진 뒤 상승분을 모두 반납하고 약보합으로 돌아섬"
             }
           ],
           "slot_total": 4,
@@ -679,7 +679,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-29-kr.md",
       "refreshed_at": "2026-12-29 18:01:17 KST",
-      "slots_refreshed_at": "2026-12-30 10:40:47 KST"
+      "slots_refreshed_at": "2026-12-30 12:27:10 KST"
     }
   }
 };
