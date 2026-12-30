@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2026-12-30 09:20:47 KST",
+  "generated_at": "2026-12-30 10:40:47 KST",
   "refreshed": [],
   "slots_refreshed": [
     "kr"
@@ -383,14 +383,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-29",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 1121000.0,
-              "pct": -3.11,
+              "time": "9:10AM",
+              "price": 1116000.0,
+              "pct": -3.54,
               "prev_close": 1157000.0,
               "is_close": false,
               "date": "2026-12-30",
               "title": "장 초반 약세 출발",
-              "text": "개장 직후부터 매도세가 유입되며 하락 출발했고 코스피 전반의 약세 분위기 속에 낙폭이 쉽게 좁혀지지 않는 모습"
+              "text": "개장 직후부터 내림세로 시작해 낙폭이 꾸준히 이어지는 흐름을 보임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 1113000.0,
+              "pct": -3.8,
+              "prev_close": 1157000.0,
+              "is_close": false,
+              "date": "2026-12-30",
+              "title": "낙폭 소폭 확대",
+              "text": "동부건설의 용인 공사 수주 소식이 전해졌으나 매수세로 이어지지 못하며 하락폭이 오히려 커짐"
             }
           ],
           "slot_total": 4,
@@ -435,14 +445,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-29",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 177000.0,
-              "pct": -2.26,
+              "time": "9:10AM",
+              "price": 176500.0,
+              "pct": -2.54,
               "prev_close": 181100.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 동반 약세",
-              "text": "CES에서 신제품 모니터를 공개한 호재에도 불구하고 코스피 전체 약세 흐름에 눌려 개장 초부터 하락세로 출발"
+              "title": "장 초반 약세 지속",
+              "text": "개장 이후 코스피 대비 큰 폭의 하락세로 출발해 약세 흐름을 이어가는 모습"
+            },
+            {
+              "time": "10:20AM",
+              "price": 175700.0,
+              "pct": -2.98,
+              "prev_close": 181100.0,
+              "is_close": false,
+              "date": "2026-12-30",
+              "title": "낙폭 더 벌어짐",
+              "text": "CES 신제품 공개 소식에도 주가 반등으로 이어지지 못하며 오전 중 낙폭이 더 커짐"
             }
           ],
           "slot_total": 4,
@@ -487,14 +507,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-29",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 778000.0,
-              "pct": 0.13,
+              "time": "9:10AM",
+              "price": 770000.0,
+              "pct": -0.9,
               "prev_close": 777000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "보합권 혼조 출발",
-              "text": "대전차 유도미사일 천검 첫 출하 소식이 전해졌지만 주가에는 큰 영향을 주지 못하며 보합권에서 등락하는 흐름"
+              "title": "",
+              "text": ""
+            },
+            {
+              "time": "10:20AM",
+              "price": 749000.0,
+              "pct": -3.6,
+              "prev_close": 777000.0,
+              "is_close": false,
+              "date": "2026-12-30",
+              "title": "",
+              "text": ""
             }
           ],
           "slot_total": 4,
@@ -539,14 +569,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-29",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 168700.0,
-              "pct": -0.88,
+              "time": "9:10AM",
+              "price": 169700.0,
+              "pct": -0.29,
               "prev_close": 170200.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 소폭 약세",
-              "text": "구독료 할인 카드 출시와 가전 재구매 의향 호조 등 소식이 이어졌지만 개장 초반 약보합권에서 거래되는 중"
+              "title": "장 초반 보합권",
+              "text": "개장 이후 등락폭이 크지 않은 보합권 흐름을 이어가며 안정적인 움직임을 보임"
+            },
+            {
+              "time": "10:20AM",
+              "price": 168900.0,
+              "pct": -0.76,
+              "prev_close": 170200.0,
+              "is_close": false,
+              "date": "2026-12-30",
+              "title": "오전 중 낙폭 확대",
+              "text": "CES 신제품과 전시 소식이 잇따랐지만 주가 영향은 제한적이며 하락폭이 소폭 커짐"
             }
           ],
           "slot_total": 4,
@@ -591,14 +631,24 @@ window.NOTEFOLIO_BRIEFING = {
           "as_of": "2026-12-29",
           "slots": [
             {
-              "time": "9:00AM",
-              "price": 315000.0,
-              "pct": -0.94,
+              "time": "9:10AM",
+              "price": 319500.0,
+              "pct": 0.47,
               "prev_close": 318000.0,
               "is_close": false,
               "date": "2026-12-30",
-              "title": "장 초반 약보합",
-              "text": "미국 엔진 결함 리콜 분쟁 합의 소식과 내수 부진 우려가 함께 전해지며 개장 초반 소폭 하락세로 출발"
+              "title": "장 초반 강세 출발",
+              "text": "개장 직후 상승세로 출발하며 하루 중 비교적 높은 위치에서 거래를 이어감"
+            },
+            {
+              "time": "10:20AM",
+              "price": 317000.0,
+              "pct": -0.31,
+              "prev_close": 318000.0,
+              "is_close": false,
+              "date": "2026-12-30",
+              "title": "상승분 반납하며 약세 전환",
+              "text": "엔진 결함 관련 미국 합의 소식이 전해진 뒤 오전 상승분을 반납하며 약세로 돌아섬"
             }
           ],
           "slot_total": 4,
@@ -629,7 +679,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2026-12-29-kr.md",
       "refreshed_at": "2026-12-29 18:01:17 KST",
-      "slots_refreshed_at": "2026-12-30 09:20:47 KST"
+      "slots_refreshed_at": "2026-12-30 10:40:47 KST"
     }
   }
 };
