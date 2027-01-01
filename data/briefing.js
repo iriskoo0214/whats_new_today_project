@@ -1,6 +1,6 @@
 /* 자동 생성 — pipeline/run_daily.py가 덮어쓴다. 직접 고치지 마세요. */
 window.NOTEFOLIO_BRIEFING = {
-  "generated_at": "2027-01-01 23:10:42 KST",
+  "generated_at": "2027-01-02 05:48:04 KST",
   "refreshed": [],
   "slots_refreshed": [
     "us"
@@ -56,8 +56,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 285.5899963378906,
               "is_close": false,
               "date": "2026-12-31",
-              "title": "뉴욕증시 약세에 하락",
-              "text": "연말 뉴욕증시 전반이 약세를 보이며 AI 투자 수익성에 관심이 쏠린 가운데 주가가 오전부터 약세로 출발함"
+              "title": "장중 약세 흐름",
+              "text": "뉴욕증시 전반의 약세 분위기 속에 AI 투자 수익성에 대한 관심이 쏠리며 주가가 하락 압력을 받음"
             },
             {
               "time": "마감",
@@ -67,7 +67,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-31",
               "title": "낙폭 확대로 마감",
-              "text": "오전 약세가 오후 들어 더 커지며 하루 중 가장 낮은 수준으로 밀려난 채 거래를 마침"
+              "text": "장 초반 하락세가 오후 들어 더 커지며 하루 중 가장 낮은 수준에서 거래를 마무리함"
             }
           ],
           "slot_total": 2,
@@ -118,8 +118,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 462.1700134277344,
               "is_close": false,
               "date": "2026-12-31",
-              "title": "약세 흐름 지속",
-              "text": "AI 통제력 상실 위험 경고와 거대 설비투자 부담론이 겹치며 장중 내내 약세 흐름이 이어짐"
+              "title": "완만한 하락세",
+              "text": "코파일럿 테스트 소식과 MAI 사이버 플래시 도입 등 제품 관련 뉴스 속에 소폭 약세로 출발함"
             },
             {
               "time": "마감",
@@ -128,8 +128,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 462.1700134277344,
               "is_close": true,
               "date": "2026-12-31",
-              "title": "낙폭 소폭 줄어",
-              "text": "저녁 들어 데이터 성장과 대규모 설비투자를 둘러싼 논란이 부각됐지만 낙폭은 하루 중 가장 큰 수준에서 크게 벗어나지 못함"
+              "title": "낙폭 다소 커짐",
+              "text": "장 초반의 하락 흐름이 이어지며 오후 들어 전일 대비 낙폭이 조금 더 벌어진 채 마감함"
             }
           ],
           "slot_total": 2,
@@ -180,8 +180,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 33.91999816894531,
               "is_close": false,
               "date": "2026-12-31",
-              "title": "경쟁 종목 부각 속 약세",
-              "text": "중형주 지수 편입 기대에도 인플렉션 등 경쟁 양자컴퓨팅 종목이 부각되며 오후 들어 낙폭이 커짐"
+              "title": "경쟁 우려에 약세",
+              "text": "중형주 지수 편입 기대가 있었지만 인플렉션 등 경쟁 종목 부각 소식에 매수세가 약해짐"
             },
             {
               "time": "마감",
@@ -190,8 +190,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 33.91999816894531,
               "is_close": true,
               "date": "2026-12-31",
-              "title": "낙폭 키우며 마감",
-              "text": "다른 양자컴퓨팅 종목을 사야 한다는 기사까지 나오며 하루 중 가장 큰 낙폭을 기록한 채 거래를 마침"
+              "title": "낙폭 크게 확대",
+              "text": "다른 양자컴퓨팅 종목을 사야 한다는 의견이 나온 이후 하락폭이 하루 중 가장 크게 벌어짐"
             }
           ],
           "slot_total": 2,
@@ -242,8 +242,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 136.6699981689453,
               "is_close": false,
               "date": "2026-12-31",
-              "title": "약세 흐름 이어가",
-              "text": "삼성전기 AI 기판 투자 보도와 앤트로픽 관련 논의가 오가는 가운데 저녁 내내 약세 흐름이 이어짐"
+              "title": "하락세로 출발",
+              "text": "AI 고객들이 대안을 찾기 시작했다는 클라우드 업계 발언이 전해지며 약세 흐름이 나타남"
             },
             {
               "time": "마감",
@@ -253,7 +253,7 @@ window.NOTEFOLIO_BRIEFING = {
               "is_close": true,
               "date": "2026-12-31",
               "title": "낙폭 다소 확대",
-              "text": "관련 소식들이 이어졌음에도 매수세가 붙지 않으며 낙폭이 저녁보다 다소 커진 채 거래를 마침"
+              "text": "향후 실적 기대에도 불구하고 오후 들어 하락폭이 더 커지며 전일보다 낮은 수준에서 마감함"
             }
           ],
           "slot_total": 2,
@@ -304,8 +304,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.699999809265137,
               "is_close": false,
               "date": "2026-12-31",
-              "title": "약보합권 등락",
-              "text": "금리 리스크가 주가 변동성 문제로 거론되는 가운데 큰 방향성 없이 약보합권에서 등락을 이어감"
+              "title": "저평가 논의 속 약세",
+              "text": "거래 이후에도 저평가 내러티브가 유지된다는 분석이 나왔지만 주가는 소폭 내림세를 보임"
             },
             {
               "time": "마감",
@@ -314,8 +314,8 @@ window.NOTEFOLIO_BRIEFING = {
               "prev_close": 12.699999809265137,
               "is_close": true,
               "date": "2026-12-31",
-              "title": "낙폭 거의 없이 마감",
-              "text": "회원 수 증가에도 성장 여력 논쟁이 이어졌지만 낙폭은 미미한 수준에 그치며 거래를 마침"
+              "title": "낙폭 거의 그대로",
+              "text": "금리 리스크가 주가 변동성에 있다는 지적 속에 하락폭이 크게 변하지 않은 채 유지되고 있음"
             }
           ],
           "slot_total": 2,
@@ -346,7 +346,7 @@ window.NOTEFOLIO_BRIEFING = {
       ],
       "markdown": "briefings/2027-01-01-us.md",
       "refreshed_at": "2027-01-01 07:01:04 KST",
-      "slots_refreshed_at": "2027-01-01 23:10:42 KST"
+      "slots_refreshed_at": "2027-01-02 05:48:04 KST"
     },
     "kr": {
       "icon": "assets/moon.svg",
